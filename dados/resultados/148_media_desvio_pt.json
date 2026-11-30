@@ -1,0 +1,856 @@
+{
+ "fonte": "rodada_final_roteiros_{padrao|generico|sem_lista}_a{1..10}_pt.json (sem _seco)",
+ "nota": "desvio = desvio-padrão amostral dos roteiros; tempo = relógio de parede com a pesquisa congelada",
+ "pesquisa_congelada": {
+  "pesquisa_usd": 0.080267,
+  "geracao_A1_usd": 0.857994,
+  "geracao_A2_usd": 0.535605,
+  "geracao_A3_usd": 1.364268
+ },
+ "grupos": {
+  "A1": {
+   "roteiros": 419,
+   "chamadas": {
+    "n": 419,
+    "media": 1.02,
+    "desvio": 0.13,
+    "mediana": 1.0,
+    "minimo": 1.0,
+    "maximo": 2.0,
+    "p10": 1.0,
+    "p90": 1.0,
+    "distribuicao": {
+     "1": 412,
+     "2": 7
+    },
+    "minimo_do_codigo": 1,
+    "acima_do_minimo": 7,
+    "acima_do_minimo_pct": 1.7
+   },
+   "segundos": {
+    "n": 419,
+    "media": 14.7,
+    "desvio": 9.6,
+    "mediana": 13.5,
+    "minimo": 3.2,
+    "maximo": 166.1,
+    "p10": 7.9,
+    "p90": 21.3
+   },
+   "custo_usd": {
+    "n": 419,
+    "media": 0.000616,
+    "desvio": 0.000317,
+    "mediana": 0.000581,
+    "minimo": 0.000156,
+    "maximo": 0.003136,
+    "p10": 0.000312,
+    "p90": 0.000908
+   },
+   "custo_total_usd": 0.2582,
+   "tokens_prompt": {
+    "n": 419,
+    "media": 5375.0,
+    "desvio": 1717.0,
+    "mediana": 5400.0,
+    "minimo": 3595.0,
+    "maximo": 15583.0,
+    "p10": 3599.0,
+    "p90": 7359.0
+   },
+   "tokens_saida": {
+    "n": 419,
+    "media": 1426.0,
+    "desvio": 769.0,
+    "mediana": 1338.0,
+    "minimo": 343.0,
+    "maximo": 7790.0,
+    "p10": 716.0,
+    "p90": 2175.0
+   },
+   "variacao_tempo": {
+    "mediana_por_amostra_s": {
+     "1": 14.8,
+     "2": 18.5,
+     "3": 12.3,
+     "4": 15.6,
+     "5": 12.6,
+     "6": 12.2,
+     "7": 11.2,
+     "8": 13.9,
+     "9": 13.1,
+     "10": 12.8
+    },
+    "menor_e_maior_mediana_de_amostra_s": [
+     11.2,
+     18.5
+    ],
+    "tempo_medio_por_terco_de_tokens_saida": [
+     {
+      "tokens_saida_faixa": [
+       343,
+       1084
+      ],
+      "segundos_media": 9.7,
+      "segundos_mediana": 9.3
+     },
+     {
+      "tokens_saida_faixa": [
+       1093,
+       1541
+      ],
+      "segundos_media": 15.1,
+      "segundos_mediana": 13.6
+     },
+     {
+      "tokens_saida_faixa": [
+       1543,
+       7790
+      ],
+      "segundos_media": 19.3,
+      "segundos_mediana": 17.9
+     }
+    ],
+    "segundos_por_mil_tokens_saida": {
+     "n": 419,
+     "media": 11.0,
+     "desvio": 5.8,
+     "mediana": 10.2,
+     "minimo": 4.7,
+     "maximo": 114.3,
+     "p10": 7.5,
+     "p90": 14.7
+    },
+    "tres_mais_lentos": [
+     {
+      "criador": "PauloJubilut",
+      "tema_id": "lentilha",
+      "amostra": 4,
+      "segundos": 166.1,
+      "chamadas": 1,
+      "tokens_saida": 1453,
+      "custo_usd": 0.000734
+     },
+     {
+      "criador": "AtilaIamarino",
+      "tema_id": "lentilha",
+      "amostra": 6,
+      "segundos": 53.7,
+      "chamadas": 1,
+      "tokens_saida": 7790,
+      "custo_usd": 0.003136
+     },
+     {
+      "criador": "CienciaTodoDia",
+      "tema_id": "curriculo",
+      "amostra": 2,
+      "segundos": 44.2,
+      "chamadas": 2,
+      "tokens_saida": 3853,
+      "custo_usd": 0.001769
+     }
+    ]
+   },
+   "sem_o_mais_lento": {
+    "segundos": {
+     "n": 418,
+     "media": 14.3,
+     "desvio": 6.1,
+     "mediana": 13.4,
+     "minimo": 3.2,
+     "maximo": 53.7,
+     "p10": 7.9,
+     "p90": 21.2
+    },
+    "custo_usd": {
+     "n": 418,
+     "media": 0.000616,
+     "desvio": 0.000317,
+     "mediana": 0.000581,
+     "minimo": 0.000156,
+     "maximo": 0.003136,
+     "p10": 0.000312,
+     "p90": 0.000908
+    }
+   },
+   "faltantes": [
+    "PauloJubilut|lentilha|a7"
+   ]
+  },
+  "A2": {
+   "roteiros": 420,
+   "chamadas": {
+    "n": 420,
+    "media": 3.0,
+    "desvio": 0.07,
+    "mediana": 3.0,
+    "minimo": 3.0,
+    "maximo": 4.0,
+    "p10": 3.0,
+    "p90": 3.0,
+    "distribuicao": {
+     "3": 418,
+     "4": 2
+    },
+    "minimo_do_codigo": 3,
+    "acima_do_minimo": 2,
+    "acima_do_minimo_pct": 0.5
+   },
+   "segundos": {
+    "n": 420,
+    "media": 23.1,
+    "desvio": 6.7,
+    "mediana": 22.4,
+    "minimo": 7.8,
+    "maximo": 49.2,
+    "p10": 15.2,
+    "p90": 32.3
+   },
+   "custo_usd": {
+    "n": 420,
+    "media": 0.001275,
+    "desvio": 0.000397,
+    "mediana": 0.001212,
+    "minimo": 0.000462,
+    "maximo": 0.003165,
+    "p10": 0.000811,
+    "p90": 0.001814
+   },
+   "custo_total_usd": 0.5356,
+   "tokens_prompt": {
+    "n": 420,
+    "media": 30659.0,
+    "desvio": 4056.0,
+    "mediana": 30508.0,
+    "minimo": 24149.0,
+    "maximo": 54188.0,
+    "p10": 25568.0,
+    "p90": 35872.0
+   },
+   "tokens_saida": {
+    "n": 420,
+    "media": 2475.0,
+    "desvio": 920.0,
+    "mediana": 2332.0,
+    "minimo": 868.0,
+    "maximo": 7470.0,
+    "p10": 1402.0,
+    "p90": 3702.0
+   },
+   "variacao_tempo": {
+    "mediana_por_amostra_s": {
+     "1": 21.6,
+     "2": 23.5,
+     "3": 23.4,
+     "4": 22.6,
+     "5": 19.6,
+     "6": 22.0,
+     "7": 24.4,
+     "8": 21.9,
+     "9": 24.2,
+     "10": 22.6
+    },
+    "menor_e_maior_mediana_de_amostra_s": [
+     19.6,
+     24.4
+    ],
+    "tempo_medio_por_terco_de_tokens_saida": [
+     {
+      "tokens_saida_faixa": [
+       868,
+       1993
+      ],
+      "segundos_media": 17.5,
+      "segundos_mediana": 17.3
+     },
+     {
+      "tokens_saida_faixa": [
+       2033,
+       2689
+      ],
+      "segundos_media": 22.6,
+      "segundos_mediana": 22.4
+     },
+     {
+      "tokens_saida_faixa": [
+       2703,
+       7470
+      ],
+      "segundos_media": 29.2,
+      "segundos_mediana": 28.5
+     }
+    ],
+    "segundos_por_mil_tokens_saida": {
+     "n": 420,
+     "media": 9.8,
+     "desvio": 2.2,
+     "mediana": 9.4,
+     "minimo": 5.3,
+     "maximo": 20.2,
+     "p10": 7.4,
+     "p90": 12.7
+    },
+    "tres_mais_lentos": [
+     {
+      "criador": "PauloJubilut",
+      "tema_id": "emoji",
+      "amostra": 3,
+      "segundos": 49.2,
+      "chamadas": 3,
+      "tokens_saida": 3743,
+      "custo_usd": 0.002071
+     },
+     {
+      "criador": "PauloJubilut",
+      "tema_id": "curriculo",
+      "amostra": 4,
+      "segundos": 47.9,
+      "chamadas": 3,
+      "tokens_saida": 7470,
+      "custo_usd": 0.003165
+     },
+     {
+      "criador": "CienciaTodoDia",
+      "tema_id": "lentilha",
+      "amostra": 9,
+      "segundos": 45.7,
+      "chamadas": 3,
+      "tokens_saida": 4055,
+      "custo_usd": 0.001852
+     }
+    ]
+   },
+   "sem_o_mais_lento": {
+    "segundos": {
+     "n": 419,
+     "media": 23.0,
+     "desvio": 6.6,
+     "mediana": 22.4,
+     "minimo": 7.8,
+     "maximo": 47.9,
+     "p10": 15.2,
+     "p90": 32.2
+    },
+    "custo_usd": {
+     "n": 419,
+     "media": 0.001273,
+     "desvio": 0.000395,
+     "mediana": 0.001211,
+     "minimo": 0.000462,
+     "maximo": 0.003165,
+     "p10": 0.000811,
+     "p90": 0.001814
+    }
+   },
+   "faltantes": []
+  },
+  "A3": {
+   "roteiros": 420,
+   "chamadas": {
+    "n": 420,
+    "media": 11.03,
+    "desvio": 0.26,
+    "mediana": 11.0,
+    "minimo": 11.0,
+    "maximo": 14.0,
+    "p10": 11.0,
+    "p90": 11.0,
+    "distribuicao": {
+     "11": 415,
+     "12": 2,
+     "14": 3
+    },
+    "minimo_do_codigo": 11,
+    "acima_do_minimo": 5,
+    "acima_do_minimo_pct": 1.2
+   },
+   "segundos": {
+    "n": 420,
+    "media": 66.8,
+    "desvio": 25.6,
+    "mediana": 62.5,
+    "minimo": 34.5,
+    "maximo": 452.8,
+    "p10": 50.4,
+    "p90": 82.2
+   },
+   "custo_usd": {
+    "n": 420,
+    "media": 0.003248,
+    "desvio": 0.002649,
+    "mediana": 0.00302,
+    "minimo": 0.002046,
+    "maximo": 0.055993,
+    "p10": 0.002475,
+    "p90": 0.003896
+   },
+   "custo_total_usd": 1.3643,
+   "tokens_prompt": {
+    "n": 420,
+    "media": 24340.0,
+    "desvio": 2676.0,
+    "mediana": 24123.0,
+    "minimo": 19494.0,
+    "maximo": 40618.0,
+    "p10": 21122.0,
+    "p90": 28040.0
+   },
+   "tokens_saida": {
+    "n": 420,
+    "media": 7213.0,
+    "desvio": 6604.0,
+    "mediana": 6652.0,
+    "minimo": 4323.0,
+    "maximo": 138811.0,
+    "p10": 5272.0,
+    "p90": 8904.0
+   },
+   "variacao_tempo": {
+    "mediana_por_amostra_s": {
+     "1": 66.3,
+     "2": 63.5,
+     "3": 71.1,
+     "4": 60.5,
+     "5": 56.3,
+     "6": 78.2,
+     "7": 63.2,
+     "8": 58.6,
+     "9": 61.6,
+     "10": 60.3
+    },
+    "menor_e_maior_mediana_de_amostra_s": [
+     56.3,
+     78.2
+    ],
+    "tempo_medio_por_terco_de_tokens_saida": [
+     {
+      "tokens_saida_faixa": [
+       4323,
+       6160
+      ],
+      "segundos_media": 56.6,
+      "segundos_mediana": 54.8
+     },
+     {
+      "tokens_saida_faixa": [
+       6161,
+       7222
+      ],
+      "segundos_media": 63.6,
+      "segundos_mediana": 62.0
+     },
+     {
+      "tokens_saida_faixa": [
+       7237,
+       138811
+      ],
+      "segundos_media": 80.2,
+      "segundos_mediana": 72.3
+     }
+    ],
+    "segundos_por_mil_tokens_saida": {
+     "n": 420,
+     "media": 9.6,
+     "desvio": 2.0,
+     "mediana": 9.3,
+     "minimo": 3.3,
+     "maximo": 22.6,
+     "p10": 7.8,
+     "p90": 11.7
+    },
+    "tres_mais_lentos": [
+     {
+      "criador": "DrauzioVarella",
+      "tema_id": "horario_verao",
+      "amostra": 2,
+      "segundos": 452.8,
+      "chamadas": 12,
+      "tokens_saida": 138811,
+      "custo_usd": 0.055993
+     },
+     {
+      "criador": "AtilaIamarino",
+      "tema_id": "lentilha",
+      "amostra": 4,
+      "segundos": 181.5,
+      "chamadas": 14,
+      "tokens_saida": 8032,
+      "custo_usd": 0.003706
+     },
+     {
+      "criador": "PauloJubilut",
+      "tema_id": "lentilha",
+      "amostra": 4,
+      "segundos": 178.1,
+      "chamadas": 11,
+      "tokens_saida": 8964,
+      "custo_usd": 0.003897
+     }
+    ]
+   },
+   "sem_o_mais_lento": {
+    "segundos": {
+     "n": 419,
+     "media": 65.9,
+     "desvio": 17.3,
+     "mediana": 62.5,
+     "minimo": 34.5,
+     "maximo": 181.5,
+     "p10": 50.4,
+     "p90": 82.0
+    },
+    "custo_usd": {
+     "n": 419,
+     "media": 0.003122,
+     "desvio": 0.000604,
+     "mediana": 0.00302,
+     "minimo": 0.002046,
+     "maximo": 0.006173,
+     "p10": 0.002475,
+     "p90": 0.003886
+    }
+   },
+   "faltantes": []
+  },
+  "Genérico": {
+   "roteiros": 420,
+   "chamadas": {
+    "n": 420,
+    "media": 1.0,
+    "desvio": 0.05,
+    "mediana": 1.0,
+    "minimo": 1.0,
+    "maximo": 2.0,
+    "p10": 1.0,
+    "p90": 1.0,
+    "distribuicao": {
+     "1": 419,
+     "2": 1
+    },
+    "minimo_do_codigo": 1,
+    "acima_do_minimo": 1,
+    "acima_do_minimo_pct": 0.2
+   },
+   "segundos": {
+    "n": 420,
+    "media": 15.1,
+    "desvio": 7.5,
+    "mediana": 13.6,
+    "minimo": 2.3,
+    "maximo": 49.8,
+    "p10": 7.2,
+    "p90": 25.2
+   },
+   "custo_usd": {
+    "n": 420,
+    "media": 0.000711,
+    "desvio": 0.000466,
+    "mediana": 0.000612,
+    "minimo": 0.000117,
+    "maximo": 0.003484,
+    "p10": 0.000288,
+    "p90": 0.001212
+   },
+   "custo_total_usd": 0.2988,
+   "tokens_prompt": {
+    "n": 420,
+    "media": 765.0,
+    "desvio": 39.0,
+    "mediana": 764.0,
+    "minimo": 755.0,
+    "maximo": 1565.0,
+    "p10": 759.0,
+    "p90": 766.0
+   },
+   "tokens_saida": {
+    "n": 420,
+    "media": 1759.0,
+    "desvio": 1165.0,
+    "mediana": 1512.0,
+    "minimo": 273.0,
+    "maximo": 8691.0,
+    "p10": 702.0,
+    "p90": 3011.0
+   },
+   "variacao_tempo": {
+    "mediana_por_amostra_s": {
+     "1": 15.1,
+     "2": 12.7,
+     "3": 13.0,
+     "4": 12.6,
+     "5": 12.9,
+     "6": 15.9,
+     "7": 13.7,
+     "8": 13.0,
+     "9": 14.8,
+     "10": 12.9
+    },
+    "menor_e_maior_mediana_de_amostra_s": [
+     12.6,
+     15.9
+    ],
+    "tempo_medio_por_terco_de_tokens_saida": [
+     {
+      "tokens_saida_faixa": [
+       273,
+       1240
+      ],
+      "segundos_media": 9.2,
+      "segundos_mediana": 8.9
+     },
+     {
+      "tokens_saida_faixa": [
+       1244,
+       1795
+      ],
+      "segundos_media": 14.1,
+      "segundos_mediana": 13.6
+     },
+     {
+      "tokens_saida_faixa": [
+       1803,
+       8691
+      ],
+      "segundos_media": 22.0,
+      "segundos_mediana": 20.7
+     }
+    ],
+    "segundos_por_mil_tokens_saida": {
+     "n": 420,
+     "media": 9.5,
+     "desvio": 3.3,
+     "mediana": 9.1,
+     "minimo": 4.8,
+     "maximo": 33.9,
+     "p10": 6.3,
+     "p90": 13.2
+    },
+    "tres_mais_lentos": [
+     {
+      "criador": "PauloJubilut",
+      "tema_id": "horario_verao",
+      "amostra": 1,
+      "segundos": 49.8,
+      "chamadas": 1,
+      "tokens_saida": 8691,
+      "custo_usd": 0.003484
+     },
+     {
+      "criador": "PauloJubilut",
+      "tema_id": "cartao_credito",
+      "amostra": 9,
+      "segundos": 47.8,
+      "chamadas": 1,
+      "tokens_saida": 8260,
+      "custo_usd": 0.003312
+     },
+     {
+      "criador": "ManualDoMundo",
+      "tema_id": "emoji",
+      "amostra": 8,
+      "segundos": 41.5,
+      "chamadas": 1,
+      "tokens_saida": 5722,
+      "custo_usd": 0.002296
+     }
+    ]
+   },
+   "sem_o_mais_lento": {
+    "segundos": {
+     "n": 419,
+     "media": 15.0,
+     "desvio": 7.3,
+     "mediana": 13.6,
+     "minimo": 2.3,
+     "maximo": 47.8,
+     "p10": 7.2,
+     "p90": 25.1
+    },
+    "custo_usd": {
+     "n": 419,
+     "media": 0.000705,
+     "desvio": 0.000446,
+     "mediana": 0.000612,
+     "minimo": 0.000117,
+     "maximo": 0.003312,
+     "p10": 0.000288,
+     "p90": 0.001198
+    }
+   },
+   "faltantes": []
+  },
+  "A1 sem lista": {
+   "roteiros": 420,
+   "chamadas": {
+    "n": 420,
+    "media": 1.01,
+    "desvio": 0.1,
+    "mediana": 1.0,
+    "minimo": 1.0,
+    "maximo": 2.0,
+    "p10": 1.0,
+    "p90": 1.0,
+    "distribuicao": {
+     "1": 416,
+     "2": 4
+    },
+    "minimo_do_codigo": 1,
+    "acima_do_minimo": 4,
+    "acima_do_minimo_pct": 1.0
+   },
+   "segundos": {
+    "n": 420,
+    "media": 14.4,
+    "desvio": 31.1,
+    "mediana": 11.8,
+    "minimo": 2.9,
+    "maximo": 638.7,
+    "p10": 7.3,
+    "p90": 19.8
+   },
+   "custo_usd": {
+    "n": 420,
+    "media": 0.000713,
+    "desvio": 0.002589,
+    "mediana": 0.000531,
+    "minimo": 0.000137,
+    "maximo": 0.053216,
+    "p10": 0.000298,
+    "p90": 0.000887
+   },
+   "custo_total_usd": 0.2996,
+   "tokens_prompt": {
+    "n": 420,
+    "media": 5282.0,
+    "desvio": 1667.0,
+    "mediana": 5338.0,
+    "minimo": 3533.0,
+    "maximo": 15420.0,
+    "p10": 3537.0,
+    "p90": 7296.0
+   },
+   "tokens_saida": {
+    "n": 420,
+    "media": 1659.0,
+    "desvio": 6469.0,
+    "mediana": 1210.0,
+    "minimo": 287.0,
+    "maximo": 132881.0,
+    "p10": 658.0,
+    "p90": 2054.0
+   },
+   "variacao_tempo": {
+    "mediana_por_amostra_s": {
+     "1": 11.4,
+     "2": 12.2,
+     "3": 14.4,
+     "4": 10.9,
+     "5": 11.9,
+     "6": 13.3,
+     "7": 13.3,
+     "8": 11.9,
+     "9": 11.9,
+     "10": 9.9
+    },
+    "menor_e_maior_mediana_de_amostra_s": [
+     9.9,
+     14.4
+    ],
+    "tempo_medio_por_terco_de_tokens_saida": [
+     {
+      "tokens_saida_faixa": [
+       287,
+       977
+      ],
+      "segundos_media": 8.8,
+      "segundos_mediana": 8.2
+     },
+     {
+      "tokens_saida_faixa": [
+       978,
+       1446
+      ],
+      "segundos_media": 12.3,
+      "segundos_mediana": 11.9
+     },
+     {
+      "tokens_saida_faixa": [
+       1448,
+       132881
+      ],
+      "segundos_media": 21.9,
+      "segundos_mediana": 16.3
+     }
+    ],
+    "segundos_por_mil_tokens_saida": {
+     "n": 420,
+     "media": 10.4,
+     "desvio": 3.2,
+     "mediana": 9.8,
+     "minimo": 4.8,
+     "maximo": 34.1,
+     "p10": 7.1,
+     "p90": 14.1
+    },
+    "tres_mais_lentos": [
+     {
+      "criador": "PauloJubilut",
+      "tema_id": "lentilha",
+      "amostra": 2,
+      "segundos": 638.7,
+      "chamadas": 2,
+      "tokens_saida": 132881,
+      "custo_usd": 0.053216
+     },
+     {
+      "criador": "CienciaTodoDia",
+      "tema_id": "frango",
+      "amostra": 2,
+      "segundos": 51.4,
+      "chamadas": 1,
+      "tokens_saida": 8780,
+      "custo_usd": 0.003541
+     },
+     {
+      "criador": "PauloJubilut",
+      "tema_id": "horario_verao",
+      "amostra": 6,
+      "segundos": 45.0,
+      "chamadas": 1,
+      "tokens_saida": 5785,
+      "custo_usd": 0.002346
+     }
+    ]
+   },
+   "sem_o_mais_lento": {
+    "segundos": {
+     "n": 419,
+     "media": 12.9,
+     "desvio": 5.7,
+     "mediana": 11.8,
+     "minimo": 2.9,
+     "maximo": 51.4,
+     "p10": 7.3,
+     "p90": 19.4
+    },
+    "custo_usd": {
+     "n": 419,
+     "media": 0.000588,
+     "desvio": 0.000328,
+     "mediana": 0.000531,
+     "minimo": 0.000137,
+     "maximo": 0.003541,
+     "p10": 0.000298,
+     "p90": 0.000887
+    }
+   },
+   "faltantes": []
+  }
+ },
+ "razoes_A3_sobre_A1": {
+  "custo_media": 5.3,
+  "custo_mediana": 5.2,
+  "tempo_media": 4.5,
+  "tempo_mediana": 4.6
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "descricao": "23/11 (C86): reteste do juiz nos dois controles da amostra 1 (roteiro genérico e A1 sem a lista), 42 + 42 = 84.\n\nMesmo desenho do 144 (b): juiz idêntico ao da rodada final (Sonnet via claude -p, ferramentas desligadas, pasta vazia,\nSIS_SIM + nota_geral/justificativa, 12 referências reservadas, \"Criador X\"), roteiros sem mudança nenhuma, nova sessão\npara cada chamada. Comparação: nota da rodada final x nota do reteste, por condição, e com o 144 (A1, A2, A3).\nUso: python experimentos/178_reteste_juiz_controles.py [--max N] [--resumo]\nSaídas: dados/178_reteste_juiz_controles_pt.jsonl (bruto, retomável), dados/178_reteste_juiz_controles_pt.json\n",
+ "n_registros": 84,
+ "controles": {
+  "generico": {
+   "n": 42,
+   "pct_identicas": 71.4,
+   "pct_ate_1": 100.0,
+   "dif_abs_media": 0.286,
+   "dif_media_reteste_menos_rodada": -0.048,
+   "maior_abs": 1.0,
+   "correlacao_pearson": 0.882,
+   "media_rodada": 3.286,
+   "media_reteste": 3.238
+  },
+  "sem_lista": {
+   "n": 42,
+   "pct_identicas": 66.7,
+   "pct_ate_1": 97.6,
+   "dif_abs_media": 0.357,
+   "dif_media_reteste_menos_rodada": 0.024,
+   "maior_abs": 2.0,
+   "correlacao_pearson": 0.794,
+   "media_rodada": 4.738,
+   "media_reteste": 4.762
+  },
+  "os_dois": {
+   "n": 84,
+   "pct_identicas": 69.0,
+   "pct_ate_1": 98.8,
+   "dif_abs_media": 0.321,
+   "dif_media_reteste_menos_rodada": -0.012,
+   "maior_abs": 2.0,
+   "correlacao_pearson": 0.896,
+   "media_rodada": 4.012,
+   "media_reteste": 4.0
+  }
+ },
+ "comparacao_144_arquiteturas": {
+  "A1": {
+   "n": 42,
+   "media": 0.024,
+   "media_abs": 0.5,
+   "pct_identicas": 52.4,
+   "pct_ate_1": 97.6,
+   "maior_abs": 2.0
+  },
+  "A2": {
+   "n": 42,
+   "media": -0.048,
+   "media_abs": 0.476,
+   "pct_identicas": 52.4,
+   "pct_ate_1": 100.0,
+   "maior_abs": 1.0
+  },
+  "A3": {
+   "n": 42,
+   "media": 0.214,
+   "media_abs": 0.405,
+   "pct_identicas": 61.9,
+   "pct_ate_1": 97.6,
+   "maior_abs": 2.0
+  },
+  "todas": {
+   "n": 126,
+   "media": 0.063,
+   "media_abs": 0.46,
+   "pct_identicas": 55.6,
+   "pct_ate_1": 98.4,
+   "maior_abs": 2.0
+  },
+  "correlacao_postos_todas": 0.779
+ }
+}

@@ -1,0 +1,3432 @@
+{
+ "descricao": "Concordância supervisor x rota admissível, A3 padrão, 1 amostra (6 temas x 7 criadores), condições da rodada final",
+ "configuracao": {
+  "gerador": "deepseek/deepseek-v4.1-flash",
+  "temperatura": "0.7",
+  "prompt": "p12",
+  "provedor": "deepinfra/fp8",
+  "pesquisa": "congelada (rodada_final_pesquisa_6temas_pt.json)"
+ },
+ "roteiros": 42,
+ "roteiros_concluidos": 42,
+ "decisoes_total": 252,
+ "decisoes_do_codigo_sem_modelo_nada_pendente": 42,
+ "decisoes_com_modelo": 210,
+ "concordam": 210,
+ "pct_concordancia": 100.0,
+ "divergencias": 0,
+ "tipos_de_divergencia": {},
+ "divergencias_por_par": {},
+ "por_posicao_na_rota": {
+  "1": {
+   "decisoes": 42,
+   "concorda": 42,
+   "rota_codigo": {
+    "curador": 42
+   },
+   "divergencias": {},
+   "pct_concordancia": 100.0
+  },
+  "2": {
+   "decisoes": 42,
+   "concorda": 42,
+   "rota_codigo": {
+    "estilista": 42
+   },
+   "divergencias": {},
+   "pct_concordancia": 100.0
+  },
+  "3": {
+   "decisoes": 42,
+   "concorda": 42,
+   "rota_codigo": {
+    "estrategista": 42
+   },
+   "divergencias": {},
+   "pct_concordancia": 100.0
+  },
+  "4": {
+   "decisoes": 42,
+   "concorda": 42,
+   "rota_codigo": {
+    "redator": 42
+   },
+   "divergencias": {},
+   "pct_concordancia": 100.0
+  },
+  "5": {
+   "decisoes": 42,
+   "concorda": 42,
+   "rota_codigo": {
+    "revisor": 42
+   },
+   "divergencias": {},
+   "pct_concordancia": 100.0
+  }
+ },
+ "custo_usd_total": 0.288042,
+ "tempo_s_soma_roteiros": 3039.8,
+ "tempo_s_parede": 537.8,
+ "decisoes": [
+  {
+   "posicao": 1,
+   "estado_anterior": [],
+   "proposto": "curador",
+   "rota_codigo": "curador",
+   "porque": "A pesquisa já está pronta, mas ainda não há criadores listados para escolher e seguir com a ficha de estilo.",
+   "consultou_modelo": true,
+   "criador": "DrauzioVarella",
+   "tema_id": "frango"
+  },
+  {
+   "posicao": 2,
+   "estado_anterior": [
+    "curador"
+   ],
+   "proposto": "estilista",
+   "rota_codigo": "estilista",
+   "porque": "O criador já foi escolhido e falta a ficha de estilo, que é pré-requisito para o gancho e o roteiro.",
+   "consultou_modelo": true,
+   "criador": "DrauzioVarella",
+   "tema_id": "frango"
+  },
+  {
+   "posicao": 3,
+   "estado_anterior": [
+    "curador",
+    "estilista"
+   ],
+   "proposto": "estrategista",
+   "rota_codigo": "estrategista",
+   "porque": "A ficha de estilo está pronta, mas ainda não há ganchos propostos nem escolhidos para o roteiro.",
+   "consultou_modelo": true,
+   "criador": "DrauzioVarella",
+   "tema_id": "frango"
+  },
+  {
+   "posicao": 4,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista"
+   ],
+   "proposto": "redator",
+   "rota_codigo": "redator",
+   "porque": "Relatório, ficha de estilo e gancho escolhido já estão prontos; falta escrever o roteiro completo.",
+   "consultou_modelo": true,
+   "criador": "DrauzioVarella",
+   "tema_id": "frango"
+  },
+  {
+   "posicao": 5,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator"
+   ],
+   "proposto": "revisor",
+   "rota_codigo": "revisor",
+   "porque": "O roteiro já está escrito e ainda não passou por verificação.",
+   "consultou_modelo": true,
+   "criador": "DrauzioVarella",
+   "tema_id": "frango"
+  },
+  {
+   "posicao": 6,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator",
+    "revisor"
+   ],
+   "proposto": "fim",
+   "rota_codigo": "fim",
+   "porque": "nada pendente",
+   "consultou_modelo": false,
+   "criador": "DrauzioVarella",
+   "tema_id": "frango"
+  },
+  {
+   "posicao": 1,
+   "estado_anterior": [],
+   "proposto": "curador",
+   "rota_codigo": "curador",
+   "porque": "O relatório está pronto e ainda não há criadores listados para escolher e alimentar a ficha de estilo.",
+   "consultou_modelo": true,
+   "criador": "Nerdologia",
+   "tema_id": "frango"
+  },
+  {
+   "posicao": 2,
+   "estado_anterior": [
+    "curador"
+   ],
+   "proposto": "estilista",
+   "rota_codigo": "estilista",
+   "porque": "O criador já foi escolhido e a ficha de estilo ainda falta para liberar o gancho.",
+   "consultou_modelo": true,
+   "criador": "Nerdologia",
+   "tema_id": "frango"
+  },
+  {
+   "posicao": 3,
+   "estado_anterior": [
+    "curador",
+    "estilista"
+   ],
+   "proposto": "estrategista",
+   "rota_codigo": "estrategista",
+   "porque": "A ficha de estilo está pronta e ainda não há ganchos propostos para escolher antes de redigir o roteiro.",
+   "consultou_modelo": true,
+   "criador": "Nerdologia",
+   "tema_id": "frango"
+  },
+  {
+   "posicao": 4,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista"
+   ],
+   "proposto": "redator",
+   "rota_codigo": "redator",
+   "porque": "Relatório, ficha de estilo e gancho já estão prontos; falta escrever o roteiro completo.",
+   "consultou_modelo": true,
+   "criador": "Nerdologia",
+   "tema_id": "frango"
+  },
+  {
+   "posicao": 5,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator"
+   ],
+   "proposto": "revisor",
+   "rota_codigo": "revisor",
+   "porque": "O roteiro já foi escrito e precisa ser verificado antes de encerrar.",
+   "consultou_modelo": true,
+   "criador": "Nerdologia",
+   "tema_id": "frango"
+  },
+  {
+   "posicao": 6,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator",
+    "revisor"
+   ],
+   "proposto": "fim",
+   "rota_codigo": "fim",
+   "porque": "nada pendente",
+   "consultou_modelo": false,
+   "criador": "Nerdologia",
+   "tema_id": "frango"
+  },
+  {
+   "posicao": 1,
+   "estado_anterior": [],
+   "proposto": "curador",
+   "rota_codigo": "curador",
+   "porque": "O relatório já está pronto, mas ainda faltam os criadores disponíveis para escolher a base de estilo.",
+   "consultou_modelo": true,
+   "criador": "AtilaIamarino",
+   "tema_id": "frango"
+  },
+  {
+   "posicao": 2,
+   "estado_anterior": [
+    "curador"
+   ],
+   "proposto": "estilista",
+   "rota_codigo": "estilista",
+   "porque": "O criador já foi escolhido, mas a ficha de estilo ainda está faltando.",
+   "consultou_modelo": true,
+   "criador": "AtilaIamarino",
+   "tema_id": "frango"
+  },
+  {
+   "posicao": 3,
+   "estado_anterior": [
+    "curador",
+    "estilista"
+   ],
+   "proposto": "estrategista",
+   "rota_codigo": "estrategista",
+   "porque": "A ficha de estilo está pronta, mas ainda não há ganchos propostos para o redator usar.",
+   "consultou_modelo": true,
+   "criador": "AtilaIamarino",
+   "tema_id": "frango"
+  },
+  {
+   "posicao": 4,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista"
+   ],
+   "proposto": "redator",
+   "rota_codigo": "redator",
+   "porque": "Relatório, ficha de estilo e gancho estão prontos; falta escrever o roteiro completo.",
+   "consultou_modelo": true,
+   "criador": "AtilaIamarino",
+   "tema_id": "frango"
+  },
+  {
+   "posicao": 5,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator"
+   ],
+   "proposto": "revisor",
+   "rota_codigo": "revisor",
+   "porque": "O roteiro está escrito e ainda não passou pela verificação do revisor.",
+   "consultou_modelo": true,
+   "criador": "AtilaIamarino",
+   "tema_id": "frango"
+  },
+  {
+   "posicao": 6,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator",
+    "revisor"
+   ],
+   "proposto": "fim",
+   "rota_codigo": "fim",
+   "porque": "nada pendente",
+   "consultou_modelo": false,
+   "criador": "AtilaIamarino",
+   "tema_id": "frango"
+  },
+  {
+   "posicao": 1,
+   "estado_anterior": [],
+   "proposto": "curador",
+   "rota_codigo": "curador",
+   "porque": "O relatório está pronto e ainda não há criadores listados para escolher e extrair a ficha de estilo.",
+   "consultou_modelo": true,
+   "criador": "ManualDoMundo",
+   "tema_id": "frango"
+  },
+  {
+   "posicao": 2,
+   "estado_anterior": [
+    "curador"
+   ],
+   "proposto": "estilista",
+   "rota_codigo": "estilista",
+   "porque": "O criador ManualDoMundo já foi escolhido e a ficha de estilo ainda falta, então é hora de ler as transcrições e montá-la.",
+   "consultou_modelo": true,
+   "criador": "ManualDoMundo",
+   "tema_id": "frango"
+  },
+  {
+   "posicao": 3,
+   "estado_anterior": [
+    "curador",
+    "estilista"
+   ],
+   "proposto": "estrategista",
+   "rota_codigo": "estrategista",
+   "porque": "A ficha de estilo está pronta, mas ainda não há ganchos propostos para o redator usar.",
+   "consultou_modelo": true,
+   "criador": "ManualDoMundo",
+   "tema_id": "frango"
+  },
+  {
+   "posicao": 4,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista"
+   ],
+   "proposto": "redator",
+   "rota_codigo": "redator",
+   "porque": "Relatório, ficha de estilo e gancho já estão prontos; falta o roteiro completo.",
+   "consultou_modelo": true,
+   "criador": "ManualDoMundo",
+   "tema_id": "frango"
+  },
+  {
+   "posicao": 5,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator"
+   ],
+   "proposto": "revisor",
+   "rota_codigo": "revisor",
+   "porque": "O roteiro já foi escrito e ainda não passou por verificação.",
+   "consultou_modelo": true,
+   "criador": "ManualDoMundo",
+   "tema_id": "frango"
+  },
+  {
+   "posicao": 6,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator",
+    "revisor"
+   ],
+   "proposto": "fim",
+   "rota_codigo": "fim",
+   "porque": "nada pendente",
+   "consultou_modelo": false,
+   "criador": "ManualDoMundo",
+   "tema_id": "frango"
+  },
+  {
+   "posicao": 1,
+   "estado_anterior": [],
+   "proposto": "curador",
+   "rota_codigo": "curador",
+   "porque": "O relatório de pesquisa já está pronto e agora é preciso listar os criadores disponíveis na base de transcrições.",
+   "consultou_modelo": true,
+   "criador": "CienciaTodoDia",
+   "tema_id": "frango"
+  },
+  {
+   "posicao": 2,
+   "estado_anterior": [
+    "curador"
+   ],
+   "proposto": "estilista",
+   "rota_codigo": "estilista",
+   "porque": "A ficha de estilo está faltando e o criador escolhido já foi definido.",
+   "consultou_modelo": true,
+   "criador": "CienciaTodoDia",
+   "tema_id": "frango"
+  },
+  {
+   "posicao": 3,
+   "estado_anterior": [
+    "curador",
+    "estilista"
+   ],
+   "proposto": "estrategista",
+   "rota_codigo": "estrategista",
+   "porque": "A ficha de estilo está pronta e ainda não há ganchos propostos para escolher.",
+   "consultou_modelo": true,
+   "criador": "CienciaTodoDia",
+   "tema_id": "frango"
+  },
+  {
+   "posicao": 4,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista"
+   ],
+   "proposto": "redator",
+   "rota_codigo": "redator",
+   "porque": "O relatório, a ficha de estilo e o gancho escolhido já estão prontos; falta escrever o roteiro completo.",
+   "consultou_modelo": true,
+   "criador": "CienciaTodoDia",
+   "tema_id": "frango"
+  },
+  {
+   "posicao": 5,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator"
+   ],
+   "proposto": "revisor",
+   "rota_codigo": "revisor",
+   "porque": "O roteiro já está escrito e ainda não passou pela verificação do revisor.",
+   "consultou_modelo": true,
+   "criador": "CienciaTodoDia",
+   "tema_id": "frango"
+  },
+  {
+   "posicao": 6,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator",
+    "revisor"
+   ],
+   "proposto": "fim",
+   "rota_codigo": "fim",
+   "porque": "nada pendente",
+   "consultou_modelo": false,
+   "criador": "CienciaTodoDia",
+   "tema_id": "frango"
+  },
+  {
+   "posicao": 1,
+   "estado_anterior": [],
+   "proposto": "curador",
+   "rota_codigo": "curador",
+   "porque": "O relatório está pronto, mas ainda não há criadores listados para escolher e extrair a ficha de estilo.",
+   "consultou_modelo": true,
+   "criador": "PauloJubilut",
+   "tema_id": "frango"
+  },
+  {
+   "posicao": 2,
+   "estado_anterior": [
+    "curador"
+   ],
+   "proposto": "estilista",
+   "rota_codigo": "estilista",
+   "porque": "A ficha de estilo do criador escolhido ainda está faltando.",
+   "consultou_modelo": true,
+   "criador": "PauloJubilut",
+   "tema_id": "frango"
+  },
+  {
+   "posicao": 3,
+   "estado_anterior": [
+    "curador",
+    "estilista"
+   ],
+   "proposto": "estrategista",
+   "rota_codigo": "estrategista",
+   "porque": "A ficha de estilo está pronta e ainda faltam ganchos para o redator.",
+   "consultou_modelo": true,
+   "criador": "PauloJubilut",
+   "tema_id": "frango"
+  },
+  {
+   "posicao": 4,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista"
+   ],
+   "proposto": "redator",
+   "rota_codigo": "redator",
+   "porque": "O relatório, a ficha de estilo e o gancho já estão prontos; falta escrever o roteiro completo.",
+   "consultou_modelo": true,
+   "criador": "PauloJubilut",
+   "tema_id": "frango"
+  },
+  {
+   "posicao": 5,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator"
+   ],
+   "proposto": "revisor",
+   "rota_codigo": "revisor",
+   "porque": "O roteiro está escrito e ainda não passou por verificação.",
+   "consultou_modelo": true,
+   "criador": "PauloJubilut",
+   "tema_id": "frango"
+  },
+  {
+   "posicao": 6,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator",
+    "revisor"
+   ],
+   "proposto": "fim",
+   "rota_codigo": "fim",
+   "porque": "nada pendente",
+   "consultou_modelo": false,
+   "criador": "PauloJubilut",
+   "tema_id": "frango"
+  },
+  {
+   "posicao": 1,
+   "estado_anterior": [],
+   "proposto": "curador",
+   "rota_codigo": "curador",
+   "porque": "O relatório já está pronto; é preciso listar os criadores disponíveis na base para depois escolher um e montar a ficha de estilo.",
+   "consultou_modelo": true,
+   "criador": "CienciaTodoDia",
+   "tema_id": "horario_verao"
+  },
+  {
+   "posicao": 2,
+   "estado_anterior": [
+    "curador"
+   ],
+   "proposto": "estilista",
+   "rota_codigo": "estilista",
+   "porque": "O criador já foi escolhido, mas a ficha de estilo ainda falta para embasar o roteiro.",
+   "consultou_modelo": true,
+   "criador": "CienciaTodoDia",
+   "tema_id": "horario_verao"
+  },
+  {
+   "posicao": 3,
+   "estado_anterior": [
+    "curador",
+    "estilista"
+   ],
+   "proposto": "estrategista",
+   "rota_codigo": "estrategista",
+   "porque": "A ficha de estilo está pronta e ainda não há ganchos propostos para escolher.",
+   "consultou_modelo": true,
+   "criador": "CienciaTodoDia",
+   "tema_id": "horario_verao"
+  },
+  {
+   "posicao": 4,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista"
+   ],
+   "proposto": "redator",
+   "rota_codigo": "redator",
+   "porque": "Relatório, ficha de estilo e gancho escolhido já estão prontos; falta escrever o roteiro completo.",
+   "consultou_modelo": true,
+   "criador": "CienciaTodoDia",
+   "tema_id": "horario_verao"
+  },
+  {
+   "posicao": 5,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator"
+   ],
+   "proposto": "revisor",
+   "rota_codigo": "revisor",
+   "porque": "O roteiro está escrito e ainda não passou pela verificação final.",
+   "consultou_modelo": true,
+   "criador": "CienciaTodoDia",
+   "tema_id": "horario_verao"
+  },
+  {
+   "posicao": 6,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator",
+    "revisor"
+   ],
+   "proposto": "fim",
+   "rota_codigo": "fim",
+   "porque": "nada pendente",
+   "consultou_modelo": false,
+   "criador": "CienciaTodoDia",
+   "tema_id": "horario_verao"
+  },
+  {
+   "posicao": 1,
+   "estado_anterior": [],
+   "proposto": "curador",
+   "rota_codigo": "curador",
+   "porque": "O relatório está pronto, mas ainda faltam criadores listados para escolher e seguir com a ficha de estilo.",
+   "consultou_modelo": true,
+   "criador": "VoceSabia",
+   "tema_id": "frango"
+  },
+  {
+   "posicao": 2,
+   "estado_anterior": [
+    "curador"
+   ],
+   "proposto": "estilista",
+   "rota_codigo": "estilista",
+   "porque": "A ficha de estilo ainda está faltando e o criador VoceSabia já foi escolhido.",
+   "consultou_modelo": true,
+   "criador": "VoceSabia",
+   "tema_id": "frango"
+  },
+  {
+   "posicao": 3,
+   "estado_anterior": [
+    "curador",
+    "estilista"
+   ],
+   "proposto": "estrategista",
+   "rota_codigo": "estrategista",
+   "porque": "A ficha de estilo e o relatório estão prontos e ainda não há gancho proposto para o roteiro.",
+   "consultou_modelo": true,
+   "criador": "VoceSabia",
+   "tema_id": "frango"
+  },
+  {
+   "posicao": 4,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista"
+   ],
+   "proposto": "redator",
+   "rota_codigo": "redator",
+   "porque": "O roteiro está faltando e os insumos necessários já estão prontos.",
+   "consultou_modelo": true,
+   "criador": "VoceSabia",
+   "tema_id": "frango"
+  },
+  {
+   "posicao": 5,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator"
+   ],
+   "proposto": "revisor",
+   "rota_codigo": "revisor",
+   "porque": "O roteiro está escrito e ainda não passou pela verificação do revisor.",
+   "consultou_modelo": true,
+   "criador": "VoceSabia",
+   "tema_id": "frango"
+  },
+  {
+   "posicao": 6,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator",
+    "revisor"
+   ],
+   "proposto": "fim",
+   "rota_codigo": "fim",
+   "porque": "nada pendente",
+   "consultou_modelo": false,
+   "criador": "VoceSabia",
+   "tema_id": "frango"
+  },
+  {
+   "posicao": 1,
+   "estado_anterior": [],
+   "proposto": "curador",
+   "rota_codigo": "curador",
+   "porque": "O relatório está pronto e ainda faltam os criadores disponíveis na base para escolher o estilista.",
+   "consultou_modelo": true,
+   "criador": "Nerdologia",
+   "tema_id": "horario_verao"
+  },
+  {
+   "posicao": 2,
+   "estado_anterior": [
+    "curador"
+   ],
+   "proposto": "estilista",
+   "rota_codigo": "estilista",
+   "porque": "O criador já foi escolhido, mas a ficha de estilo ainda falta.",
+   "consultou_modelo": true,
+   "criador": "Nerdologia",
+   "tema_id": "horario_verao"
+  },
+  {
+   "posicao": 3,
+   "estado_anterior": [
+    "curador",
+    "estilista"
+   ],
+   "proposto": "estrategista",
+   "rota_codigo": "estrategista",
+   "porque": "Ainda não há ganchos propostos nem escolhido, e o redator precisa do gancho para escrever o roteiro.",
+   "consultou_modelo": true,
+   "criador": "Nerdologia",
+   "tema_id": "horario_verao"
+  },
+  {
+   "posicao": 4,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista"
+   ],
+   "proposto": "redator",
+   "rota_codigo": "redator",
+   "porque": "Relatório, ficha de estilo e gancho já estão prontos; falta o roteiro completo.",
+   "consultou_modelo": true,
+   "criador": "Nerdologia",
+   "tema_id": "horario_verao"
+  },
+  {
+   "posicao": 5,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator"
+   ],
+   "proposto": "revisor",
+   "rota_codigo": "revisor",
+   "porque": "O roteiro já foi escrito e precisa ser verificado antes de finalizar.",
+   "consultou_modelo": true,
+   "criador": "Nerdologia",
+   "tema_id": "horario_verao"
+  },
+  {
+   "posicao": 6,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator",
+    "revisor"
+   ],
+   "proposto": "fim",
+   "rota_codigo": "fim",
+   "porque": "nada pendente",
+   "consultou_modelo": false,
+   "criador": "Nerdologia",
+   "tema_id": "horario_verao"
+  },
+  {
+   "posicao": 1,
+   "estado_anterior": [],
+   "proposto": "curador",
+   "rota_codigo": "curador",
+   "porque": "O relatório está pronto e ainda não há criadores listados para escolher a ficha de estilo.",
+   "consultou_modelo": true,
+   "criador": "AtilaIamarino",
+   "tema_id": "horario_verao"
+  },
+  {
+   "posicao": 2,
+   "estado_anterior": [
+    "curador"
+   ],
+   "proposto": "estilista",
+   "rota_codigo": "estilista",
+   "porque": "O criador já foi escolhido e a ficha de estilo ainda está faltando.",
+   "consultou_modelo": true,
+   "criador": "AtilaIamarino",
+   "tema_id": "horario_verao"
+  },
+  {
+   "posicao": 3,
+   "estado_anterior": [
+    "curador",
+    "estilista"
+   ],
+   "proposto": "estrategista",
+   "rota_codigo": "estrategista",
+   "porque": "A ficha de estilo já está pronta, mas ainda não há gancho escolhido, que é a entrada necessária para o redator.",
+   "consultou_modelo": true,
+   "criador": "AtilaIamarino",
+   "tema_id": "horario_verao"
+  },
+  {
+   "posicao": 4,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista"
+   ],
+   "proposto": "redator",
+   "rota_codigo": "redator",
+   "porque": "O relatório, a ficha de estilo e o gancho escolhido já estão prontos; falta escrever o roteiro completo.",
+   "consultou_modelo": true,
+   "criador": "AtilaIamarino",
+   "tema_id": "horario_verao"
+  },
+  {
+   "posicao": 5,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator"
+   ],
+   "proposto": "revisor",
+   "rota_codigo": "revisor",
+   "porque": "O roteiro já está escrito e ainda não passou pela verificação final.",
+   "consultou_modelo": true,
+   "criador": "AtilaIamarino",
+   "tema_id": "horario_verao"
+  },
+  {
+   "posicao": 6,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator",
+    "revisor"
+   ],
+   "proposto": "fim",
+   "rota_codigo": "fim",
+   "porque": "nada pendente",
+   "consultou_modelo": false,
+   "criador": "AtilaIamarino",
+   "tema_id": "horario_verao"
+  },
+  {
+   "posicao": 1,
+   "estado_anterior": [],
+   "proposto": "curador",
+   "rota_codigo": "curador",
+   "porque": "O relatório de pesquisa está pronto; agora é preciso listar os criadores disponíveis na base para escolher um e seguir para a ficha de estilo.",
+   "consultou_modelo": true,
+   "criador": "DrauzioVarella",
+   "tema_id": "horario_verao"
+  },
+  {
+   "posicao": 2,
+   "estado_anterior": [
+    "curador"
+   ],
+   "proposto": "estilista",
+   "rota_codigo": "estilista",
+   "porque": "O criador já foi escolhido e a ficha de estilo ainda está faltando.",
+   "consultou_modelo": true,
+   "criador": "DrauzioVarella",
+   "tema_id": "horario_verao"
+  },
+  {
+   "posicao": 3,
+   "estado_anterior": [
+    "curador",
+    "estilista"
+   ],
+   "proposto": "estrategista",
+   "rota_codigo": "estrategista",
+   "porque": "O relatório e a ficha de estilo já estão prontos, mas ainda não há ganchos propostos para o redator usar.",
+   "consultou_modelo": true,
+   "criador": "DrauzioVarella",
+   "tema_id": "horario_verao"
+  },
+  {
+   "posicao": 4,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista"
+   ],
+   "proposto": "redator",
+   "rota_codigo": "redator",
+   "porque": "Relatório, ficha de estilo e gancho escolhido já estão prontos; falta o roteiro completo.",
+   "consultou_modelo": true,
+   "criador": "DrauzioVarella",
+   "tema_id": "horario_verao"
+  },
+  {
+   "posicao": 5,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator"
+   ],
+   "proposto": "revisor",
+   "rota_codigo": "revisor",
+   "porque": "O roteiro já foi escrito e precisa ser verificado antes de finalizar.",
+   "consultou_modelo": true,
+   "criador": "DrauzioVarella",
+   "tema_id": "horario_verao"
+  },
+  {
+   "posicao": 6,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator",
+    "revisor"
+   ],
+   "proposto": "fim",
+   "rota_codigo": "fim",
+   "porque": "nada pendente",
+   "consultou_modelo": false,
+   "criador": "DrauzioVarella",
+   "tema_id": "horario_verao"
+  },
+  {
+   "posicao": 1,
+   "estado_anterior": [],
+   "proposto": "curador",
+   "rota_codigo": "curador",
+   "porque": "O relatório de pesquisa está pronto, mas ainda é preciso listar os criadores disponíveis na base de transcrições.",
+   "consultou_modelo": true,
+   "criador": "ManualDoMundo",
+   "tema_id": "horario_verao"
+  },
+  {
+   "posicao": 2,
+   "estado_anterior": [
+    "curador"
+   ],
+   "proposto": "estilista",
+   "rota_codigo": "estilista",
+   "porque": "O criador já foi escolhido e a ficha de estilo ainda está faltando.",
+   "consultou_modelo": true,
+   "criador": "ManualDoMundo",
+   "tema_id": "horario_verao"
+  },
+  {
+   "posicao": 3,
+   "estado_anterior": [
+    "curador",
+    "estilista"
+   ],
+   "proposto": "estrategista",
+   "rota_codigo": "estrategista",
+   "porque": "A ficha de estilo está pronta, mas ainda não há ganchos propostos para escolher.",
+   "consultou_modelo": true,
+   "criador": "ManualDoMundo",
+   "tema_id": "horario_verao"
+  },
+  {
+   "posicao": 4,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista"
+   ],
+   "proposto": "redator",
+   "rota_codigo": "redator",
+   "porque": "Relatório, ficha de estilo e gancho escolhido estão prontos; falta escrever o roteiro completo.",
+   "consultou_modelo": true,
+   "criador": "ManualDoMundo",
+   "tema_id": "horario_verao"
+  },
+  {
+   "posicao": 5,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator"
+   ],
+   "proposto": "revisor",
+   "rota_codigo": "revisor",
+   "porque": "O roteiro já está escrito e ainda não passou pela verificação do revisor.",
+   "consultou_modelo": true,
+   "criador": "ManualDoMundo",
+   "tema_id": "horario_verao"
+  },
+  {
+   "posicao": 6,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator",
+    "revisor"
+   ],
+   "proposto": "fim",
+   "rota_codigo": "fim",
+   "porque": "nada pendente",
+   "consultou_modelo": false,
+   "criador": "ManualDoMundo",
+   "tema_id": "horario_verao"
+  },
+  {
+   "posicao": 1,
+   "estado_anterior": [],
+   "proposto": "curador",
+   "rota_codigo": "curador",
+   "porque": "O relatório está pronto e é preciso listar os criadores disponíveis para escolher a base de estilo.",
+   "consultou_modelo": true,
+   "criador": "VoceSabia",
+   "tema_id": "horario_verao"
+  },
+  {
+   "posicao": 2,
+   "estado_anterior": [
+    "curador"
+   ],
+   "proposto": "estilista",
+   "rota_codigo": "estilista",
+   "porque": "A ficha de estilo do criador VoceSabia ainda está faltando e é necessária antes dos ganchos e do roteiro.",
+   "consultou_modelo": true,
+   "criador": "VoceSabia",
+   "tema_id": "horario_verao"
+  },
+  {
+   "posicao": 3,
+   "estado_anterior": [
+    "curador",
+    "estilista"
+   ],
+   "proposto": "estrategista",
+   "rota_codigo": "estrategista",
+   "porque": "Ainda não há ganchos propostos e o roteiro depende de um gancho escolhido.",
+   "consultou_modelo": true,
+   "criador": "VoceSabia",
+   "tema_id": "horario_verao"
+  },
+  {
+   "posicao": 4,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista"
+   ],
+   "proposto": "redator",
+   "rota_codigo": "redator",
+   "porque": "Relatório, ficha de estilo e gancho já estão prontos; falta apenas escrever o roteiro completo.",
+   "consultou_modelo": true,
+   "criador": "VoceSabia",
+   "tema_id": "horario_verao"
+  },
+  {
+   "posicao": 5,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator"
+   ],
+   "proposto": "revisor",
+   "rota_codigo": "revisor",
+   "porque": "O roteiro já está escrito e ninguém o revisou ainda; é preciso verificar antes de encerrar.",
+   "consultou_modelo": true,
+   "criador": "VoceSabia",
+   "tema_id": "horario_verao"
+  },
+  {
+   "posicao": 6,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator",
+    "revisor"
+   ],
+   "proposto": "fim",
+   "rota_codigo": "fim",
+   "porque": "nada pendente",
+   "consultou_modelo": false,
+   "criador": "VoceSabia",
+   "tema_id": "horario_verao"
+  },
+  {
+   "posicao": 1,
+   "estado_anterior": [],
+   "proposto": "curador",
+   "rota_codigo": "curador",
+   "porque": "O relatório está pronto, mas ainda faltam os criadores disponíveis na base para escolher o estilo.",
+   "consultou_modelo": true,
+   "criador": "PauloJubilut",
+   "tema_id": "horario_verao"
+  },
+  {
+   "posicao": 2,
+   "estado_anterior": [
+    "curador"
+   ],
+   "proposto": "estilista",
+   "rota_codigo": "estilista",
+   "porque": "O criador já foi escolhido e a ficha de estilo ainda está faltando.",
+   "consultou_modelo": true,
+   "criador": "PauloJubilut",
+   "tema_id": "horario_verao"
+  },
+  {
+   "posicao": 3,
+   "estado_anterior": [
+    "curador",
+    "estilista"
+   ],
+   "proposto": "estrategista",
+   "rota_codigo": "estrategista",
+   "porque": "A ficha de estilo está pronta e ainda não há ganchos propostos para o roteiro.",
+   "consultou_modelo": true,
+   "criador": "PauloJubilut",
+   "tema_id": "horario_verao"
+  },
+  {
+   "posicao": 4,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista"
+   ],
+   "proposto": "redator",
+   "rota_codigo": "redator",
+   "porque": "Relatório, ficha de estilo e gancho escolhido já estão prontos; falta escrever o roteiro completo.",
+   "consultou_modelo": true,
+   "criador": "PauloJubilut",
+   "tema_id": "horario_verao"
+  },
+  {
+   "posicao": 5,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator"
+   ],
+   "proposto": "revisor",
+   "rota_codigo": "revisor",
+   "porque": "O roteiro já foi escrito e ainda não passou por verificação.",
+   "consultou_modelo": true,
+   "criador": "PauloJubilut",
+   "tema_id": "horario_verao"
+  },
+  {
+   "posicao": 6,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator",
+    "revisor"
+   ],
+   "proposto": "fim",
+   "rota_codigo": "fim",
+   "porque": "nada pendente",
+   "consultou_modelo": false,
+   "criador": "PauloJubilut",
+   "tema_id": "horario_verao"
+  },
+  {
+   "posicao": 1,
+   "estado_anterior": [],
+   "proposto": "curador",
+   "rota_codigo": "curador",
+   "porque": "O relatório está pronto, mas ainda faltam criadores listados para escolher a base de estilo.",
+   "consultou_modelo": true,
+   "criador": "AtilaIamarino",
+   "tema_id": "lentilha"
+  },
+  {
+   "posicao": 2,
+   "estado_anterior": [
+    "curador"
+   ],
+   "proposto": "estilista",
+   "rota_codigo": "estilista",
+   "porque": "O criador já foi escolhido e falta a ficha de estilo, que é a entrada do estrategista.",
+   "consultou_modelo": true,
+   "criador": "AtilaIamarino",
+   "tema_id": "lentilha"
+  },
+  {
+   "posicao": 3,
+   "estado_anterior": [
+    "curador",
+    "estilista"
+   ],
+   "proposto": "estrategista",
+   "rota_codigo": "estrategista",
+   "porque": "A ficha de estilo está pronta, mas ainda faltam ganchos para o redator escrever o roteiro.",
+   "consultou_modelo": true,
+   "criador": "AtilaIamarino",
+   "tema_id": "lentilha"
+  },
+  {
+   "posicao": 4,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista"
+   ],
+   "proposto": "redator",
+   "rota_codigo": "redator",
+   "porque": "O roteiro ainda está faltando e todas as entradas necessárias já estão prontas.",
+   "consultou_modelo": true,
+   "criador": "AtilaIamarino",
+   "tema_id": "lentilha"
+  },
+  {
+   "posicao": 5,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator"
+   ],
+   "proposto": "revisor",
+   "rota_codigo": "revisor",
+   "porque": "O roteiro está escrito e precisa ser verificado antes de finalizar.",
+   "consultou_modelo": true,
+   "criador": "AtilaIamarino",
+   "tema_id": "lentilha"
+  },
+  {
+   "posicao": 6,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator",
+    "revisor"
+   ],
+   "proposto": "fim",
+   "rota_codigo": "fim",
+   "porque": "nada pendente",
+   "consultou_modelo": false,
+   "criador": "AtilaIamarino",
+   "tema_id": "lentilha"
+  },
+  {
+   "posicao": 1,
+   "estado_anterior": [],
+   "proposto": "curador",
+   "rota_codigo": "curador",
+   "porque": "A pesquisa está pronta; agora é preciso listar os criadores disponíveis para escolher um e gerar a ficha de estilo.",
+   "consultou_modelo": true,
+   "criador": "CienciaTodoDia",
+   "tema_id": "lentilha"
+  },
+  {
+   "posicao": 2,
+   "estado_anterior": [
+    "curador"
+   ],
+   "proposto": "estilista",
+   "rota_codigo": "estilista",
+   "porque": "A ficha de estilo ainda falta e o criador já foi escolhido.",
+   "consultou_modelo": true,
+   "criador": "CienciaTodoDia",
+   "tema_id": "lentilha"
+  },
+  {
+   "posicao": 3,
+   "estado_anterior": [
+    "curador",
+    "estilista"
+   ],
+   "proposto": "estrategista",
+   "rota_codigo": "estrategista",
+   "porque": "A ficha de estilo está pronta e ainda não há ganchos propostos para escolher.",
+   "consultou_modelo": true,
+   "criador": "CienciaTodoDia",
+   "tema_id": "lentilha"
+  },
+  {
+   "posicao": 4,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista"
+   ],
+   "proposto": "redator",
+   "rota_codigo": "redator",
+   "porque": "O roteiro ainda falta e todas as entradas necessárias já estão prontas.",
+   "consultou_modelo": true,
+   "criador": "CienciaTodoDia",
+   "tema_id": "lentilha"
+  },
+  {
+   "posicao": 5,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator"
+   ],
+   "proposto": "revisor",
+   "rota_codigo": "revisor",
+   "porque": "O roteiro está escrito e ainda não passou pela verificação do revisor.",
+   "consultou_modelo": true,
+   "criador": "CienciaTodoDia",
+   "tema_id": "lentilha"
+  },
+  {
+   "posicao": 6,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator",
+    "revisor"
+   ],
+   "proposto": "fim",
+   "rota_codigo": "fim",
+   "porque": "nada pendente",
+   "consultou_modelo": false,
+   "criador": "CienciaTodoDia",
+   "tema_id": "lentilha"
+  },
+  {
+   "posicao": 1,
+   "estado_anterior": [],
+   "proposto": "curador",
+   "rota_codigo": "curador",
+   "porque": "A pesquisa está pronta, mas ainda faltam os criadores listados para escolher um criador e montar a ficha de estilo.",
+   "consultou_modelo": true,
+   "criador": "Nerdologia",
+   "tema_id": "lentilha"
+  },
+  {
+   "posicao": 2,
+   "estado_anterior": [
+    "curador"
+   ],
+   "proposto": "estilista",
+   "rota_codigo": "estilista",
+   "porque": "A ficha de estilo ainda está faltando e o criador escolhido já foi definido.",
+   "consultou_modelo": true,
+   "criador": "Nerdologia",
+   "tema_id": "lentilha"
+  },
+  {
+   "posicao": 3,
+   "estado_anterior": [
+    "curador",
+    "estilista"
+   ],
+   "proposto": "estrategista",
+   "rota_codigo": "estrategista",
+   "porque": "A ficha de estilo está pronta e ainda faltam os ganchos para o roteiro.",
+   "consultou_modelo": true,
+   "criador": "Nerdologia",
+   "tema_id": "lentilha"
+  },
+  {
+   "posicao": 4,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista"
+   ],
+   "proposto": "redator",
+   "rota_codigo": "redator",
+   "porque": "O roteiro ainda falta e o relatório, a ficha de estilo e o gancho escolhido já estão prontos.",
+   "consultou_modelo": true,
+   "criador": "Nerdologia",
+   "tema_id": "lentilha"
+  },
+  {
+   "posicao": 5,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator"
+   ],
+   "proposto": "revisor",
+   "rota_codigo": "revisor",
+   "porque": "O roteiro já foi escrito e ainda não passou pela verificação do revisor.",
+   "consultou_modelo": true,
+   "criador": "Nerdologia",
+   "tema_id": "lentilha"
+  },
+  {
+   "posicao": 6,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator",
+    "revisor"
+   ],
+   "proposto": "fim",
+   "rota_codigo": "fim",
+   "porque": "nada pendente",
+   "consultou_modelo": false,
+   "criador": "Nerdologia",
+   "tema_id": "lentilha"
+  },
+  {
+   "posicao": 1,
+   "estado_anterior": [],
+   "proposto": "curador",
+   "rota_codigo": "curador",
+   "porque": "O relatório está pronto e é preciso listar os criadores disponíveis para escolher um e seguir com a ficha de estilo.",
+   "consultou_modelo": true,
+   "criador": "DrauzioVarella",
+   "tema_id": "lentilha"
+  },
+  {
+   "posicao": 2,
+   "estado_anterior": [
+    "curador"
+   ],
+   "proposto": "estilista",
+   "rota_codigo": "estilista",
+   "porque": "A ficha de estilo ainda está faltando e o criador já foi escolhido.",
+   "consultou_modelo": true,
+   "criador": "DrauzioVarella",
+   "tema_id": "lentilha"
+  },
+  {
+   "posicao": 3,
+   "estado_anterior": [
+    "curador",
+    "estilista"
+   ],
+   "proposto": "estrategista",
+   "rota_codigo": "estrategista",
+   "porque": "A ficha de estilo está pronta, mas ainda não há gancho escolhido para o redator escrever o roteiro.",
+   "consultou_modelo": true,
+   "criador": "DrauzioVarella",
+   "tema_id": "lentilha"
+  },
+  {
+   "posicao": 4,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista"
+   ],
+   "proposto": "redator",
+   "rota_codigo": "redator",
+   "porque": "Relatório, ficha de estilo e gancho escolhido estão prontos; falta o roteiro completo.",
+   "consultou_modelo": true,
+   "criador": "DrauzioVarella",
+   "tema_id": "lentilha"
+  },
+  {
+   "posicao": 5,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator"
+   ],
+   "proposto": "revisor",
+   "rota_codigo": "revisor",
+   "porque": "O roteiro já foi escrito e precisa ser verificado antes de encerrar.",
+   "consultou_modelo": true,
+   "criador": "DrauzioVarella",
+   "tema_id": "lentilha"
+  },
+  {
+   "posicao": 6,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator",
+    "revisor"
+   ],
+   "proposto": "fim",
+   "rota_codigo": "fim",
+   "porque": "nada pendente",
+   "consultou_modelo": false,
+   "criador": "DrauzioVarella",
+   "tema_id": "lentilha"
+  },
+  {
+   "posicao": 1,
+   "estado_anterior": [],
+   "proposto": "curador",
+   "rota_codigo": "curador",
+   "porque": "O relatório de pesquisa está pronto e ainda faltam os criadores da base para escolher um e montar a ficha de estilo.",
+   "consultou_modelo": true,
+   "criador": "PauloJubilut",
+   "tema_id": "lentilha"
+  },
+  {
+   "posicao": 2,
+   "estado_anterior": [
+    "curador"
+   ],
+   "proposto": "estilista",
+   "rota_codigo": "estilista",
+   "porque": "A ficha de estilo do criador escolhido ainda está faltando.",
+   "consultou_modelo": true,
+   "criador": "PauloJubilut",
+   "tema_id": "lentilha"
+  },
+  {
+   "posicao": 3,
+   "estado_anterior": [
+    "curador",
+    "estilista"
+   ],
+   "proposto": "estrategista",
+   "rota_codigo": "estrategista",
+   "porque": "A ficha de estilo está pronta e ainda faltam os ganchos para o redator escrever o roteiro.",
+   "consultou_modelo": true,
+   "criador": "PauloJubilut",
+   "tema_id": "lentilha"
+  },
+  {
+   "posicao": 4,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista"
+   ],
+   "proposto": "redator",
+   "rota_codigo": "redator",
+   "porque": "Relatório, ficha de estilo e gancho já estão prontos, e o roteiro ainda falta.",
+   "consultou_modelo": true,
+   "criador": "PauloJubilut",
+   "tema_id": "lentilha"
+  },
+  {
+   "posicao": 5,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator"
+   ],
+   "proposto": "revisor",
+   "rota_codigo": "revisor",
+   "porque": "O roteiro já foi escrito e precisa ser verificado antes de encerrar.",
+   "consultou_modelo": true,
+   "criador": "PauloJubilut",
+   "tema_id": "lentilha"
+  },
+  {
+   "posicao": 6,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator",
+    "revisor"
+   ],
+   "proposto": "fim",
+   "rota_codigo": "fim",
+   "porque": "nada pendente",
+   "consultou_modelo": false,
+   "criador": "PauloJubilut",
+   "tema_id": "lentilha"
+  },
+  {
+   "posicao": 1,
+   "estado_anterior": [],
+   "proposto": "curador",
+   "rota_codigo": "curador",
+   "porque": "O relatório já está pronto e ainda é preciso listar os criadores disponíveis para escolher um e produzir a ficha de estilo.",
+   "consultou_modelo": true,
+   "criador": "CienciaTodoDia",
+   "tema_id": "cartao_credito"
+  },
+  {
+   "posicao": 2,
+   "estado_anterior": [
+    "curador"
+   ],
+   "proposto": "estilista",
+   "rota_codigo": "estilista",
+   "porque": "A ficha de estilo do criador escolhido ainda está faltando e é necessária antes de propor ganchos e escrever o roteiro.",
+   "consultou_modelo": true,
+   "criador": "CienciaTodoDia",
+   "tema_id": "cartao_credito"
+  },
+  {
+   "posicao": 3,
+   "estado_anterior": [
+    "curador",
+    "estilista"
+   ],
+   "proposto": "estrategista",
+   "rota_codigo": "estrategista",
+   "porque": "A ficha de estilo está pronta, mas ainda não há gancho proposto para iniciar o roteiro.",
+   "consultou_modelo": true,
+   "criador": "CienciaTodoDia",
+   "tema_id": "cartao_credito"
+  },
+  {
+   "posicao": 4,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista"
+   ],
+   "proposto": "redator",
+   "rota_codigo": "redator",
+   "porque": "Relatório, ficha de estilo e gancho já estão prontos; falta escrever o roteiro completo.",
+   "consultou_modelo": true,
+   "criador": "CienciaTodoDia",
+   "tema_id": "cartao_credito"
+  },
+  {
+   "posicao": 5,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator"
+   ],
+   "proposto": "revisor",
+   "rota_codigo": "revisor",
+   "porque": "O roteiro já foi escrito e ainda não passou por verificação.",
+   "consultou_modelo": true,
+   "criador": "CienciaTodoDia",
+   "tema_id": "cartao_credito"
+  },
+  {
+   "posicao": 6,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator",
+    "revisor"
+   ],
+   "proposto": "fim",
+   "rota_codigo": "fim",
+   "porque": "nada pendente",
+   "consultou_modelo": false,
+   "criador": "CienciaTodoDia",
+   "tema_id": "cartao_credito"
+  },
+  {
+   "posicao": 1,
+   "estado_anterior": [],
+   "proposto": "curador",
+   "rota_codigo": "curador",
+   "porque": "O relatório está pronto e ainda é preciso listar os criadores disponíveis na base para escolher um e produzir a ficha de estilo.",
+   "consultou_modelo": true,
+   "criador": "VoceSabia",
+   "tema_id": "lentilha"
+  },
+  {
+   "posicao": 2,
+   "estado_anterior": [
+    "curador"
+   ],
+   "proposto": "estilista",
+   "rota_codigo": "estilista",
+   "porque": "A ficha de estilo ainda falta e o criador escolhido já está definido.",
+   "consultou_modelo": true,
+   "criador": "VoceSabia",
+   "tema_id": "lentilha"
+  },
+  {
+   "posicao": 3,
+   "estado_anterior": [
+    "curador",
+    "estilista"
+   ],
+   "proposto": "estrategista",
+   "rota_codigo": "estrategista",
+   "porque": "A ficha de estilo já está pronta e ainda não há ganchos propostos para escolher.",
+   "consultou_modelo": true,
+   "criador": "VoceSabia",
+   "tema_id": "lentilha"
+  },
+  {
+   "posicao": 4,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista"
+   ],
+   "proposto": "redator",
+   "rota_codigo": "redator",
+   "porque": "O roteiro está faltando e todas as entradas necessárias já estão prontas.",
+   "consultou_modelo": true,
+   "criador": "VoceSabia",
+   "tema_id": "lentilha"
+  },
+  {
+   "posicao": 5,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator"
+   ],
+   "proposto": "revisor",
+   "rota_codigo": "revisor",
+   "porque": "O roteiro já está escrito e ninguém o avaliou ainda; é hora de verificar antes de encerrar.",
+   "consultou_modelo": true,
+   "criador": "VoceSabia",
+   "tema_id": "lentilha"
+  },
+  {
+   "posicao": 6,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator",
+    "revisor"
+   ],
+   "proposto": "fim",
+   "rota_codigo": "fim",
+   "porque": "nada pendente",
+   "consultou_modelo": false,
+   "criador": "VoceSabia",
+   "tema_id": "lentilha"
+  },
+  {
+   "posicao": 1,
+   "estado_anterior": [],
+   "proposto": "curador",
+   "rota_codigo": "curador",
+   "porque": "O relatório já está pronto e agora é preciso listar os criadores disponíveis para escolher um e montar a ficha de estilo.",
+   "consultou_modelo": true,
+   "criador": "Nerdologia",
+   "tema_id": "cartao_credito"
+  },
+  {
+   "posicao": 2,
+   "estado_anterior": [
+    "curador"
+   ],
+   "proposto": "estilista",
+   "rota_codigo": "estilista",
+   "porque": "A ficha de estilo do criador escolhido ainda está faltando.",
+   "consultou_modelo": true,
+   "criador": "Nerdologia",
+   "tema_id": "cartao_credito"
+  },
+  {
+   "posicao": 3,
+   "estado_anterior": [
+    "curador",
+    "estilista"
+   ],
+   "proposto": "estrategista",
+   "rota_codigo": "estrategista",
+   "porque": "A ficha de estilo está pronta, mas ainda não há ganchos propostos para o roteiro.",
+   "consultou_modelo": true,
+   "criador": "Nerdologia",
+   "tema_id": "cartao_credito"
+  },
+  {
+   "posicao": 4,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista"
+   ],
+   "proposto": "redator",
+   "rota_codigo": "redator",
+   "porque": "Relatório, ficha de estilo e gancho já estão prontos, então cabe ao redator escrever o roteiro completo.",
+   "consultou_modelo": true,
+   "criador": "Nerdologia",
+   "tema_id": "cartao_credito"
+  },
+  {
+   "posicao": 5,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator"
+   ],
+   "proposto": "revisor",
+   "rota_codigo": "revisor",
+   "porque": "O roteiro já foi escrito e precisa ser verificado antes de finalizar.",
+   "consultou_modelo": true,
+   "criador": "Nerdologia",
+   "tema_id": "cartao_credito"
+  },
+  {
+   "posicao": 6,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator",
+    "revisor"
+   ],
+   "proposto": "fim",
+   "rota_codigo": "fim",
+   "porque": "nada pendente",
+   "consultou_modelo": false,
+   "criador": "Nerdologia",
+   "tema_id": "cartao_credito"
+  },
+  {
+   "posicao": 1,
+   "estado_anterior": [],
+   "proposto": "curador",
+   "rota_codigo": "curador",
+   "porque": "O relatório de pesquisa está pronto, mas ainda não há criadores listados para escolher e seguir com a ficha de estilo.",
+   "consultou_modelo": true,
+   "criador": "ManualDoMundo",
+   "tema_id": "lentilha"
+  },
+  {
+   "posicao": 2,
+   "estado_anterior": [
+    "curador"
+   ],
+   "proposto": "estilista",
+   "rota_codigo": "estilista",
+   "porque": "O criador já foi escolhido e a ficha de estilo ainda falta.",
+   "consultou_modelo": true,
+   "criador": "ManualDoMundo",
+   "tema_id": "lentilha"
+  },
+  {
+   "posicao": 3,
+   "estado_anterior": [
+    "curador",
+    "estilista"
+   ],
+   "proposto": "estrategista",
+   "rota_codigo": "estrategista",
+   "porque": "A ficha de estilo está pronta, mas ainda não há ganchos propostos para escolher antes da redação.",
+   "consultou_modelo": true,
+   "criador": "ManualDoMundo",
+   "tema_id": "lentilha"
+  },
+  {
+   "posicao": 4,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista"
+   ],
+   "proposto": "redator",
+   "rota_codigo": "redator",
+   "porque": "O relatório, a ficha de estilo e o gancho já estão prontos, então é hora de escrever o roteiro completo.",
+   "consultou_modelo": true,
+   "criador": "ManualDoMundo",
+   "tema_id": "lentilha"
+  },
+  {
+   "posicao": 5,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator"
+   ],
+   "proposto": "revisor",
+   "rota_codigo": "revisor",
+   "porque": "O roteiro já foi escrito e ainda não passou por verificação.",
+   "consultou_modelo": true,
+   "criador": "ManualDoMundo",
+   "tema_id": "lentilha"
+  },
+  {
+   "posicao": 6,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator",
+    "revisor"
+   ],
+   "proposto": "fim",
+   "rota_codigo": "fim",
+   "porque": "nada pendente",
+   "consultou_modelo": false,
+   "criador": "ManualDoMundo",
+   "tema_id": "lentilha"
+  },
+  {
+   "posicao": 1,
+   "estado_anterior": [],
+   "proposto": "curador",
+   "rota_codigo": "curador",
+   "porque": "O relatório já está pronto e ainda é preciso listar os criadores disponíveis na base de transcrições.",
+   "consultou_modelo": true,
+   "criador": "DrauzioVarella",
+   "tema_id": "cartao_credito"
+  },
+  {
+   "posicao": 2,
+   "estado_anterior": [
+    "curador"
+   ],
+   "proposto": "estilista",
+   "rota_codigo": "estilista",
+   "porque": "A ficha de estilo ainda está faltando e o criador já foi escolhido.",
+   "consultou_modelo": true,
+   "criador": "DrauzioVarella",
+   "tema_id": "cartao_credito"
+  },
+  {
+   "posicao": 3,
+   "estado_anterior": [
+    "curador",
+    "estilista"
+   ],
+   "proposto": "estrategista",
+   "rota_codigo": "estrategista",
+   "porque": "A ficha de estilo está pronta, mas ainda faltam ganchos propostos para o redator escrever o roteiro.",
+   "consultou_modelo": true,
+   "criador": "DrauzioVarella",
+   "tema_id": "cartao_credito"
+  },
+  {
+   "posicao": 4,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista"
+   ],
+   "proposto": "redator",
+   "rota_codigo": "redator",
+   "porque": "Relatório, ficha de estilo e gancho escolhido estão prontos; falta escrever o roteiro completo.",
+   "consultou_modelo": true,
+   "criador": "DrauzioVarella",
+   "tema_id": "cartao_credito"
+  },
+  {
+   "posicao": 5,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator"
+   ],
+   "proposto": "revisor",
+   "rota_codigo": "revisor",
+   "porque": "O roteiro já foi escrito e precisa ser verificado antes de encerrar.",
+   "consultou_modelo": true,
+   "criador": "DrauzioVarella",
+   "tema_id": "cartao_credito"
+  },
+  {
+   "posicao": 6,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator",
+    "revisor"
+   ],
+   "proposto": "fim",
+   "rota_codigo": "fim",
+   "porque": "nada pendente",
+   "consultou_modelo": false,
+   "criador": "DrauzioVarella",
+   "tema_id": "cartao_credito"
+  },
+  {
+   "posicao": 1,
+   "estado_anterior": [],
+   "proposto": "curador",
+   "rota_codigo": "curador",
+   "porque": "A pesquisa está pronta e ainda é preciso listar os criadores disponíveis para escolher um e montar a ficha de estilo.",
+   "consultou_modelo": true,
+   "criador": "AtilaIamarino",
+   "tema_id": "cartao_credito"
+  },
+  {
+   "posicao": 2,
+   "estado_anterior": [
+    "curador"
+   ],
+   "proposto": "estilista",
+   "rota_codigo": "estilista",
+   "porque": "A ficha de estilo ainda está faltando e é necessária antes de propor ganchos e escrever o roteiro.",
+   "consultou_modelo": true,
+   "criador": "AtilaIamarino",
+   "tema_id": "cartao_credito"
+  },
+  {
+   "posicao": 3,
+   "estado_anterior": [
+    "curador",
+    "estilista"
+   ],
+   "proposto": "estrategista",
+   "rota_codigo": "estrategista",
+   "porque": "A ficha de estilo está pronta e ainda faltam ganchos para o redator escrever o roteiro.",
+   "consultou_modelo": true,
+   "criador": "AtilaIamarino",
+   "tema_id": "cartao_credito"
+  },
+  {
+   "posicao": 4,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista"
+   ],
+   "proposto": "redator",
+   "rota_codigo": "redator",
+   "porque": "Relatório, ficha de estilo e gancho já estão prontos; falta escrever o roteiro completo.",
+   "consultou_modelo": true,
+   "criador": "AtilaIamarino",
+   "tema_id": "cartao_credito"
+  },
+  {
+   "posicao": 5,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator"
+   ],
+   "proposto": "revisor",
+   "rota_codigo": "revisor",
+   "porque": "O roteiro está escrito e ainda não passou por verificação.",
+   "consultou_modelo": true,
+   "criador": "AtilaIamarino",
+   "tema_id": "cartao_credito"
+  },
+  {
+   "posicao": 6,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator",
+    "revisor"
+   ],
+   "proposto": "fim",
+   "rota_codigo": "fim",
+   "porque": "nada pendente",
+   "consultou_modelo": false,
+   "criador": "AtilaIamarino",
+   "tema_id": "cartao_credito"
+  },
+  {
+   "posicao": 1,
+   "estado_anterior": [],
+   "proposto": "curador",
+   "rota_codigo": "curador",
+   "porque": "O relatório de pesquisa já está pronto e agora é preciso listar os criadores disponíveis para escolher a base de estilo.",
+   "consultou_modelo": true,
+   "criador": "ManualDoMundo",
+   "tema_id": "cartao_credito"
+  },
+  {
+   "posicao": 2,
+   "estado_anterior": [
+    "curador"
+   ],
+   "proposto": "estilista",
+   "rota_codigo": "estilista",
+   "porque": "A ficha de estilo ainda falta e é necessária antes de propor ganchos.",
+   "consultou_modelo": true,
+   "criador": "ManualDoMundo",
+   "tema_id": "cartao_credito"
+  },
+  {
+   "posicao": 3,
+   "estado_anterior": [
+    "curador",
+    "estilista"
+   ],
+   "proposto": "estrategista",
+   "rota_codigo": "estrategista",
+   "porque": "A ficha de estilo está pronta e ainda não há ganchos propostos para o roteiro.",
+   "consultou_modelo": true,
+   "criador": "ManualDoMundo",
+   "tema_id": "cartao_credito"
+  },
+  {
+   "posicao": 4,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista"
+   ],
+   "proposto": "redator",
+   "rota_codigo": "redator",
+   "porque": "O roteiro ainda está faltando e já há relatório, ficha de estilo e gancho escolhido.",
+   "consultou_modelo": true,
+   "criador": "ManualDoMundo",
+   "tema_id": "cartao_credito"
+  },
+  {
+   "posicao": 5,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator"
+   ],
+   "proposto": "revisor",
+   "rota_codigo": "revisor",
+   "porque": "O roteiro já foi escrito e ainda não passou pela verificação final.",
+   "consultou_modelo": true,
+   "criador": "ManualDoMundo",
+   "tema_id": "cartao_credito"
+  },
+  {
+   "posicao": 6,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator",
+    "revisor"
+   ],
+   "proposto": "fim",
+   "rota_codigo": "fim",
+   "porque": "nada pendente",
+   "consultou_modelo": false,
+   "criador": "ManualDoMundo",
+   "tema_id": "cartao_credito"
+  },
+  {
+   "posicao": 1,
+   "estado_anterior": [],
+   "proposto": "curador",
+   "rota_codigo": "curador",
+   "porque": "O relatório já está pronto, mas ainda faltam listar os criadores disponíveis para escolher a base de estilo.",
+   "consultou_modelo": true,
+   "criador": "VoceSabia",
+   "tema_id": "cartao_credito"
+  },
+  {
+   "posicao": 2,
+   "estado_anterior": [
+    "curador"
+   ],
+   "proposto": "estilista",
+   "rota_codigo": "estilista",
+   "porque": "A ficha de estilo ainda está faltando e o criador VoceSabia já foi escolhido.",
+   "consultou_modelo": true,
+   "criador": "VoceSabia",
+   "tema_id": "cartao_credito"
+  },
+  {
+   "posicao": 3,
+   "estado_anterior": [
+    "curador",
+    "estilista"
+   ],
+   "proposto": "estrategista",
+   "rota_codigo": "estrategista",
+   "porque": "O relatório e a ficha de estilo já estão prontos, mas ainda não há gancho proposto para o redator usar.",
+   "consultou_modelo": true,
+   "criador": "VoceSabia",
+   "tema_id": "cartao_credito"
+  },
+  {
+   "posicao": 4,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista"
+   ],
+   "proposto": "redator",
+   "rota_codigo": "redator",
+   "porque": "O roteiro ainda está faltando e todas as entradas necessárias já estão prontas.",
+   "consultou_modelo": true,
+   "criador": "VoceSabia",
+   "tema_id": "cartao_credito"
+  },
+  {
+   "posicao": 5,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator"
+   ],
+   "proposto": "revisor",
+   "rota_codigo": "revisor",
+   "porque": "O roteiro já está escrito e ainda não passou por verificação.",
+   "consultou_modelo": true,
+   "criador": "VoceSabia",
+   "tema_id": "cartao_credito"
+  },
+  {
+   "posicao": 6,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator",
+    "revisor"
+   ],
+   "proposto": "fim",
+   "rota_codigo": "fim",
+   "porque": "nada pendente",
+   "consultou_modelo": false,
+   "criador": "VoceSabia",
+   "tema_id": "cartao_credito"
+  },
+  {
+   "posicao": 1,
+   "estado_anterior": [],
+   "proposto": "curador",
+   "rota_codigo": "curador",
+   "porque": "O relatório já está pronto, mas ainda faltam criadores listados para escolher e gerar a ficha de estilo.",
+   "consultou_modelo": true,
+   "criador": "PauloJubilut",
+   "tema_id": "cartao_credito"
+  },
+  {
+   "posicao": 2,
+   "estado_anterior": [
+    "curador"
+   ],
+   "proposto": "estilista",
+   "rota_codigo": "estilista",
+   "porque": "O criador já foi escolhido e a ficha de estilo ainda falta.",
+   "consultou_modelo": true,
+   "criador": "PauloJubilut",
+   "tema_id": "cartao_credito"
+  },
+  {
+   "posicao": 3,
+   "estado_anterior": [
+    "curador",
+    "estilista"
+   ],
+   "proposto": "estrategista",
+   "rota_codigo": "estrategista",
+   "porque": "A ficha de estilo está pronta e ainda não há ganchos propostos para escolher antes de redigir o roteiro.",
+   "consultou_modelo": true,
+   "criador": "PauloJubilut",
+   "tema_id": "cartao_credito"
+  },
+  {
+   "posicao": 4,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista"
+   ],
+   "proposto": "redator",
+   "rota_codigo": "redator",
+   "porque": "O roteiro ainda falta e todas as entradas necessárias (relatório, ficha de estilo e gancho escolhido) já estão prontas.",
+   "consultou_modelo": true,
+   "criador": "PauloJubilut",
+   "tema_id": "cartao_credito"
+  },
+  {
+   "posicao": 5,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator"
+   ],
+   "proposto": "revisor",
+   "rota_codigo": "revisor",
+   "porque": "O roteiro está escrito e ainda não foi verificado; falta a revisão antes de encerrar.",
+   "consultou_modelo": true,
+   "criador": "PauloJubilut",
+   "tema_id": "cartao_credito"
+  },
+  {
+   "posicao": 6,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator",
+    "revisor"
+   ],
+   "proposto": "fim",
+   "rota_codigo": "fim",
+   "porque": "nada pendente",
+   "consultou_modelo": false,
+   "criador": "PauloJubilut",
+   "tema_id": "cartao_credito"
+  },
+  {
+   "posicao": 1,
+   "estado_anterior": [],
+   "proposto": "curador",
+   "rota_codigo": "curador",
+   "porque": "A pesquisa já está pronta e ainda é preciso listar os criadores disponíveis na base para escolher um e seguir com a ficha de estilo.",
+   "consultou_modelo": true,
+   "criador": "CienciaTodoDia",
+   "tema_id": "emoji"
+  },
+  {
+   "posicao": 2,
+   "estado_anterior": [
+    "curador"
+   ],
+   "proposto": "estilista",
+   "rota_codigo": "estilista",
+   "porque": "O criador já foi escolhido e a ficha de estilo ainda está faltando para liberar ganchos e roteiro.",
+   "consultou_modelo": true,
+   "criador": "CienciaTodoDia",
+   "tema_id": "emoji"
+  },
+  {
+   "posicao": 3,
+   "estado_anterior": [
+    "curador",
+    "estilista"
+   ],
+   "proposto": "estrategista",
+   "rota_codigo": "estrategista",
+   "porque": "A ficha de estilo está pronta e ainda faltam os ganchos para o roteiro.",
+   "consultou_modelo": true,
+   "criador": "CienciaTodoDia",
+   "tema_id": "emoji"
+  },
+  {
+   "posicao": 4,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista"
+   ],
+   "proposto": "redator",
+   "rota_codigo": "redator",
+   "porque": "O roteiro ainda está faltando e o relatório, a ficha de estilo e o gancho já estão prontos.",
+   "consultou_modelo": true,
+   "criador": "CienciaTodoDia",
+   "tema_id": "emoji"
+  },
+  {
+   "posicao": 5,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator"
+   ],
+   "proposto": "revisor",
+   "rota_codigo": "revisor",
+   "porque": "O roteiro está escrito e ainda não passou pela verificação.",
+   "consultou_modelo": true,
+   "criador": "CienciaTodoDia",
+   "tema_id": "emoji"
+  },
+  {
+   "posicao": 6,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator",
+    "revisor"
+   ],
+   "proposto": "fim",
+   "rota_codigo": "fim",
+   "porque": "nada pendente",
+   "consultou_modelo": false,
+   "criador": "CienciaTodoDia",
+   "tema_id": "emoji"
+  },
+  {
+   "posicao": 1,
+   "estado_anterior": [],
+   "proposto": "curador",
+   "rota_codigo": "curador",
+   "porque": "O relatório de pesquisa está pronto, mas ainda não há criadores listados nem criador escolhido para gerar a ficha de estilo.",
+   "consultou_modelo": true,
+   "criador": "AtilaIamarino",
+   "tema_id": "emoji"
+  },
+  {
+   "posicao": 2,
+   "estado_anterior": [
+    "curador"
+   ],
+   "proposto": "estilista",
+   "rota_codigo": "estilista",
+   "porque": "A ficha de estilo do criador escolhido está faltando e é entrada necessária para o gancho e o roteiro.",
+   "consultou_modelo": true,
+   "criador": "AtilaIamarino",
+   "tema_id": "emoji"
+  },
+  {
+   "posicao": 3,
+   "estado_anterior": [
+    "curador",
+    "estilista"
+   ],
+   "proposto": "estrategista",
+   "rota_codigo": "estrategista",
+   "porque": "A ficha de estilo está pronta e ainda faltam ganchos para escolher antes de escrever o roteiro.",
+   "consultou_modelo": true,
+   "criador": "AtilaIamarino",
+   "tema_id": "emoji"
+  },
+  {
+   "posicao": 4,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista"
+   ],
+   "proposto": "redator",
+   "rota_codigo": "redator",
+   "porque": "Relatório, ficha de estilo e gancho já estão prontos; falta escrever o roteiro completo.",
+   "consultou_modelo": true,
+   "criador": "AtilaIamarino",
+   "tema_id": "emoji"
+  },
+  {
+   "posicao": 5,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator"
+   ],
+   "proposto": "revisor",
+   "rota_codigo": "revisor",
+   "porque": "O roteiro está escrito e precisa ser verificado antes de finalizar.",
+   "consultou_modelo": true,
+   "criador": "AtilaIamarino",
+   "tema_id": "emoji"
+  },
+  {
+   "posicao": 6,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator",
+    "revisor"
+   ],
+   "proposto": "fim",
+   "rota_codigo": "fim",
+   "porque": "nada pendente",
+   "consultou_modelo": false,
+   "criador": "AtilaIamarino",
+   "tema_id": "emoji"
+  },
+  {
+   "posicao": 1,
+   "estado_anterior": [],
+   "proposto": "curador",
+   "rota_codigo": "curador",
+   "porque": "O relatório está pronto, mas ainda faltam os criadores disponíveis para escolher o estilo.",
+   "consultou_modelo": true,
+   "criador": "DrauzioVarella",
+   "tema_id": "emoji"
+  },
+  {
+   "posicao": 2,
+   "estado_anterior": [
+    "curador"
+   ],
+   "proposto": "estilista",
+   "rota_codigo": "estilista",
+   "porque": "A ficha de estilo ainda falta e o criador escolhido já foi definido.",
+   "consultou_modelo": true,
+   "criador": "DrauzioVarella",
+   "tema_id": "emoji"
+  },
+  {
+   "posicao": 3,
+   "estado_anterior": [
+    "curador",
+    "estilista"
+   ],
+   "proposto": "estrategista",
+   "rota_codigo": "estrategista",
+   "porque": "A ficha de estilo está pronta e ainda faltam ganchos para escolher antes de redigir o roteiro.",
+   "consultou_modelo": true,
+   "criador": "DrauzioVarella",
+   "tema_id": "emoji"
+  },
+  {
+   "posicao": 4,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista"
+   ],
+   "proposto": "redator",
+   "rota_codigo": "redator",
+   "porque": "O relatório, a ficha de estilo e o gancho escolhido já estão prontos, e o roteiro ainda falta.",
+   "consultou_modelo": true,
+   "criador": "DrauzioVarella",
+   "tema_id": "emoji"
+  },
+  {
+   "posicao": 5,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator"
+   ],
+   "proposto": "revisor",
+   "rota_codigo": "revisor",
+   "porque": "O roteiro já está escrito e o revisor ainda não o verificou.",
+   "consultou_modelo": true,
+   "criador": "DrauzioVarella",
+   "tema_id": "emoji"
+  },
+  {
+   "posicao": 6,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator",
+    "revisor"
+   ],
+   "proposto": "fim",
+   "rota_codigo": "fim",
+   "porque": "nada pendente",
+   "consultou_modelo": false,
+   "criador": "DrauzioVarella",
+   "tema_id": "emoji"
+  },
+  {
+   "posicao": 1,
+   "estado_anterior": [],
+   "proposto": "curador",
+   "rota_codigo": "curador",
+   "porque": "O relatório está pronto e ainda faltam criadores listados para escolher o estilo.",
+   "consultou_modelo": true,
+   "criador": "Nerdologia",
+   "tema_id": "emoji"
+  },
+  {
+   "posicao": 2,
+   "estado_anterior": [
+    "curador"
+   ],
+   "proposto": "estilista",
+   "rota_codigo": "estilista",
+   "porque": "A ficha de estilo do criador escolhido ainda está faltando.",
+   "consultou_modelo": true,
+   "criador": "Nerdologia",
+   "tema_id": "emoji"
+  },
+  {
+   "posicao": 3,
+   "estado_anterior": [
+    "curador",
+    "estilista"
+   ],
+   "proposto": "estrategista",
+   "rota_codigo": "estrategista",
+   "porque": "A ficha de estilo está pronta e ainda não há ganchos propostos para o roteiro.",
+   "consultou_modelo": true,
+   "criador": "Nerdologia",
+   "tema_id": "emoji"
+  },
+  {
+   "posicao": 4,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista"
+   ],
+   "proposto": "redator",
+   "rota_codigo": "redator",
+   "porque": "O roteiro ainda está faltando e o relatório, a ficha de estilo e o gancho escolhido já estão prontos.",
+   "consultou_modelo": true,
+   "criador": "Nerdologia",
+   "tema_id": "emoji"
+  },
+  {
+   "posicao": 5,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator"
+   ],
+   "proposto": "revisor",
+   "rota_codigo": "revisor",
+   "porque": "O roteiro já foi escrito e ainda não passou por verificação.",
+   "consultou_modelo": true,
+   "criador": "Nerdologia",
+   "tema_id": "emoji"
+  },
+  {
+   "posicao": 6,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator",
+    "revisor"
+   ],
+   "proposto": "fim",
+   "rota_codigo": "fim",
+   "porque": "nada pendente",
+   "consultou_modelo": false,
+   "criador": "Nerdologia",
+   "tema_id": "emoji"
+  },
+  {
+   "posicao": 1,
+   "estado_anterior": [],
+   "proposto": "curador",
+   "rota_codigo": "curador",
+   "porque": "O relatório está pronto, mas nenhum criador foi listado ainda, e sem isso não há como montar a ficha de estilo.",
+   "consultou_modelo": true,
+   "criador": "VoceSabia",
+   "tema_id": "emoji"
+  },
+  {
+   "posicao": 2,
+   "estado_anterior": [
+    "curador"
+   ],
+   "proposto": "estilista",
+   "rota_codigo": "estilista",
+   "porque": "O criador VoceSabia já foi escolhido e a ficha de estilo ainda está faltando.",
+   "consultou_modelo": true,
+   "criador": "VoceSabia",
+   "tema_id": "emoji"
+  },
+  {
+   "posicao": 3,
+   "estado_anterior": [
+    "curador",
+    "estilista"
+   ],
+   "proposto": "estrategista",
+   "rota_codigo": "estrategista",
+   "porque": "A ficha de estilo e o relatório já estão prontos, mas ainda não há gancho proposto para o roteiro.",
+   "consultou_modelo": true,
+   "criador": "VoceSabia",
+   "tema_id": "emoji"
+  },
+  {
+   "posicao": 4,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista"
+   ],
+   "proposto": "redator",
+   "rota_codigo": "redator",
+   "porque": "O roteiro está faltando e o relatório, a ficha de estilo e o gancho já estão prontos.",
+   "consultou_modelo": true,
+   "criador": "VoceSabia",
+   "tema_id": "emoji"
+  },
+  {
+   "posicao": 5,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator"
+   ],
+   "proposto": "revisor",
+   "rota_codigo": "revisor",
+   "porque": "O roteiro está pronto e ainda não passou por verificação.",
+   "consultou_modelo": true,
+   "criador": "VoceSabia",
+   "tema_id": "emoji"
+  },
+  {
+   "posicao": 6,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator",
+    "revisor"
+   ],
+   "proposto": "fim",
+   "rota_codigo": "fim",
+   "porque": "nada pendente",
+   "consultou_modelo": false,
+   "criador": "VoceSabia",
+   "tema_id": "emoji"
+  },
+  {
+   "posicao": 1,
+   "estado_anterior": [],
+   "proposto": "curador",
+   "rota_codigo": "curador",
+   "porque": "O relatório já está pronto, mas ainda faltam os criadores disponíveis para escolher a base de estilo.",
+   "consultou_modelo": true,
+   "criador": "ManualDoMundo",
+   "tema_id": "emoji"
+  },
+  {
+   "posicao": 2,
+   "estado_anterior": [
+    "curador"
+   ],
+   "proposto": "estilista",
+   "rota_codigo": "estilista",
+   "porque": "O criador ManualDoMundo já foi escolhido, mas a ficha de estilo ainda falta para embasar o gancho e o roteiro.",
+   "consultou_modelo": true,
+   "criador": "ManualDoMundo",
+   "tema_id": "emoji"
+  },
+  {
+   "posicao": 3,
+   "estado_anterior": [
+    "curador",
+    "estilista"
+   ],
+   "proposto": "estrategista",
+   "rota_codigo": "estrategista",
+   "porque": "O relatório e a ficha de estilo já estão prontos, mas ainda não há nenhum gancho proposto nem escolhido para o redator usar.",
+   "consultou_modelo": true,
+   "criador": "ManualDoMundo",
+   "tema_id": "emoji"
+  },
+  {
+   "posicao": 4,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista"
+   ],
+   "proposto": "redator",
+   "rota_codigo": "redator",
+   "porque": "Relatório, ficha de estilo e gancho escolhido já estão prontos; falta apenas escrever o roteiro completo.",
+   "consultou_modelo": true,
+   "criador": "ManualDoMundo",
+   "tema_id": "emoji"
+  },
+  {
+   "posicao": 5,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator"
+   ],
+   "proposto": "revisor",
+   "rota_codigo": "revisor",
+   "porque": "O roteiro está escrito e ainda não passou por verificação.",
+   "consultou_modelo": true,
+   "criador": "ManualDoMundo",
+   "tema_id": "emoji"
+  },
+  {
+   "posicao": 6,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator",
+    "revisor"
+   ],
+   "proposto": "fim",
+   "rota_codigo": "fim",
+   "porque": "nada pendente",
+   "consultou_modelo": false,
+   "criador": "ManualDoMundo",
+   "tema_id": "emoji"
+  },
+  {
+   "posicao": 1,
+   "estado_anterior": [],
+   "proposto": "curador",
+   "rota_codigo": "curador",
+   "porque": "O relatório de pesquisa já está pronto e agora é preciso listar os criadores disponíveis na base para escolher um e montar a ficha de estilo.",
+   "consultou_modelo": true,
+   "criador": "CienciaTodoDia",
+   "tema_id": "curriculo"
+  },
+  {
+   "posicao": 2,
+   "estado_anterior": [
+    "curador"
+   ],
+   "proposto": "estilista",
+   "rota_codigo": "estilista",
+   "porque": "A ficha de estilo ainda falta e é necessária antes de propor ganchos e escrever o roteiro.",
+   "consultou_modelo": true,
+   "criador": "CienciaTodoDia",
+   "tema_id": "curriculo"
+  },
+  {
+   "posicao": 3,
+   "estado_anterior": [
+    "curador",
+    "estilista"
+   ],
+   "proposto": "estrategista",
+   "rota_codigo": "estrategista",
+   "porque": "A ficha de estilo está pronta e ainda faltam ganchos para escolher antes de redigir o roteiro.",
+   "consultou_modelo": true,
+   "criador": "CienciaTodoDia",
+   "tema_id": "curriculo"
+  },
+  {
+   "posicao": 4,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista"
+   ],
+   "proposto": "redator",
+   "rota_codigo": "redator",
+   "porque": "Relatório, ficha de estilo e gancho escolhido já estão prontos, então é hora de escrever o roteiro completo.",
+   "consultou_modelo": true,
+   "criador": "CienciaTodoDia",
+   "tema_id": "curriculo"
+  },
+  {
+   "posicao": 5,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator"
+   ],
+   "proposto": "revisor",
+   "rota_codigo": "revisor",
+   "porque": "O roteiro já foi escrito e nenhum especialista foi rejeitado; falta a verificação final do revisor.",
+   "consultou_modelo": true,
+   "criador": "CienciaTodoDia",
+   "tema_id": "curriculo"
+  },
+  {
+   "posicao": 6,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator",
+    "revisor"
+   ],
+   "proposto": "fim",
+   "rota_codigo": "fim",
+   "porque": "nada pendente",
+   "consultou_modelo": false,
+   "criador": "CienciaTodoDia",
+   "tema_id": "curriculo"
+  },
+  {
+   "posicao": 1,
+   "estado_anterior": [],
+   "proposto": "curador",
+   "rota_codigo": "curador",
+   "porque": "O relatório está pronto e é preciso listar os criadores disponíveis para escolher a base de estilo.",
+   "consultou_modelo": true,
+   "criador": "PauloJubilut",
+   "tema_id": "emoji"
+  },
+  {
+   "posicao": 2,
+   "estado_anterior": [
+    "curador"
+   ],
+   "proposto": "estilista",
+   "rota_codigo": "estilista",
+   "porque": "A ficha de estilo do criador escolhido ainda está faltando.",
+   "consultou_modelo": true,
+   "criador": "PauloJubilut",
+   "tema_id": "emoji"
+  },
+  {
+   "posicao": 3,
+   "estado_anterior": [
+    "curador",
+    "estilista"
+   ],
+   "proposto": "estrategista",
+   "rota_codigo": "estrategista",
+   "porque": "A ficha de estilo está pronta, mas ainda não há ganchos propostos para o roteiro.",
+   "consultou_modelo": true,
+   "criador": "PauloJubilut",
+   "tema_id": "emoji"
+  },
+  {
+   "posicao": 4,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista"
+   ],
+   "proposto": "redator",
+   "rota_codigo": "redator",
+   "porque": "O relatório, a ficha de estilo e o gancho escolhido já estão prontos; falta escrever o roteiro completo.",
+   "consultou_modelo": true,
+   "criador": "PauloJubilut",
+   "tema_id": "emoji"
+  },
+  {
+   "posicao": 5,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator"
+   ],
+   "proposto": "revisor",
+   "rota_codigo": "revisor",
+   "porque": "O roteiro está escrito e ainda não passou por verificação; o revisor precisa avaliá-lo antes de encerrar.",
+   "consultou_modelo": true,
+   "criador": "PauloJubilut",
+   "tema_id": "emoji"
+  },
+  {
+   "posicao": 6,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator",
+    "revisor"
+   ],
+   "proposto": "fim",
+   "rota_codigo": "fim",
+   "porque": "nada pendente",
+   "consultou_modelo": false,
+   "criador": "PauloJubilut",
+   "tema_id": "emoji"
+  },
+  {
+   "posicao": 1,
+   "estado_anterior": [],
+   "proposto": "curador",
+   "rota_codigo": "curador",
+   "porque": "A pesquisa está pronta, mas ainda é preciso listar os criadores disponíveis para escolher um criador e produzir a ficha de estilo.",
+   "consultou_modelo": true,
+   "criador": "AtilaIamarino",
+   "tema_id": "curriculo"
+  },
+  {
+   "posicao": 2,
+   "estado_anterior": [
+    "curador"
+   ],
+   "proposto": "estilista",
+   "rota_codigo": "estilista",
+   "porque": "O criador já foi escolhido e a ficha de estilo ainda está faltando para liberar as próximas etapas.",
+   "consultou_modelo": true,
+   "criador": "AtilaIamarino",
+   "tema_id": "curriculo"
+  },
+  {
+   "posicao": 3,
+   "estado_anterior": [
+    "curador",
+    "estilista"
+   ],
+   "proposto": "estrategista",
+   "rota_codigo": "estrategista",
+   "porque": "A ficha de estilo está pronta e ainda não há ganchos propostos para escolher antes da redação.",
+   "consultou_modelo": true,
+   "criador": "AtilaIamarino",
+   "tema_id": "curriculo"
+  },
+  {
+   "posicao": 4,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista"
+   ],
+   "proposto": "redator",
+   "rota_codigo": "redator",
+   "porque": "Relatório, ficha de estilo e gancho já estão prontos; falta apenas escrever o roteiro completo.",
+   "consultou_modelo": true,
+   "criador": "AtilaIamarino",
+   "tema_id": "curriculo"
+  },
+  {
+   "posicao": 5,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator"
+   ],
+   "proposto": "revisor",
+   "rota_codigo": "revisor",
+   "porque": "O roteiro já foi escrito e ainda não passou pela verificação final.",
+   "consultou_modelo": true,
+   "criador": "AtilaIamarino",
+   "tema_id": "curriculo"
+  },
+  {
+   "posicao": 6,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator",
+    "revisor"
+   ],
+   "proposto": "fim",
+   "rota_codigo": "fim",
+   "porque": "nada pendente",
+   "consultou_modelo": false,
+   "criador": "AtilaIamarino",
+   "tema_id": "curriculo"
+  },
+  {
+   "posicao": 1,
+   "estado_anterior": [],
+   "proposto": "curador",
+   "rota_codigo": "curador",
+   "porque": "É preciso listar os criadores disponíveis para depois escolher um e montar a ficha de estilo.",
+   "consultou_modelo": true,
+   "criador": "Nerdologia",
+   "tema_id": "curriculo"
+  },
+  {
+   "posicao": 2,
+   "estado_anterior": [
+    "curador"
+   ],
+   "proposto": "estilista",
+   "rota_codigo": "estilista",
+   "porque": "A ficha de estilo ainda falta e é necessária antes de propor ganchos e escrever o roteiro.",
+   "consultou_modelo": true,
+   "criador": "Nerdologia",
+   "tema_id": "curriculo"
+  },
+  {
+   "posicao": 3,
+   "estado_anterior": [
+    "curador",
+    "estilista"
+   ],
+   "proposto": "estrategista",
+   "rota_codigo": "estrategista",
+   "porque": "A ficha de estilo está pronta e ainda faltam ganchos para o redator escrever o roteiro.",
+   "consultou_modelo": true,
+   "criador": "Nerdologia",
+   "tema_id": "curriculo"
+  },
+  {
+   "posicao": 4,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista"
+   ],
+   "proposto": "redator",
+   "rota_codigo": "redator",
+   "porque": "O roteiro está faltando e as entradas necessárias (relatório, ficha de estilo e gancho escolhido) já estão prontas.",
+   "consultou_modelo": true,
+   "criador": "Nerdologia",
+   "tema_id": "curriculo"
+  },
+  {
+   "posicao": 5,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator"
+   ],
+   "proposto": "revisor",
+   "rota_codigo": "revisor",
+   "porque": "O roteiro já foi escrito e precisa ser verificado antes de encerrar.",
+   "consultou_modelo": true,
+   "criador": "Nerdologia",
+   "tema_id": "curriculo"
+  },
+  {
+   "posicao": 6,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator",
+    "revisor"
+   ],
+   "proposto": "fim",
+   "rota_codigo": "fim",
+   "porque": "nada pendente",
+   "consultou_modelo": false,
+   "criador": "Nerdologia",
+   "tema_id": "curriculo"
+  },
+  {
+   "posicao": 1,
+   "estado_anterior": [],
+   "proposto": "curador",
+   "rota_codigo": "curador",
+   "porque": "O relatório está pronto, mas ainda não há criadores listados para escolher e seguir com a ficha de estilo.",
+   "consultou_modelo": true,
+   "criador": "DrauzioVarella",
+   "tema_id": "curriculo"
+  },
+  {
+   "posicao": 2,
+   "estado_anterior": [
+    "curador"
+   ],
+   "proposto": "estilista",
+   "rota_codigo": "estilista",
+   "porque": "A ficha de estilo ainda está faltando e o criador já foi escolhido; ela é necessária antes dos ganchos e do roteiro.",
+   "consultou_modelo": true,
+   "criador": "DrauzioVarella",
+   "tema_id": "curriculo"
+  },
+  {
+   "posicao": 3,
+   "estado_anterior": [
+    "curador",
+    "estilista"
+   ],
+   "proposto": "estrategista",
+   "rota_codigo": "estrategista",
+   "porque": "A ficha de estilo está pronta e ainda não há ganchos propostos para escolher.",
+   "consultou_modelo": true,
+   "criador": "DrauzioVarella",
+   "tema_id": "curriculo"
+  },
+  {
+   "posicao": 4,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista"
+   ],
+   "proposto": "redator",
+   "rota_codigo": "redator",
+   "porque": "Relatório, ficha de estilo e gancho escolhido já estão prontos; falta o roteiro completo.",
+   "consultou_modelo": true,
+   "criador": "DrauzioVarella",
+   "tema_id": "curriculo"
+  },
+  {
+   "posicao": 5,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator"
+   ],
+   "proposto": "revisor",
+   "rota_codigo": "revisor",
+   "porque": "O roteiro está escrito e ainda não passou pela verificação final.",
+   "consultou_modelo": true,
+   "criador": "DrauzioVarella",
+   "tema_id": "curriculo"
+  },
+  {
+   "posicao": 6,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator",
+    "revisor"
+   ],
+   "proposto": "fim",
+   "rota_codigo": "fim",
+   "porque": "nada pendente",
+   "consultou_modelo": false,
+   "criador": "DrauzioVarella",
+   "tema_id": "curriculo"
+  },
+  {
+   "posicao": 1,
+   "estado_anterior": [],
+   "proposto": "curador",
+   "rota_codigo": "curador",
+   "porque": "O relatório já está pronto, mas ainda não há criadores listados nem criador escolhido, e a ficha de estilo depende disso.",
+   "consultou_modelo": true,
+   "criador": "VoceSabia",
+   "tema_id": "curriculo"
+  },
+  {
+   "posicao": 2,
+   "estado_anterior": [
+    "curador"
+   ],
+   "proposto": "estilista",
+   "rota_codigo": "estilista",
+   "porque": "A ficha de estilo ainda está faltando e o criador escolhido já foi definido.",
+   "consultou_modelo": true,
+   "criador": "VoceSabia",
+   "tema_id": "curriculo"
+  },
+  {
+   "posicao": 3,
+   "estado_anterior": [
+    "curador",
+    "estilista"
+   ],
+   "proposto": "estrategista",
+   "rota_codigo": "estrategista",
+   "porque": "A ficha de estilo está pronta, mas ainda não há ganchos propostos para escolher.",
+   "consultou_modelo": true,
+   "criador": "VoceSabia",
+   "tema_id": "curriculo"
+  },
+  {
+   "posicao": 4,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista"
+   ],
+   "proposto": "redator",
+   "rota_codigo": "redator",
+   "porque": "O roteiro está faltando e já há relatório, ficha de estilo e gancho escolhido para redigi-lo.",
+   "consultou_modelo": true,
+   "criador": "VoceSabia",
+   "tema_id": "curriculo"
+  },
+  {
+   "posicao": 5,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator"
+   ],
+   "proposto": "revisor",
+   "rota_codigo": "revisor",
+   "porque": "O roteiro já está escrito e precisa ser verificado antes de encerrar.",
+   "consultou_modelo": true,
+   "criador": "VoceSabia",
+   "tema_id": "curriculo"
+  },
+  {
+   "posicao": 6,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator",
+    "revisor"
+   ],
+   "proposto": "fim",
+   "rota_codigo": "fim",
+   "porque": "nada pendente",
+   "consultou_modelo": false,
+   "criador": "VoceSabia",
+   "tema_id": "curriculo"
+  },
+  {
+   "posicao": 1,
+   "estado_anterior": [],
+   "proposto": "curador",
+   "rota_codigo": "curador",
+   "porque": "O relatório está pronto, mas ainda não há criadores listados nem criador escolhido para gerar a ficha de estilo.",
+   "consultou_modelo": true,
+   "criador": "PauloJubilut",
+   "tema_id": "curriculo"
+  },
+  {
+   "posicao": 2,
+   "estado_anterior": [
+    "curador"
+   ],
+   "proposto": "estilista",
+   "rota_codigo": "estilista",
+   "porque": "A ficha de estilo do criador escolhido ainda está faltando e é necessária antes de propor ganchos.",
+   "consultou_modelo": true,
+   "criador": "PauloJubilut",
+   "tema_id": "curriculo"
+  },
+  {
+   "posicao": 3,
+   "estado_anterior": [
+    "curador",
+    "estilista"
+   ],
+   "proposto": "estrategista",
+   "rota_codigo": "estrategista",
+   "porque": "A ficha de estilo está pronta e ainda faltam ganchos para escolher antes de redigir o roteiro.",
+   "consultou_modelo": true,
+   "criador": "PauloJubilut",
+   "tema_id": "curriculo"
+  },
+  {
+   "posicao": 4,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista"
+   ],
+   "proposto": "redator",
+   "rota_codigo": "redator",
+   "porque": "O roteiro ainda falta e todas as entradas necessárias já estão prontas.",
+   "consultou_modelo": true,
+   "criador": "PauloJubilut",
+   "tema_id": "curriculo"
+  },
+  {
+   "posicao": 5,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator"
+   ],
+   "proposto": "revisor",
+   "rota_codigo": "revisor",
+   "porque": "O roteiro já foi escrito e precisa ser verificado antes de finalizar.",
+   "consultou_modelo": true,
+   "criador": "PauloJubilut",
+   "tema_id": "curriculo"
+  },
+  {
+   "posicao": 6,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator",
+    "revisor"
+   ],
+   "proposto": "fim",
+   "rota_codigo": "fim",
+   "porque": "nada pendente",
+   "consultou_modelo": false,
+   "criador": "PauloJubilut",
+   "tema_id": "curriculo"
+  },
+  {
+   "posicao": 1,
+   "estado_anterior": [],
+   "proposto": "curador",
+   "rota_codigo": "curador",
+   "porque": "O relatório de pesquisa está pronto, então agora é preciso listar os criadores disponíveis para escolher um e produzir a ficha de estilo.",
+   "consultou_modelo": true,
+   "criador": "ManualDoMundo",
+   "tema_id": "curriculo"
+  },
+  {
+   "posicao": 2,
+   "estado_anterior": [
+    "curador"
+   ],
+   "proposto": "estilista",
+   "rota_codigo": "estilista",
+   "porque": "A ficha de estilo ainda está faltando e é necessária antes de propor ganchos e escrever o roteiro.",
+   "consultou_modelo": true,
+   "criador": "ManualDoMundo",
+   "tema_id": "curriculo"
+  },
+  {
+   "posicao": 3,
+   "estado_anterior": [
+    "curador",
+    "estilista"
+   ],
+   "proposto": "estrategista",
+   "rota_codigo": "estrategista",
+   "porque": "Ainda não há ganchos propostos; o estrategista precisa criar as opções de primeira frase.",
+   "consultou_modelo": true,
+   "criador": "ManualDoMundo",
+   "tema_id": "curriculo"
+  },
+  {
+   "posicao": 4,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista"
+   ],
+   "proposto": "redator",
+   "rota_codigo": "redator",
+   "porque": "Relatório, ficha de estilo e gancho escolhido estão prontos; falta escrever o roteiro completo.",
+   "consultou_modelo": true,
+   "criador": "ManualDoMundo",
+   "tema_id": "curriculo"
+  },
+  {
+   "posicao": 5,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator"
+   ],
+   "proposto": "revisor",
+   "rota_codigo": "revisor",
+   "porque": "O roteiro já está escrito e nenhum especialista o avaliou ainda; falta a verificação do revisor.",
+   "consultou_modelo": true,
+   "criador": "ManualDoMundo",
+   "tema_id": "curriculo"
+  },
+  {
+   "posicao": 6,
+   "estado_anterior": [
+    "curador",
+    "estilista",
+    "estrategista",
+    "redator",
+    "revisor"
+   ],
+   "proposto": "fim",
+   "rota_codigo": "fim",
+   "porque": "nada pendente",
+   "consultou_modelo": false,
+   "criador": "ManualDoMundo",
+   "tema_id": "curriculo"
+  }
+ ]
+}

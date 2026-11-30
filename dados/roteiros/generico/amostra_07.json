@@ -1,0 +1,2367 @@
+{
+ "condicao": "generico",
+ "amostra": 7,
+ "descricao": "Controle: A1 sem exemplos do criador (mesmo pedido, sem transcrições).",
+ "n": 42,
+ "roteiros": [
+  {
+   "id": "generico-a07-A1-Nerdologia-frango",
+   "arq": "A1",
+   "criador": "Nerdologia",
+   "tema_id": "frango",
+   "tema": "Dicas para grelhar frango em casa sem ressecar",
+   "condicao": "generico",
+   "amostra": 7,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 12.7,
+   "chamadas": 1,
+   "tokens_prompt": 763,
+   "tokens_saida": 934,
+   "custo_usd": 0.000381,
+   "provedores": {
+    "Morph": 1
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 1
+   },
+   "stage": "done",
+   "rastro": {
+    "geracao": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 763,
+     "saida_tokens": 934,
+     "ferramentas": {},
+     "entregou_chars": 883
+    }
+   },
+   "roteiro": "Grelhar frango é um exercício de química aplicada. A carne é quase toda água e proteína, e quando a temperatura interna passa de 70 graus, as fibras se contraem e expulsam essa água. É daí que vem o peito seco.\n\nO primeiro controle é o sal. Salgar com antecedência, de preferência algumas horas antes, faz a carne reter mais líquido. É o princípio da salmoura, sem o banho.\n\nO segundo é a temperatura. Peito de frango fica seguro a 74 graus, e cada grau além disso é água perdida. Um termômetro de cozinha resolve isso melhor que qualquer receita.\n\nO terceiro é o descanso. Tirar do fogo e esperar cinco minutos deixa o suco se redistribuir em vez de escorrer para o prato.\n\nE o quarto: fogo alto no começo, para a reação de Maillard formar a crosta, e fogo baixo depois, para o interior cozinhar sem pressa. A crosta não deixa o frango mais suculento, isso é mito, mas muda o sabor.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   },
+   "juiz_nota_geral": 4,
+   "juiz_justificativa": "A enumeração \"O primeiro... O segundo... O terceiro... E o quarto\" e o tom didático e impessoal lembram o Criador X, mas as frases curtas e secas destoam das frases longas, cheias de apostos e subordinadas dele, e faltam datas, nomes, \"entretanto\", \"então\", \"inclusive\" e o contexto histórico na abertura.",
+   "juiz_cego": true
+  },
+  {
+   "id": "generico-a07-A1-ManualDoMundo-frango",
+   "arq": "A1",
+   "criador": "ManualDoMundo",
+   "tema_id": "frango",
+   "tema": "Dicas para grelhar frango em casa sem ressecar",
+   "condicao": "generico",
+   "amostra": 7,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 13.4,
+   "chamadas": 1,
+   "tokens_prompt": 766,
+   "tokens_saida": 819,
+   "custo_usd": 0.000335,
+   "provedores": {
+    "Morph": 1
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 1
+   },
+   "stage": "done",
+   "rastro": {
+    "geracao": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 766,
+     "saida_tokens": 819,
+     "ferramentas": {},
+     "entregou_chars": 1466
+    }
+   },
+   "roteiro": "Você já colocou um peito de frango na grelha, ficou bonito por fora, e na hora de cortar estava seco, parecendo sola de sapato? Isso acontece com quase todo mundo, e tem explicação.\n\nOlha só: o frango é basicamente músculo, e as fibras dele se contraem quando esquentam. Se você deixa muito tempo no fogo, elas se contraem tanto que espremem a água pra fora. O segredo não é molho mágico, é controlar essa contração.\n\nPrimeira coisa: tempere com sal e deixe descansar uns 30 minutos antes de grelhar. O sal penetra na carne e ajuda a segurar a umidade lá dentro. Se você tempera na hora, o sal fica só na superfície.\n\nSegunda: deixe o peito com a mesma espessura. Aquele peito gordinho de um lado e fino do outro vai cozinhar desigual — a ponta fina resseca antes do meio ficar pronto. Bata de leve com um batedor ou corte ao meio na horizontal.\n\nTerceira: fogo alto pra selar, depois abaixe. A gente quer aquela casquinha dourada, mas se continuar no fogo alto o tempo todo, o lado de fora queima e o de dentro ainda está cru. Sele de cada lado e termine em fogo baixo, com a tampa fechada.\n\nE o mais importante: use um termômetro. O peito está pronto com 74 graus no centro. Passou disso, já era.\n\nTira da grelha e deixa descansar cinco minutos antes de cortar. Os sucos precisam voltar pra dentro da carne. E nada de furar com garfo pra ver se está pronto — cada furo é uma porta de saída pra umidade.\n\nFaz esse teste na próxima churrascada e me conta como ficou.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   },
+   "juiz_nota_geral": 5,
+   "juiz_justificativa": "Tem pontos de contato como a abertura com pergunta, o 'Olha só', o 'a gente' e o tom explicativo e coloquial, mas a estrutura de lista ('Primeira coisa, Segunda, Terceira') é mais de receita do que do jeito dele, e faltam o humor, as piadas, as marcas como 'né?' e 'tipo', a demonstração com objeto na mão, as analogias inesperadas e o fechamento típico, que pede o joinha com uma gracinha e não um 'me conta como ficou'.",
+   "juiz_cego": true
+  },
+  {
+   "id": "generico-a07-A1-PauloJubilut-frango",
+   "arq": "A1",
+   "criador": "PauloJubilut",
+   "tema_id": "frango",
+   "tema": "Dicas para grelhar frango em casa sem ressecar",
+   "condicao": "generico",
+   "amostra": 7,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 15.0,
+   "chamadas": 1,
+   "tokens_prompt": 769,
+   "tokens_saida": 1144,
+   "custo_usd": 0.000465,
+   "provedores": {
+    "Morph": 1
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 1
+   },
+   "stage": "done",
+   "rastro": {
+    "geracao": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 769,
+     "saida_tokens": 1144,
+     "ferramentas": {},
+     "entregou_chars": 1832
+    }
+   },
+   "roteiro": "Frango grelhado ressecado é quase sempre erro de temperatura e tempo. A proteína do frango é sensível: se você coloca na frigideira fria, ela solta água, cozinha no próprio vapor e fica dura. Se coloca no fogo alto demais e deixa tempo demais, a parte de fora queima e a de dentro seca. O ponto certo é uma frigideira ou grelha bem quente, mas não incandescente, e um tempo curto de cada lado.\n\nComece secando bem o frango com papel-toalha. Umidade na superfície é inimiga da crosta. Tempera só com sal e pimenta, ou com o tempero que você gosta, mas sem exagerar em líquidos como limão e vinagre antes de grelhar, porque eles cozinham a carne e mudam a textura. Se quiser usar limão, deixe para depois.\n\nAqueça a frigideira em fogo médio-alto por uns dois minutos. Coloque um fio de óleo, espalhe e espere esquentar. O frango deve fazer barulho ao encostar. Se não fizer, a panela ainda não está pronta. Não mexa nos primeiros minutos. Deixe criar aquela casquinha dourada. Quando soltar sozinho do fundo, está na hora de virar.\n\nFiletes finos de peito levam de três a quatro minutos de cada lado. Coxas e sobrecoxas, um pouco mais, porque têm mais colágeno e precisam de calor constante. O segredo é não furar a carne para ver se está pronta. Cada furo é suco que escapa. Use um termômetro se tiver, ou corte um pedacinho na parte mais grossa e veja se o centro está branco, sem rosado.\n\nDepois de grelhar, tire o frango da panela e deixe descansar por dois ou três minutos numa tábua. Esse descanso faz os sucos se redistribuírem. Se você cortar na hora, eles escorrem no prato e a carne fica seca.\n\nTempere depois de grelhar com azeite, ervas frescas ou um molho leve. O calor residual ajuda a incorporar o sabor sem cozinhar demais. E lembre: frango grelhado bom não é o que fica mais tempo no fogo, é o que sai no ponto certo.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   },
+   "juiz_nota_geral": 1,
+   "juiz_justificativa": "O roteiro é um tutorial seco e instrucional, sem gancho com história ou dado impactante, sem conversa com o espectador (\"vem comigo\", \"eu não sei se você sabe\"), sem tom de indignação ou ironia, sem a explicação em analogias e sem o fecho característico \"isso não é só X, é também biologia\".",
+   "juiz_cego": true
+  },
+  {
+   "id": "generico-a07-A1-AtilaIamarino-frango",
+   "arq": "A1",
+   "criador": "AtilaIamarino",
+   "tema_id": "frango",
+   "tema": "Dicas para grelhar frango em casa sem ressecar",
+   "condicao": "generico",
+   "amostra": 7,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 17.8,
+   "chamadas": 1,
+   "tokens_prompt": 769,
+   "tokens_saida": 1677,
+   "custo_usd": 0.000679,
+   "provedores": {
+    "Morph": 1
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 1
+   },
+   "stage": "done",
+   "rastro": {
+    "geracao": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 769,
+     "saida_tokens": 1677,
+     "ferramentas": {},
+     "entregou_chars": 1089
+    }
+   },
+   "roteiro": "Grelhar frango em casa é uma daquelas coisas que parecem simples até o peito sair seco por dentro e queimado por fora. A maior parte do problema começa antes da grelha. Peito de frango é magro, tem pouca gordura para proteger a carne do calor, e as proteínas se contraem rápido quando a temperatura sobe. Isso empurra a água para fora. Então o primeiro passo é controlar o calor: grelha ou frigideira bem quente para dourar, mas fogo médio para cozinhar por dentro. Se a peça for grossa, corte ao meio na horizontal ou bata levemente para ficar da mesma espessura. Tempere com sal antes, de preferência uns 30 minutos antes, e seque bem a superfície com papel-toalha. Superfície úmida cozinha no vapor e não doura. Passe um pouco de óleo na carne, não só na grelha. Não fique virando toda hora: deixe formar crosta, vire uma vez, e use termômetro se tiver. Peito está no ponto perto de 70 a 75 graus. Tire antes de parecer pronto, porque ele continua cozinhando no calor residual. Deixe descansar alguns minutos antes de cortar. O resto é prestar atenção no ponto e não confiar no relógio.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   },
+   "juiz_nota_geral": 3,
+   "juiz_justificativa": "O roteiro tem abertura meio parecida com a de gancho do criador, mas o resto é um passo a passo de receita em frases curtas e imperativas, sem o tom conversado, as marcas de fala (\"na verdade\", \"a gente\", \"tipo\", \"ó\"), o objeto na mão, as comparações do cotidiano, o humor e o fechamento com virada ou chamada ao espectador que aparecem nos textos reais.",
+   "juiz_cego": true
+  },
+  {
+   "id": "generico-a07-A1-DrauzioVarella-frango",
+   "arq": "A1",
+   "criador": "DrauzioVarella",
+   "tema_id": "frango",
+   "tema": "Dicas para grelhar frango em casa sem ressecar",
+   "condicao": "generico",
+   "amostra": 7,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 19.3,
+   "chamadas": 1,
+   "tokens_prompt": 769,
+   "tokens_saida": 1690,
+   "custo_usd": 0.000684,
+   "provedores": {
+    "Morph": 1
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 1
+   },
+   "stage": "done",
+   "rastro": {
+    "geracao": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 769,
+     "saida_tokens": 1690,
+     "ferramentas": {},
+     "entregou_chars": 1602
+    }
+   },
+   "roteiro": "Grelhar frango em casa parece fácil, mas é uma das carnes que mais resseca. E o motivo é simples: o peito tem pouquíssima gordura, e gordura é o que protege a carne do calor. Sem ela, a água evapora rápido e a fibra contrai.\n\nA primeira providência é o sal. Tempere com antecedência, de meia hora a um dia antes, e deixe na geladeira. O sal penetra na fibra e ajuda a segurar a água. Temperar só na hora de grelhar salga a superfície e não faz mais que isso.\n\nDepois, tire o frango da geladeira uns quinze, vinte minutos antes. Peito gelado no fogo alto tosta por fora e continua cru por dentro, e aí você acaba deixando mais tempo no calor para cozinhar, e ele resseca.\n\nIguale a espessura. Corte o peito ao meio na horizontal ou bata de leve com um batedor. Aquele peito grosso de um lado e fininho do outro cozinha desigual: a ponta fina seca enquanto o meio ainda está cru.\n\nNa hora de grelhar, fogo alto no começo para criar crosta, depois abaixe. Selar não lacra os sucos, isso é lenda, mas a crosta dá sabor.\n\nNão fure a carne com garfo para virar. Use uma pinça. Cada furo é uma saída de suco.\n\nSe puder, use um termômetro de carne. Setenta e quatro graus no centro é o ponto seguro. Sem termômetro, corte no ponto mais grosso e veja se o suco sai claro, sem sangue.\n\nE deixe descansar cinco minutos antes de cortar. Os sucos que estão na superfície voltam para dentro da carne.\n\nUma última coisa: se você está começando, prefira coxa e sobrecoxa. Elas têm mais gordura e perdoam o ponto passado. O peito exige mais atenção, mas com sal antecipado, espessura igual e termômetro, fica suculento.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   },
+   "juiz_nota_geral": 4,
+   "juiz_justificativa": "O roteiro tem o tom didático e explicativo do criador, mas falta a abertura típica (pergunta, mito ou dado), o 'nós/a gente' e o 'você' mais conversacional, as marcas de fala como 'Olha' e 'né?', e o fechamento com chamada para ação ou recado de cuidado; as frases curtas e secas, em formato de lista de dicas, soam mais como receita escrita do que como a fala do criador.",
+   "juiz_cego": true
+  },
+  {
+   "id": "generico-a07-A1-VoceSabia-frango",
+   "arq": "A1",
+   "criador": "VoceSabia",
+   "tema_id": "frango",
+   "tema": "Dicas para grelhar frango em casa sem ressecar",
+   "condicao": "generico",
+   "amostra": 7,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 9.6,
+   "chamadas": 1,
+   "tokens_prompt": 766,
+   "tokens_saida": 922,
+   "custo_usd": 0.000376,
+   "provedores": {
+    "Morph": 1
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 1
+   },
+   "stage": "done",
+   "rastro": {
+    "geracao": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 766,
+     "saida_tokens": 922,
+     "ferramentas": {},
+     "entregou_chars": 992
+    }
+   },
+   "roteiro": "Frango grelhado em casa costuma sair seco por um motivo simples: a peça tem espessura irregular, e uma parte passa do ponto enquanto a outra ainda está crua.\n\nAntes de tudo, acerte a espessura. Corte o peito ao meio na horizontal ou bata de leve com um batedor até ficar plano. Peça plana cozinha por igual.\n\nTempere com sal pelo menos meia hora antes. O sal puxa a umidade pra dentro e a carne aguenta melhor o calor.\n\nAqueça bem a frigideira ou a grelha. Óleo na carne, não na superfície. Assim a peça não gruda e você não precisa ficar mexendo.\n\nNão fure o frango com garfo. Use uma pinça pra virar. Cada furo é suco que escorre pra fora.\n\nFogo alto pra selar, fogo médio pra terminar. Se a peça for grossa, tampe por um minuto.\n\nTire do fogo quando o centro chegar a 74 graus. Sem termômetro, corte no ponto mais grosso: o suco tem que sair claro.\n\nDeixe descansar dois ou três minutos antes de cortar. Esse tempo é o que faz a diferença entre um frango suculento e um frango de borracha.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   },
+   "juiz_nota_geral": 2,
+   "juiz_justificativa": "O roteiro é um passo a passo seco, com frases curtas e imperativas, sem gancho de abertura chamativo, sem 'galera', 'lá', 'acabou', 'do nada' ou 'Por conta disso', sem conectivos em 'E'/'Só que' e sem convite final como 'comente aqui embaixo', então foge bastante do tom narrativo e falado do Criador X.",
+   "juiz_cego": true
+  },
+  {
+   "id": "generico-a07-A1-CienciaTodoDia-frango",
+   "arq": "A1",
+   "criador": "CienciaTodoDia",
+   "tema_id": "frango",
+   "tema": "Dicas para grelhar frango em casa sem ressecar",
+   "condicao": "generico",
+   "amostra": 7,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 24.3,
+   "chamadas": 1,
+   "tokens_prompt": 769,
+   "tokens_saida": 2658,
+   "custo_usd": 0.001071,
+   "provedores": {
+    "Morph": 1
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 1
+   },
+   "stage": "done",
+   "rastro": {
+    "geracao": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 769,
+     "saida_tokens": 2658,
+     "ferramentas": {},
+     "entregou_chars": 1439
+    }
+   },
+   "roteiro": "Por que o frango grelhado em casa às vezes fica tão seco, mesmo com todo cuidado? Quase sempre a resposta está em três pontos: sal, calor e tempo.\n\nO primeiro passo começa antes da grelha. Tempere o frango com sal e deixe descansar na geladeira por um tempo. O sal ajuda a carne a segurar mais água durante o cozimento. Se você tempera só na hora, o sal fica na superfície e não faz esse trabalho.\n\nDepois, seque bem o frango com papel-toalha. Superfície úmida cozinha no vapor e não doura. E o dourado é sabor. Passe um fio de óleo, não uma poça. Óleo demais fumaça; de menos, gruda.\n\nA grelha ou a frigideira precisa estar bem quente antes de receber a carne. Coloque o frango e deixe quieto por alguns minutos. Ficar virando toda hora atrapalha a crosta e resseca. Use pedaços de espessura parecida, de preferência filetados ou abertos, para cozinharem por igual.\n\nO ponto mais importante: não cozinhe até ficar “bem passado”. Retire do fogo quando estiver quase no ponto seguro. A carne continua cozinhando fora do fogo, com o calor que já está nela. Se esperar até o centro ficar seco, já passou.\n\nDeixe o frango descansar alguns minutos antes de cortar. Assim os sucos se redistribuem e não escorrem todos na tábua. E não fure a carne para testar. Use um termômetro ou corte no final.\n\nFrango grelhado suculento depende menos de sorte e mais de controle. Sal antes, seque bem, aqueça a grelha, não exagere no tempo e deixe descansar.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   },
+   "juiz_nota_geral": 2,
+   "juiz_justificativa": "O roteiro é um passo a passo culinário seco e instrucional, sem o humor autodepreciativo, as piadas com pausa, os apartes ('Pera, que?'), a interação direta com 'você sabia'/'manda pra alguém' nem o fechamento característico do Criador X; só a pergunta de abertura lembra vagamente o estilo.",
+   "juiz_cego": true
+  },
+  {
+   "id": "generico-a07-A1-AtilaIamarino-horario_verao",
+   "arq": "A1",
+   "criador": "AtilaIamarino",
+   "tema_id": "horario_verao",
+   "tema": "A origem do horário de verão no Brasil",
+   "condicao": "generico",
+   "amostra": 7,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 7.7,
+   "chamadas": 1,
+   "tokens_prompt": 765,
+   "tokens_saida": 711,
+   "custo_usd": 0.000292,
+   "provedores": {
+    "Morph": 1
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 1
+   },
+   "stage": "done",
+   "rastro": {
+    "geracao": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 765,
+     "saida_tokens": 711,
+     "ferramentas": {},
+     "entregou_chars": 1037
+    }
+   },
+   "roteiro": "Por que o Brasil teve horário de verão por quase 90 anos? A primeira vez foi em 1931, por decreto de Getúlio Vargas, e a ideia era simples: adiantar o relógio para aproveitar melhor a luz do dia e gastar menos energia elétrica. Na época, isso fazia muito sentido. A iluminação era uma parte enorme do consumo, principalmente no começo da noite, e uma hora a mais de sol no fim do dia significava menos lâmpada acesa.\n\nSó que o país mudou. A iluminação deixou de ser o grande vilão do consumo, e o pico passou a ser à tarde, com ar-condicionado, indústria e comércio funcionando a pleno. Nos últimos anos, os estudos do setor elétrico mostravam uma economia pequena, na casa de 0,5%. Em 2019, o governo extinguiu o horário de verão justamente com base nesses números.\n\nTem ainda a conta biológica. Mudar o relógio mexe com o nosso ritmo circadiano, e o corpo leva dias para se ajustar. Ganhar uma hora de sol de manhã e perder à noite não é neutro para quem acorda cedo.\n\nNo fim, o horário de verão nasceu de uma lógica que já não existe.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   },
+   "juiz_nota_geral": 4,
+   "juiz_justificativa": "O roteiro tem informação organizada, mas soa como texto jornalístico/explicativo impessoal: falta a oralidade do criador (ganchos pessoais como 'Deixa eu aproveitar', objeto na mão, 'a gente', 'tá?', comparações do cotidiano, humor leve e fechamento com frase de efeito mais coloquial), e as frases são mais secas e escritas, com parágrafos formais e termos como 'ritmo circadiano' e 'não é neutro' sem o tom conversado dele.",
+   "juiz_cego": true
+  },
+  {
+   "id": "generico-a07-A1-Nerdologia-horario_verao",
+   "arq": "A1",
+   "criador": "Nerdologia",
+   "tema_id": "horario_verao",
+   "tema": "A origem do horário de verão no Brasil",
+   "condicao": "generico",
+   "amostra": 7,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 14.0,
+   "chamadas": 1,
+   "tokens_prompt": 759,
+   "tokens_saida": 2276,
+   "custo_usd": 0.000918,
+   "provedores": {
+    "Morph": 1
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 1
+   },
+   "stage": "done",
+   "rastro": {
+    "geracao": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 759,
+     "saida_tokens": 2276,
+     "ferramentas": {},
+     "entregou_chars": 812
+    }
+   },
+   "roteiro": "O primeiro horário de verão do Brasil veio de um decreto. Em 1º de outubro de 1931, Getúlio Vargas assinou a medida que adiantava os relógios em uma hora. O país acabava de sair da Revolução de 1930, e o governo queria economizar energia elétrica. Na época, a iluminação pública era um dos maiores consumos, e adiantar o relógio fazia as pessoas usarem menos luz artificial no fim do dia. A ideia não era original: a Alemanha tinha adotado o horário de verão em 1916, durante a Primeira Guerra, para poupar carvão. O Brasil copiou o modelo, mas com um detalhe: aqui, a medida durou só alguns meses e foi suspensa no ano seguinte. Voltou em 1932, depois em 1933, e assim foi, com idas e vindas, até ser extinta em 2019. O horário de verão brasileiro nasceu como política energética e nunca virou consenso popular.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   },
+   "juiz_nota_geral": 5,
+   "juiz_justificativa": "O tom didático-histórico, as datas precisas e o contexto (Vargas, 1931, Primeira Guerra) combinam com o criador, mas as frases são mais curtas e secas, e faltam os períodos longos e encadeados, os conectores típicos (\"entretanto\", \"então\", \"ou seja\"), as perguntas retóricas e as enumerações (\"o primeiro... o segundo... o terceiro\"), além de o fecho sentencioso e a construção \"com um detalhe:\" soarem mais jornalísticos do que como ele.",
+   "juiz_cego": true
+  },
+  {
+   "id": "generico-a07-A1-CienciaTodoDia-horario_verao",
+   "arq": "A1",
+   "criador": "CienciaTodoDia",
+   "tema_id": "horario_verao",
+   "tema": "A origem do horário de verão no Brasil",
+   "condicao": "generico",
+   "amostra": 7,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 16.2,
+   "chamadas": 1,
+   "tokens_prompt": 765,
+   "tokens_saida": 2346,
+   "custo_usd": 0.000946,
+   "provedores": {
+    "Morph": 1
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 1
+   },
+   "stage": "done",
+   "rastro": {
+    "geracao": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 765,
+     "saida_tokens": 2346,
+     "ferramentas": {},
+     "entregou_chars": 1362
+    }
+   },
+   "roteiro": "Por que o Brasil já teve horário de verão e hoje não tem mais? A resposta começa com uma ideia simples: aproveitar melhor a luz do sol. No verão, os dias são mais longos, e adiantar o relógio em uma hora faz a tarde render mais luz natural. Com isso, muita gente chega em casa com o sol ainda alto e acende menos lâmpadas no início da noite, justamente quando o consumo de energia costuma subir.\n\nA ideia não nasceu no Brasil. Experiências com horário de verão aconteceram em vários países, especialmente durante guerras e crises de energia. Por aqui, a primeira adoção foi em 1931, no governo de Getúlio Vargas. Depois disso, o horário de verão apareceu e desapareceu várias vezes. Voltou com força a partir de 1985, quando o país precisava reduzir a demanda no fim do dia. Mas não era igual em todo lugar: em alguns períodos, Norte e Nordeste ficaram de fora.\n\nCom o tempo, a conversa mudou. O Brasil passou a ter uma matriz elétrica mais diversificada, e os estudos indicavam economia pequena com a mudança. Em 2019, o governo decidiu encerrar o horário de verão. A justificativa foi que o ganho de energia tinha diminuído e que o relógio biológico e a rotina das pessoas também pesavam.\n\nEntão o horário de verão no Brasil foi uma solução pensada para um problema de energia. Ele existiu para economizar; deixou de existir quando a conta deixou de compensar.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   },
+   "juiz_nota_geral": 2,
+   "juiz_justificativa": "O roteiro é um texto expositivo e neutro, sem o gancho direto ('Você sabia que...'), sem piadas autodepreciativas, apartes, interjeições ('Pera, que?'), comentários de erro ou humor, sem falar com o espectador (nem 'Manda esse vídeo pra alguém', nem 'Eu não sei vocês'), com parágrafos longos e fechamento de resumo formal, bem distante do tom conversacional e debochado do Criador X.",
+   "juiz_cego": true
+  },
+  {
+   "id": "generico-a07-A1-VoceSabia-horario_verao",
+   "arq": "A1",
+   "criador": "VoceSabia",
+   "tema_id": "horario_verao",
+   "tema": "A origem do horário de verão no Brasil",
+   "condicao": "generico",
+   "amostra": 7,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 9.2,
+   "chamadas": 1,
+   "tokens_prompt": 762,
+   "tokens_saida": 1322,
+   "custo_usd": 0.000536,
+   "provedores": {
+    "Morph": 1
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 1
+   },
+   "stage": "done",
+   "rastro": {
+    "geracao": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 762,
+     "saida_tokens": 1322,
+     "ferramentas": {},
+     "entregou_chars": 887
+    }
+   },
+   "roteiro": "O horário de verão chegou ao Brasil em 1931, por decreto de Getúlio Vargas. A ideia era simples: adiantar o relógio em uma hora para aproveitar melhor a luz do dia e gastar menos energia elétrica. O primeiro período foi de outubro de 1931 a março de 1932. E a partir daí virou uma novela. O país adotou, suspendeu e voltou a adotar o horário de verão várias vezes ao longo do século 20. Cada governo decidia de um jeito, e tinha ano em que a mudança valia só em parte do território. Em 2008, um decreto fixou regras para todo o país. A justificativa continuou a mesma: economia de energia nos horários de pico. Só que estudos mostraram que a economia tinha encolhido, porque os aparelhos de ar-condicionado passaram a pesar mais no consumo. Em 2019, o governo extinguiu o horário de verão. A ideia de mexer no relógio, aliás, é bem mais velha: foi sugerida por Benjamin Franklin em 1784.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   },
+   "juiz_nota_geral": 3,
+   "juiz_justificativa": "O roteiro é um texto expositivo e seco, sem o gancho de abertura chamativo, sem 'galera', 'lá em', 'acabou + verbo', 'Por conta de', 'do nada' nem conversa direta com o público, e fecha com uma curiosidade solta em vez de pergunta ou convite ao comentário, com frases mais enxutas e jornalísticas do que o tom oral e encadeado com 'E'/'Só que' do criador.",
+   "juiz_cego": true
+  },
+  {
+   "id": "generico-a07-A1-ManualDoMundo-horario_verao",
+   "arq": "A1",
+   "criador": "ManualDoMundo",
+   "tema_id": "horario_verao",
+   "tema": "A origem do horário de verão no Brasil",
+   "condicao": "generico",
+   "amostra": 7,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 11.4,
+   "chamadas": 1,
+   "tokens_prompt": 762,
+   "tokens_saida": 1275,
+   "custo_usd": 0.000518,
+   "provedores": {
+    "Morph": 1
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 1
+   },
+   "stage": "done",
+   "rastro": {
+    "geracao": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 762,
+     "saida_tokens": 1275,
+     "ferramentas": {},
+     "entregou_chars": 1377
+    }
+   },
+   "roteiro": "Por que o Brasil já mexeu no relógio de todo mundo duas vezes por ano?\n\nA ideia não é brasileira. A Alemanha foi o primeiro país a adotar o horário de verão, em 1916, no meio da Primeira Guerra Mundial, pra economizar carvão. Faz sentido: se o sol nasce mais cedo e a gente acorda mais cedo, sobra luz no fim do dia e acende menos lâmpada.\n\nO Brasil testou a ideia em 1931, no governo de Getúlio Vargas. E aí virou aquela coisa que entra e sai de moda: teve ano que teve, teve ano que não teve, teve estado que aderiu e estado que ficou de fora. Só em 1985 é que o horário de verão virou rotina no país, valendo pra boa parte do território nacional, sempre começando em outubro ou novembro e terminando em fevereiro.\n\nRepara numa coisa: o horário de verão nunca foi sobre o sol. Foi sobre energia. O pico de consumo no Brasil acontece no começo da noite, quando todo mundo chega em casa e liga chuveiro, luz, televisão. Adiantar o relógio empurrava esse pico pra um horário com mais luz natural, e o sistema elétrico respirava melhor.\n\nSó que, com o tempo, os estudos foram mostrando que a economia era pequena, coisa de meio por cento em algumas regiões. Em 2019, o governo decidiu encerrar a brincadeira e o relógio parou de mudar.\n\nNo fim das contas, o horário de verão é uma invenção humana pra tentar encaixar o relógio no sol. E o sol nunca ligou muito pro nosso relógio.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   },
+   "juiz_nota_geral": 4,
+   "juiz_justificativa": "A abertura com pergunta e o \"no fim das contas\" lembram o criador, mas o resto soa como texto escrito e narrativo: faltam o tom de conversa com \"né?\", \"olha só\" e \"calma que tem mais\", a demonstração com objetos e o fechamento típico com piada e pedido de joinha, e a frase final poética destoa.",
+   "juiz_cego": true
+  },
+  {
+   "id": "generico-a07-A1-Nerdologia-lentilha",
+   "arq": "A1",
+   "criador": "Nerdologia",
+   "tema_id": "lentilha",
+   "tema": "O costume de comer lentilha no Ano Novo",
+   "condicao": "generico",
+   "amostra": 7,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 9.9,
+   "chamadas": 1,
+   "tokens_prompt": 759,
+   "tokens_saida": 921,
+   "custo_usd": 0.000376,
+   "provedores": {
+    "Morph": 1
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 1
+   },
+   "stage": "done",
+   "rastro": {
+    "geracao": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 759,
+     "saida_tokens": 921,
+     "ferramentas": {},
+     "entregou_chars": 839
+    }
+   },
+   "roteiro": "Comer lentilha na virada do ano é um costume italiano. Na Itália, a lentilha é servida com cotechino, um embutido de porco, e a tradição vem de Roma. Os romanos presenteavam uns aos outros com uma bolsa de couro cheia de lentilhas, a scarsella, como voto de prosperidade. O grão é redondo e achatado, lembra moeda. Daí a associação com dinheiro.\n\nA lentilha chegou à mesa brasileira com a imigração italiana, principalmente em São Paulo, e virou prato de Réveillon. Ela é barata, cozinha rápido e rende bastante, o que ajuda a explicar a popularidade.\n\nTem também a versão de que é preciso comer sete colheres ou sete grãos para dar sorte. Não existe registro histórico que sustente esse número. É folclore que se somou ao costume original.\n\nNo fim, o que ficou foi a ideia de começar o ano com fartura na mesa. E um prato que custa pouco.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   },
+   "juiz_nota_geral": 4,
+   "juiz_justificativa": "O roteiro acerta no tom didático e informativo e na ausência de gírias, mas as frases são curtas e secas, enquanto Criador X usa períodos longos, encadeados por orações subordinadas, com datas precisas, conectivos como 'entretanto' e 'então', perguntas retóricas que organizam a explicação ('E o que explica...?') e marcadores de contexto como 'no século XXI', além de enumerações estruturadas ('O primeiro... O segundo... E o terceiro'); o fechamento do roteiro também é mais casual e de efeito do que os fechamentos factuais do criador.",
+   "juiz_cego": true
+  },
+  {
+   "id": "generico-a07-A1-DrauzioVarella-horario_verao",
+   "arq": "A1",
+   "criador": "DrauzioVarella",
+   "tema_id": "horario_verao",
+   "tema": "A origem do horário de verão no Brasil",
+   "condicao": "generico",
+   "amostra": 7,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 21.7,
+   "chamadas": 1,
+   "tokens_prompt": 765,
+   "tokens_saida": 3311,
+   "custo_usd": 0.001332,
+   "provedores": {
+    "Morph": 1
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 1
+   },
+   "stage": "done",
+   "rastro": {
+    "geracao": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 765,
+     "saida_tokens": 3311,
+     "ferramentas": {},
+     "entregou_chars": 1781
+    }
+   },
+   "roteiro": "O horário de verão foi adotado pela primeira vez no Brasil em 1931, no governo de Getúlio Vargas. A ideia não era original. Vinha da Europa e dos Estados Unidos, onde a medida tinha sido usada durante a Primeira Guerra Mundial para economizar carvão. Aqui, o argumento era parecido: reduzir o consumo de energia elétrica no fim do dia, quando a luz natural acaba e as pessoas chegam em casa, acendem as luzes, ligam o chuveiro, a televisão, o ferro de passar.\n\nNaquele primeiro ano, durou pouco mais de três meses. Depois, voltou em alguns verões e foi suspenso em outros, dependendo da situação do setor elétrico e das decisões de cada governo.\n\nO Brasil tem dimensões continentais, e o horário de verão nunca foi adotado em todo o território. Ficava restrito ao Sul, Sudeste e Centro-Oeste, onde a diferença entre a luz do verão e do inverno é maior. No Norte e no Nordeste, perto da linha do Equador, o dia tem praticamente a mesma duração o ano inteiro, e adiantar o relógio não faria diferença.\n\nAo longo das décadas, a medida foi decretada e revogada várias vezes. Voltou com força a partir de 1985, quando o país enfrentava uma crise no setor elétrico. Ficou em vigor por mais de trinta anos, até ser extinta em 2019. Estudos mostraram que a economia de energia tinha se tornado pequena, e o impacto no sono e na saúde das pessoas passou a pesar mais na balança.\n\nO relógio biológico não gosta de mudanças bruscas. Nos primeiros dias de horário de verão, muita gente sente sonolência, irritação, dificuldade para dormir. O corpo precisa de alguns dias para se ajustar ao novo horário de luz. E quem tem crianças pequenas ou trabalha de madrugada sente ainda mais.\n\nNo fim, o horário de verão foi uma solução de outra época, quando a energia era escassa e a lógica era outra.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   },
+   "juiz_nota_geral": 4,
+   "juiz_justificativa": "O roteiro tem tom informativo e frases claras como os textos reais, mas abre com um fato histórico seco em vez de um gancho direto ao espectador, nunca fala com 'você' nem usa 'nós/a gente' e perguntas retóricas, tem estilo de narrativa/ensaio com parágrafos longos e sem marcas orais, e fecha com uma conclusão reflexiva em vez de dicas, chamada à ação ou orientação típicas do criador.",
+   "juiz_cego": true
+  },
+  {
+   "id": "generico-a07-A1-PauloJubilut-horario_verao",
+   "arq": "A1",
+   "criador": "PauloJubilut",
+   "tema_id": "horario_verao",
+   "tema": "A origem do horário de verão no Brasil",
+   "condicao": "generico",
+   "amostra": 7,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 20.4,
+   "chamadas": 1,
+   "tokens_prompt": 765,
+   "tokens_saida": 2418,
+   "custo_usd": 0.000975,
+   "provedores": {
+    "Morph": 1
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 1
+   },
+   "stage": "done",
+   "rastro": {
+    "geracao": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 765,
+     "saida_tokens": 2418,
+     "ferramentas": {},
+     "entregou_chars": 1893
+    }
+   },
+   "roteiro": "Toda vez que o verão se aproxima, alguém levanta a ideia de trazer o horário de verão de volta. E a conversa quase sempre começa do mesmo jeito: como se fosse invenção recente, coisa de tecnocrata, de gente que gosta de mexer no relógio dos outros. Não é bem assim. A primeira vez que o Brasil adiantou os ponteiros foi em 1931.\n\nGetúlio Vargas tinha assumido o poder havia pouco mais de um ano. O país entrava num ciclo de industrialização e de crescimento das cidades, e a energia elétrica começava a virar assunto de governo. Em outubro daquele ano, um decreto mandou adiantar os relógios em uma hora. A justificativa era prática: com mais luz natural no fim da tarde, acendia-se menos lâmpada, e sobrava energia para a indústria.\n\nA medida durou um verão. Voltou no ano seguinte, sumiu, reapareceu. Esse é um padrão que acompanha a história do horário de verão no Brasil: ele nunca foi política estável, foi sempre resposta a uma emergência. Nos anos 1980, com a conta do petróleo pesando e o sistema elétrico no limite, ele voltou para ficar. Ficou mais de três décadas, até ser extinto em 2019.\n\nE aí entra uma particularidade brasileira que muita gente esquece. O horário de verão foi pensado para países distantes da linha do equador, onde o dia cresce e encolhe muito ao longo do ano. Aqui, perto do trópico, a diferença entre junho e dezembro é pequena. O sol nasce e se põe quase no mesmo horário o ano inteiro. A economia existe, mas é modesta.\n\nPor isso a discussão nunca foi só técnica. Envolve hábito, envolve a rotina de quem acorda cedo, a escola das crianças, o corpo de quem trabalha. O horário de verão é uma decisão econômica que mexe no cotidiano de todo mundo, e é por isso que incomoda tanto.\n\nHoje a medida está suspensa. Mas a lógica que a criou continua de pé, e deve voltar sempre que o sistema elétrico apertar. Enquanto isso, o relógio segue no horário de sempre.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   },
+   "juiz_nota_geral": 2,
+   "juiz_justificativa": "O roteiro soa como texto de divulgação histórica, com tom narrativo e impessoal, sem gancho de abertura com dado ou caso concreto, sem interpelar o espectador ('eu não sei se você sabe', 'olha só'), com frases longas e formais, sem coloquialismos, sem virada para a biologia e sem o fecho característico 'E isso não é só X, é também biologia'.",
+   "juiz_cego": true
+  },
+  {
+   "id": "generico-a07-A1-CienciaTodoDia-lentilha",
+   "arq": "A1",
+   "criador": "CienciaTodoDia",
+   "tema_id": "lentilha",
+   "tema": "O costume de comer lentilha no Ano Novo",
+   "condicao": "generico",
+   "amostra": 7,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 16.5,
+   "chamadas": 1,
+   "tokens_prompt": 765,
+   "tokens_saida": 1872,
+   "custo_usd": 0.000756,
+   "provedores": {
+    "Morph": 1
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 1
+   },
+   "stage": "done",
+   "rastro": {
+    "geracao": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 765,
+     "saida_tokens": 1872,
+     "ferramentas": {},
+     "entregou_chars": 1134
+    }
+   },
+   "roteiro": "Por que a lentilha virou o prato obrigatório da virada do ano? A resposta mistura tradição, simbolismo e um pouco de biologia do que acontece no prato. A lentilha é uma leguminosa, parente do feijão e da ervilha. Ela é pequena, redonda e lembra moedas — daí a associação com prosperidade em várias culturas. No Brasil, a tradição ganhou força com a ideia de começar o ano com sorte e dinheiro no bolso. Mas tem ciência nisso também. A lentilha é fonte de proteína vegetal, fibras, ferro e vitaminas do complexo B. Quando você deixa de molho e cozinha bem, ela fica mais fácil de digerir e alguns compostos que atrapalham a absorção de minerais diminuem. Só não vale acreditar que uma colherada resolve a vida financeira. O que a lentilha faz é entregar nutrientes para um prato mais equilibrado. E o costume tem uma função social: reunir a família, marcar a passagem do tempo e repetir um gesto que atravessa gerações. No fim, comer lentilha no Ano Novo é um pouco de símbolo e um pouco de alimento de verdade. Se você gosta de feijão, provavelmente vai gostar dela. E se nunca provou, talvez a virada seja um bom momento para testar.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   },
+   "juiz_nota_geral": 2,
+   "juiz_justificativa": "O roteiro é expositivo e neutro, sem as marcas do Criador X: faltam o humor autodepreciativo, os apartes e piadas (\"Pera, que?\", \"cê idiota\"), o diálogo com quem assiste, as frases curtas e o gancho com demonstração visual, e o fechamento genérico não tem o 'Manda esse vídeo pra alguém...' nem o remate de piada típicos dele.",
+   "juiz_cego": true
+  },
+  {
+   "id": "generico-a07-A1-ManualDoMundo-lentilha",
+   "arq": "A1",
+   "criador": "ManualDoMundo",
+   "tema_id": "lentilha",
+   "tema": "O costume de comer lentilha no Ano Novo",
+   "condicao": "generico",
+   "amostra": 7,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 12.5,
+   "chamadas": 1,
+   "tokens_prompt": 762,
+   "tokens_saida": 722,
+   "custo_usd": 0.000296,
+   "provedores": {
+    "Morph": 1
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 1
+   },
+   "stage": "done",
+   "rastro": {
+    "geracao": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 762,
+     "saida_tokens": 722,
+     "ferramentas": {},
+     "entregou_chars": 1407
+    }
+   },
+   "roteiro": "Por que a gente come lentilha no Ano Novo?\n\nEssa é uma daquelas tradições que todo mundo segue sem saber muito bem de onde veio. E a resposta é mais interessante do que parece.\n\nA lentilha chegou aqui pelas mãos dos imigrantes italianos. Lá na Itália, a tradição é comer lentilha na virada do ano há séculos. E o motivo é bem simples: o grão tem o formato de uma moedinha. Redondo, pequeno, dourado depois de cozido. A ideia era meio óbvia — comer moedas na virada para atrair moedas no ano seguinte.\n\nSó que não é qualquer lentilha. Na tradição italiana, ela vai junto com o cotechino, um embutido de porco. O porco, aliás, sempre foi associado à fartura, porque é um animal que rende bastante comida. Então a combinação era: lentilha para o dinheiro, porco para a abundância. Faz sentido, né?\n\nCom o tempo, cada família foi adaptando do seu jeito. Tem gente que come com arroz, tem gente que faz só a lentilha cozida com louro, tem quem coloque linguiça no lugar do cotechino. O importante é o gesto de comer o grão na virada.\n\nE tem um detalhe curioso: muita gente guarda uma colher da lentilha do Ano Novo para o ano inteiro, como uma espécie de amuleto da sorte. Outros dizem que quanto mais lentilha você comer, mais dinheiro vai entrar no bolso.\n\nNo fundo, é uma tradição que mistura história, imigração e um pouco de superstição. E, convenhamos, não custa nada comer uma lentilha a mais na ceia, né?",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   },
+   "juiz_nota_geral": 3,
+   "juiz_justificativa": "O roteiro tem tom de texto explicativo/redação, sem o gancho direto e provocativo do criador (cena, 'Parou parou parou', demonstração na prática com objetos), sem 'olha só', 'presta atenção', 'calma que tem mais', sem comparações cotidianas e analogias inusitadas, com parágrafos longos e fechamento genérico em vez do fecho com humor/chamada pro joinha ou compartilhar, embora o 'né?' e a pergunta inicial tenham alguma semelhança.",
+   "juiz_cego": true
+  },
+  {
+   "id": "generico-a07-A1-VoceSabia-lentilha",
+   "arq": "A1",
+   "criador": "VoceSabia",
+   "tema_id": "lentilha",
+   "tema": "O costume de comer lentilha no Ano Novo",
+   "condicao": "generico",
+   "amostra": 7,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 14.7,
+   "chamadas": 1,
+   "tokens_prompt": 762,
+   "tokens_saida": 1435,
+   "custo_usd": 0.000582,
+   "provedores": {
+    "Morph": 1
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 1
+   },
+   "stage": "done",
+   "rastro": {
+    "geracao": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 762,
+     "saida_tokens": 1435,
+     "ferramentas": {},
+     "entregou_chars": 908
+    }
+   },
+   "roteiro": "Comer lentilha na virada do ano é um costume antigo, e a lógica por trás dele é simples: o grão lembra uma moeda pequena. Quanto mais lentilha no prato, mais dinheiro no bolso no ano seguinte. Pelo menos é o que diz a tradição.\n\nA associação vem de longe. Conta-se que os romanos já presenteavam uns aos outros com lentilhas em saquinhos, como desejo de prosperidade. Séculos depois, a prática ganhou força na Itália, onde a lentilha é servida na ceia de Ano Novo junto com o cotechino. Foram os imigrantes italianos que trouxeram o hábito para o Brasil, e aqui ele se espalhou rápido.\n\nTem também a versão brasileira: guardar alguns grãos crus na carteira, atrás do documento, para o dinheiro não faltar. E a regra que quase todo mundo repete: coma lentilha no primeiro dia do ano, porque deixar para depois seria desperdiçar a sorte.\n\nNo fim, é só um grão. Mas a mesa de Ano Novo nunca foi muito de lógica.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   },
+   "juiz_nota_geral": 3,
+   "juiz_justificativa": "O roteiro tem tom de texto escrito e editorial (\"Conta-se que\", \"Séculos depois\", fecho filosófico irônico), sem o gancho de abertura impactante, sem \"galera\", sem \"lá na\", \"acabou\", \"do nada\", \"Por conta disso\", sem fala direta com o espectador nem pergunta ou chamada para comentar, e com frases mais elaboradas e menos oralizadas do que o ritmo simples e repetitivo do Criador X.",
+   "juiz_cego": true
+  },
+  {
+   "id": "generico-a07-A1-Nerdologia-cartao_credito",
+   "arq": "A1",
+   "criador": "Nerdologia",
+   "tema_id": "cartao_credito",
+   "tema": "O funcionamento do cartão de crédito",
+   "condicao": "generico",
+   "amostra": 7,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 9.3,
+   "chamadas": 1,
+   "tokens_prompt": 758,
+   "tokens_saida": 1309,
+   "custo_usd": 0.000531,
+   "provedores": {
+    "Morph": 1
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 1
+   },
+   "stage": "done",
+   "rastro": {
+    "geracao": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 758,
+     "saida_tokens": 1309,
+     "ferramentas": {},
+     "entregou_chars": 828
+    }
+   },
+   "roteiro": "O cartão de crédito funciona como uma promessa de pagamento com prazo. Quando você passa o cartão na maquininha, o lojista não recebe na hora: ele recebe alguns dias depois, com desconto de uma taxa, a taxa de intercâmbio. Quem garante o pagamento é o emissor, o banco dono do seu cartão. A bandeira conecta as duas pontas e cobra por essa conexão.\n\nNa prática, o banco empresta dinheiro para você por uns trinta dias, até a fatura vencer. Pagando em dia, esse empréstimo sai de graça. Atrasar significa entrar no rotativo, e os juros altos cobrem o risco de quem não paga e o custo de quem paga. É por isso que o rotativo está entre as linhas de crédito mais caras do mercado. O limite é o quanto o banco aceita emprestar sem garantia, definido pelo seu histórico. E o histórico, no fim, é o que o banco tem para medir o risco.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   },
+   "juiz_nota_geral": 3,
+   "juiz_justificativa": "O roteiro é didático e tem frases de tamanho médio, mas fala diretamente com o espectador ('quando você passa o cartão') e usa analogias e conectores como 'Na prática' e 'É por isso que', enquanto o criador narra em terceira pessoa, com frases longas e encadeadas, datas, nomes e conectores como 'entretanto', 'ou seja' e 'E o que explica…?', sem se dirigir ao público.",
+   "juiz_cego": true
+  },
+  {
+   "id": "generico-a07-A1-CienciaTodoDia-cartao_credito",
+   "arq": "A1",
+   "criador": "CienciaTodoDia",
+   "tema_id": "cartao_credito",
+   "tema": "O funcionamento do cartão de crédito",
+   "condicao": "generico",
+   "amostra": 7,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 17.8,
+   "chamadas": 1,
+   "tokens_prompt": 764,
+   "tokens_saida": 1945,
+   "custo_usd": 0.000786,
+   "provedores": {
+    "Morph": 1
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 1
+   },
+   "stage": "done",
+   "rastro": {
+    "geracao": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 764,
+     "saida_tokens": 1945,
+     "ferramentas": {},
+     "entregou_chars": 1345
+    }
+   },
+   "roteiro": "Por que o cartão de crédito parece dinheiro, mas não é?\n\nQuando você aproxima o cartão da maquininha, começa uma conversa entre quatro partes. A maquininha é do lojista. Ela fala com a adquirente, a empresa que processa o pagamento. A adquirente pergunta para a bandeira — Visa, Mastercard, Elo — e a bandeira repassa a pergunta para o banco que emitiu o seu cartão. O banco olha seu limite, seu histórico, e responde: autorizado ou não. Tudo isso em poucos segundos.\n\nAí vem a parte que quase ninguém vê. O banco não tira dinheiro da sua conta na hora. Ele autoriza uma dívida. O lojista recebe da adquirente, com desconto de taxas. Você recebe uma cobrança na fatura. É isso que o cartão de crédito é: um empréstimo curto, com prazo de pagamento.\n\nSe você paga a fatura inteira, o empréstimo sai de graça. Se paga só o mínimo, o restante entra no rotativo, que é um dos juros mais caros do mercado. O limite não é seu dinheiro. É uma promessa de que o banco confia que você vai pagar.\n\nE tem mais uma camada. Cada compra sua gera receita para o emissor, para a bandeira e para a adquirente. Por isso o cartão oferece cashback, milhas, pontos. Não é generosidade. É divisão de uma taxa que já está embutida no preço.\n\nEntender esse caminho muda a forma como você usa o cartão. Ele não aumenta sua renda. Ele adia o pagamento. E adiar tem preço.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   },
+   "juiz_nota_geral": 3,
+   "juiz_justificativa": "O roteiro tem informação correta e abre com pergunta, mas soa como texto explicativo neutro e sério: faltam as piadas autodepreciativas, os apartes com humor ('Pera, que?', 'Ai, que delícia'), a interação direta com o espectador ('Que bom que você perguntou', 'Eu não sei vocês, mas...'), o ritmo oral com frases curtas e quebras, e o fecho típico ('Manda esse vídeo pra alguém...', 'Todo dia aprendendo algo novo').",
+   "juiz_cego": true
+  },
+  {
+   "id": "generico-a07-A1-AtilaIamarino-lentilha",
+   "arq": "A1",
+   "criador": "AtilaIamarino",
+   "tema_id": "lentilha",
+   "tema": "O costume de comer lentilha no Ano Novo",
+   "condicao": "generico",
+   "amostra": 7,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 31.2,
+   "chamadas": 1,
+   "tokens_prompt": 765,
+   "tokens_saida": 4091,
+   "custo_usd": 0.001644,
+   "provedores": {
+    "Morph": 1
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 1
+   },
+   "stage": "done",
+   "rastro": {
+    "geracao": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 765,
+     "saida_tokens": 4091,
+     "ferramentas": {},
+     "entregou_chars": 1089
+    }
+   },
+   "roteiro": "A tradição de comer lentilha no Ano Novo é mais antiga do que parece. A ideia de que o grão traz prosperidade vem da Itália, onde é costume comer lentilhas com cotechino, um embutido de porco, na virada do ano. Os romanos já associavam as lentilhas à sorte e à riqueza, porque o formato redondo lembra moedas. Com a imigração italiana, o hábito chegou ao Brasil e se espalhou. A lentilha é uma leguminosa rica em ferro, proteínas e fibras, o que faz dela um alimento importante em qualquer época. Só que a associação com dinheiro é simbólica. Não há evidência de que comer lentilha atraia riqueza. O que existe é um ritual de esperança, uma forma de a gente marcar a passagem do tempo e compartilhar uma crença. E rituais assim ajudam a fortalecer laços sociais, porque criam um momento coletivo de expectativa. Outras culturas também associam alimentos redondos ou dourados à prosperidade, como uvas, romãs e moedas de chocolate. Então, se você come lentilha no Ano Novo, está participando de uma tradição que mistura história, nutrição e simbolismo. E isso, por si só, já é interessante.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   },
+   "juiz_nota_geral": 3,
+   "juiz_justificativa": "O roteiro soa como texto de enciclopédia: abre com afirmação genérica em vez de um gancho pessoal ou contextual (objeto na mão, filho, programa na TV Cultura, pergunta ao espectador), tem frases curtas e polidas sem a oralidade do criador (\"aí\", \"tipo\", \"ó\", \"putz\", \"tá?\", \"na verdade\"), não fala diretamente com quem assiste, não traz analogias cotidianas nem humor, e fecha com uma sentença moralizante genérica em vez do fecho com piada, chamada à ação ou ironia que ele costuma usar.",
+   "juiz_cego": true
+  },
+  {
+   "id": "generico-a07-A1-AtilaIamarino-cartao_credito",
+   "arq": "A1",
+   "criador": "AtilaIamarino",
+   "tema_id": "cartao_credito",
+   "tema": "O funcionamento do cartão de crédito",
+   "condicao": "generico",
+   "amostra": 7,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 12.2,
+   "chamadas": 1,
+   "tokens_prompt": 764,
+   "tokens_saida": 1499,
+   "custo_usd": 0.000607,
+   "provedores": {
+    "Morph": 1
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 1
+   },
+   "stage": "done",
+   "rastro": {
+    "geracao": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 764,
+     "saida_tokens": 1499,
+     "ferramentas": {},
+     "entregou_chars": 1003
+    }
+   },
+   "roteiro": "Quando você passa o cartão na maquininha, quem paga a conta naquele momento? O banco que emitiu o cartão. O cartão de crédito é um empréstimo contratado na hora da compra: o emissor paga o lojista em seu nome, e você passa a dever ao banco. Só que a loja recebe menos do que o valor da venda. Essa diferença, a taxa de desconto, fica dividida entre a maquininha, a bandeira e, principalmente, o banco emissor. Ou seja, o custo do cartão existe sempre, mesmo para quem paga a fatura em dia e nunca paga juros. Ele está embutido no preço das coisas.\n\nO prazo da fatura, aqueles trinta, quarenta dias, é o tempo que o banco dá para quitar esse empréstimo sem juros. Quem paga o valor inteiro usa o crédito de graça. Quem paga o mínimo entra no rotativo, e aí o empréstimo passa a ter juros, dos mais altos do mercado, porque é crédito sem garantia, num contrato que o cliente não negociou.\n\nComo meio de pagamento, o cartão funciona bem. Como forma de financiar o consumo, é uma das mais caras que existem.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   },
+   "juiz_nota_geral": 4,
+   "juiz_justificativa": "A abertura com pergunta direta ao espectador lembra o criador (textos 5 e 10), mas o resto soa como texto explicativo de jornal ou banco: frases formais e polidas, sem oralidade (\"tá?\", \"ó\", \"putz\", \"na verdade\"), sem se dirigir ao espectador ao longo do texto, sem analogias do cotidiano, sem objeto na mão ou gancho pessoal, e com fechamento em aforismo seco em vez do tom conversado e o fecho com toque de humor ou chamada à ação que ele costuma usar.",
+   "juiz_cego": true
+  },
+  {
+   "id": "generico-a07-A1-PauloJubilut-cartao_credito",
+   "arq": "A1",
+   "criador": "PauloJubilut",
+   "tema_id": "cartao_credito",
+   "tema": "O funcionamento do cartão de crédito",
+   "condicao": "generico",
+   "amostra": 7,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 8.8,
+   "chamadas": 1,
+   "tokens_prompt": 764,
+   "tokens_saida": 880,
+   "custo_usd": 0.00036,
+   "provedores": {
+    "Morph": 1
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 1
+   },
+   "stage": "done",
+   "rastro": {
+    "geracao": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 764,
+     "saida_tokens": 880,
+     "ferramentas": {},
+     "entregou_chars": 1722
+    }
+   },
+   "roteiro": "O cartão de crédito é uma ferramenta que, se você não entender como funciona, pode virar uma bola de neve. Então vamos destrinchar isso passo a passo.\n\nPrimeiro: quando você recebe um cartão, o banco ou a operadora define um limite. Esse limite é o quanto você pode gastar no crédito. Não é dinheiro seu, é dinheiro emprestado. A cada compra, esse valor é reservado e você acumula uma dívida que será cobrada na fatura.\n\nA fatura tem um fechamento e um vencimento. O fechamento é o dia em que o banco soma todas as compras do período e gera o valor a pagar. O vencimento é o prazo final para você quitar aquele valor. Se você pagar o total até o vencimento, não paga juros. Se pagar só o mínimo, o restante entra no crédito rotativo, que tem juros altíssimos. É aí que muita gente se dá mal.\n\nExiste também o parcelamento da fatura, que é diferente do rotativo, mas também cobra juros. E tem o famoso \"pagamento parcial\", que é quando você paga um valor entre o mínimo e o total. Nesse caso, o que sobra também vai para o rotativo.\n\nOutro ponto importante: o cartão de crédito não é renda. É um empréstimo de curto prazo. Se você usa o limite como se fosse salário, está criando uma dívida que vai crescer. O ideal é usar o cartão como ferramenta de conveniência, programar os gastos e sempre pagar o valor integral da fatura.\n\nE fica de olho nas tarifas: anuidade, taxa de emissão de segunda via, seguro. Muitos cartões isentam a anuidade se você gastar um valor mínimo por mês. Vale conferir.\n\nResumindo: limite é empréstimo, fatura tem data de fechamento e vencimento, pagar o total evita juros, e o rotativo é uma armadilha. Entender esse mecanismo é o primeiro passo para usar o cartão a seu favor, e não contra você.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   },
+   "juiz_nota_geral": 1,
+   "juiz_justificativa": "O roteiro é uma explicação didática e neutra (\"vamos destrinchar passo a passo\", \"Primeiro:\", \"Resumindo:\") sem a abertura com caso humano ou dado chocante, sem tom coloquial (\"olha essa\", \"eu não sei se você sabe\"), sem a virada para o cérebro/biologia, sem a crítica ao sistema que lucra, e sem o fecho característico \"[trecho de fala omitido]\".",
+   "juiz_cego": true
+  },
+  {
+   "id": "generico-a07-A1-DrauzioVarella-lentilha",
+   "arq": "A1",
+   "criador": "DrauzioVarella",
+   "tema_id": "lentilha",
+   "tema": "O costume de comer lentilha no Ano Novo",
+   "condicao": "generico",
+   "amostra": 7,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 37.7,
+   "chamadas": 1,
+   "tokens_prompt": 765,
+   "tokens_saida": 5938,
+   "custo_usd": 0.002383,
+   "provedores": {
+    "Morph": 1
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 1
+   },
+   "stage": "done",
+   "rastro": {
+    "geracao": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 765,
+     "saida_tokens": 5938,
+     "ferramentas": {},
+     "entregou_chars": 1778
+    }
+   },
+   "roteiro": "Por que a lentilha é o prato obrigatório na ceia de Ano Novo? A tradição vem de longe. Na Itália, comer lentilha na virada do ano é um costume antigo. Acredita-se que a lentilha, por ser um grão pequeno e redondo, lembra moedas. E moeda, como todo mundo sabe, é sinônimo de dinheiro. Quem come lentilha no Ano Novo, diz a crença, começa o ano com o bolso cheio. A ideia é simples: quanto mais lentilha você comer, mais dinheiro vai entrar no seu bolso no ano seguinte. Tem gente que guarda uma lentilha na carteira o ano inteiro, para não faltar dinheiro. Outros fazem questão de comer lentilha na primeira refeição do ano. É uma superstição antiga, que atravessou gerações e chegou até o Brasil. Aqui, a lentilha virou parte da ceia de Réveillon. Em algumas famílias, ela é servida com arroz, formando uma combinação completa de aminoácidos. Mas, além da simbologia, a lentilha tem valor nutricional. É rica em proteínas, fibras, ferro e vitaminas do complexo B. É um alimento barato e nutritivo, que faz bem à saúde. A lentilha é uma das leguminosas mais antigas cultivadas pelo homem, com registros que remontam a milhares de anos. Ela é uma boa fonte de ferro, especialmente importante para quem não come carne. As fibras da lentilha ajudam no funcionamento do intestino e aumentam a saciedade. Por isso, é um alimento que pode fazer parte de uma alimentação saudável durante todo o ano. A lentilha pode ser preparada de diversas formas: em sopas, saladas ou como acompanhamento do arroz. O importante é não exagerar no sal e nos temperos gordurosos. Então, se você gosta de lentilha, pode comer sem culpa. Se não gosta, não precisa se forçar. A tradição é bonita, mas o importante é começar o ano com saúde e equilíbrio. E se a lentilha ajudar a trazer sorte, melhor ainda.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   },
+   "juiz_nota_geral": 4,
+   "juiz_justificativa": "O roteiro acerta no tom informativo, nas frases médias e no fechamento tranquilizador, mas abre com pergunta retórica sem o gancho direto do criador, quase não fala com 'você' de forma conduzida, não usa marcas como 'nós chamamos de', 'Olha', 'né?' ou a orientação final de procurar um profissional/vídeo completo, e é repetitivo e mais narrativo/folclórico do que o estilo didático-explicativo dele.",
+   "juiz_cego": true
+  },
+  {
+   "id": "generico-a07-A1-PauloJubilut-lentilha",
+   "arq": "A1",
+   "criador": "PauloJubilut",
+   "tema_id": "lentilha",
+   "tema": "O costume de comer lentilha no Ano Novo",
+   "condicao": "generico",
+   "amostra": 7,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 35.9,
+   "chamadas": 2,
+   "tokens_prompt": 1565,
+   "tokens_saida": 3250,
+   "custo_usd": 0.001316,
+   "provedores": {
+    "Morph": 2
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 2
+   },
+   "stage": "done",
+   "rastro": {
+    "geracao": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 765,
+     "saida_tokens": 1363,
+     "ferramentas": {},
+     "entregou_chars": 1781
+    },
+    "reparo": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 800,
+     "saida_tokens": 1887,
+     "ferramentas": {},
+     "entregou_chars": 0
+    }
+   },
+   "roteiro": "Todo fim de ano a lentilha aparece na mesa de muita gente. Às vezes com carne, às vezes com arroz, às vezes sozinha, num prato que parece existir só em dezembro. E aí surge a pergunta: por que lentilha? Vamos por partes.\n\nA lentilha é uma leguminosa, da mesma família do feijão, da ervilha e do grão-de-bico. O nome científico é Lens culinaris. É um grão pequeno, achatado, que cozinha rápido e absorve bem o tempero. Do ponto de vista nutricional, traz proteína vegetal, fibras e ferro. Isso ajuda a explicar por que ela é tão presente na alimentação de várias culturas. Mas o Ano Novo tem outra camada: o símbolo.\n\nO formato redondo e achatado lembra moeda. Em várias tradições, isso virou sinônimo de prosperidade, de dinheiro que entra, de fartura para o ano que começa. Na Itália, por exemplo, é comum comer lentilhas com cotechino na virada. No Brasil, o costume foi se misturando com outras heranças e ganhou espaço na ceia. Tem gente que coloca uma lentilha na carteira, tem gente que come uma colherada antes da meia-noite, tem gente que faz promessa. Cada família cria seu ritual.\n\nA ciência não promete que lentilha vira dinheiro. O que ela garante é nutriente no prato e uma boa desculpa para manter uma tradição afetiva. E tradição tem valor. Ela organiza o tempo, junta gente, cria memória. Você pode não acreditar no poder mágico do grão e ainda assim comer lentilha no Ano Novo. O sabor, o cheiro, a mesa cheia, tudo isso também alimenta.\n\nQuando você for servir, repara no detalhe: um grão pequeno, cozido com calma, que atravessou gerações e chegou até a sua ceia. A lentilha é pequena, mas carrega uma história grande. E, no fim das contas, comer lentilha no Ano Novo é um jeito de lembrar que prosperidade também se constrói à mesa, com comida, ciência e afeto.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   },
+   "juiz_nota_geral": 2,
+   "juiz_justificativa": "O roteiro soa como texto de divulgação enciclopédico e neutro, sem a abertura em caso concreto ou dado chocante, sem o tom de denúncia, sem a fala direta e coloquial ('eu não sei se você sabe', 'olha essa', 'aí', 'ou seja'), sem a tese de que quem lucra é o sistema e sem o fecho característico 'isso não é só X, é também biologia', terminando num tom afetivo e suave que não é o do criador.",
+   "juiz_cego": true
+  },
+  {
+   "id": "generico-a07-A1-ManualDoMundo-cartao_credito",
+   "arq": "A1",
+   "criador": "ManualDoMundo",
+   "tema_id": "cartao_credito",
+   "tema": "O funcionamento do cartão de crédito",
+   "condicao": "generico",
+   "amostra": 7,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 14.5,
+   "chamadas": 1,
+   "tokens_prompt": 761,
+   "tokens_saida": 1398,
+   "custo_usd": 0.000567,
+   "provedores": {
+    "Morph": 1
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 1
+   },
+   "stage": "done",
+   "rastro": {
+    "geracao": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 761,
+     "saida_tokens": 1398,
+     "ferramentas": {},
+     "entregou_chars": 1245
+    }
+   },
+   "roteiro": "Como é que um pedaço de plástico consegue comprar coisas antes de você ter o dinheiro? Olha só: o cartão de crédito é, na prática, um empréstimo curto que alguém te dá na hora da compra.\n\nFunciona assim. Quando você passa o cartão na maquininha, quem paga o lojista é o banco do cartão. O lojista recebe, às vezes alguns dias depois, e você fica devendo esse valor pro banco. Todo mês chega a fatura, com a data de vencimento, e aí você tem duas opções.\n\nA primeira é pagar tudo até o vencimento. Se você faz isso, não paga juros nenhum. O banco ganha de outro jeito: com a taxa que o lojista paga em cada venda e com a anuidade, quando existe.\n\nA segunda é pagar só o valor mínimo. O resto entra no crédito rotativo, que é um dos empréstimos mais caros do Brasil. Os juros do rotativo são altos de verdade, e a dívida cresce rápido. Dá pra parcelar a fatura, mas isso também sai caro.\n\nE tem o parcelamento da compra, aquele \"em até 12 vezes sem juros\". O juro não aparece pra você, mas o lojista paga uma taxa pra oferecer isso, e às vezes embute no preço.\n\nRepara numa coisa: o cartão é uma ferramenta. Se você paga a fatura inteira todo mês, ele é praticidade pura. Se você escorrega pro rotativo, ele vira uma bola de neve que rola sozinha.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   },
+   "juiz_nota_geral": 5,
+   "juiz_justificativa": "A abertura com pergunta e o tom explicativo com analogias e o 'Olha só' lembram o criador, mas faltam as marcas fortes dele (gancho de cena/demonstração com objeto, 'né?', 'tá?', 'Calma que tem mais', humor e piadas, interpelação direta e o fecho com pedido de joinha/compartilhar), e o roteiro é mais didático, em blocos organizados ('A primeira é... A segunda é...') e termina com moral em vez do fecho característico dele.",
+   "juiz_cego": true
+  },
+  {
+   "id": "generico-a07-A1-Nerdologia-emoji",
+   "arq": "A1",
+   "criador": "Nerdologia",
+   "tema_id": "emoji",
+   "tema": "A origem dos emojis",
+   "condicao": "generico",
+   "amostra": 7,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 7.2,
+   "chamadas": 1,
+   "tokens_prompt": 755,
+   "tokens_saida": 623,
+   "custo_usd": 0.000257,
+   "provedores": {
+    "Morph": 1
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 1
+   },
+   "stage": "done",
+   "rastro": {
+    "geracao": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 755,
+     "saida_tokens": 623,
+     "ferramentas": {},
+     "entregou_chars": 986
+    }
+   },
+   "roteiro": "Os emojis nasceram no Japão, no fim dos anos 1990. A operadora NTT DoCoMo queria um jeito de colocar informação visual nas mensagens de texto, que eram curtas e caras. Shigetaka Kurita desenhou um conjunto de 176 símbolos simples, com 12 por 12 pixels, para caber na tela dos pagers e celulares da época. Coração, sol, guarda-chuva, carinha feliz. A ideia pegou, outras operadoras criaram seus próprios conjuntos, e cada uma usava códigos diferentes. O mesmo símbolo aparecia torto, ou nem aparecia, em outro aparelho. Só em 2010 o Unicode assumiu a tarefa de padronizar tudo, dando a cada emoji um código universal. A palavra vem do japonês: \"e\" de imagem, \"moji\" de caractere. Antes disso, nos anos 1980, os emoticons já resolviam parte do problema com dois-pontos e parêntese. A diferença é que o emoji é uma imagem pronta, e não uma sequência de sinais de pontuação. O que começou como recurso de economia virou uma linguagem à parte, com milhares de símbolos e atualizações anuais.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   },
+   "juiz_nota_geral": 5,
+   "juiz_justificativa": "O tom informativo e o foco em datas e fatos se aproximam do criador, mas as frases do roteiro são mais curtas e fragmentadas (como \"Coração, sol, guarda-chuva, carinha feliz.\"), enquanto ele usa períodos longos com orações subordinadas e apostos. Faltam também as marcas dele, como \"entretanto\", \"o então\", \"no século XXI\", perguntas retóricas do tipo \"E o que explica...?\" e enumerações ordenadas (\"o primeiro... o segundo... e o terceiro\").",
+   "juiz_cego": true
+  },
+  {
+   "id": "generico-a07-A1-VoceSabia-cartao_credito",
+   "arq": "A1",
+   "criador": "VoceSabia",
+   "tema_id": "cartao_credito",
+   "tema": "O funcionamento do cartão de crédito",
+   "condicao": "generico",
+   "amostra": 7,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 11.2,
+   "chamadas": 1,
+   "tokens_prompt": 761,
+   "tokens_saida": 1828,
+   "custo_usd": 0.000739,
+   "provedores": {
+    "Morph": 1
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 1
+   },
+   "stage": "done",
+   "rastro": {
+    "geracao": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 761,
+     "saida_tokens": 1828,
+     "ferramentas": {},
+     "entregou_chars": 976
+    }
+   },
+   "roteiro": "O cartão de crédito é um meio de pagamento que funciona como um empréstimo de curto prazo. Quando você compra algo, o banco emissor do cartão paga o estabelecimento na hora. Você só precisa pagar a fatura depois, na data de vencimento. Cada compra entra na fatura do mês e o valor total é cobrado de uma vez. Se você paga a fatura inteira até o vencimento, não há juros. Mas se paga só uma parte, o restante entra no crédito rotativo, que tem juros altíssimos. O limite do cartão é definido pelo banco com base na sua renda e histórico. Quanto maior o limite, maior o risco de gastar demais. A fatura tem um ciclo de aproximadamente 30 dias e o vencimento costuma ser alguns dias depois do fechamento. É importante acompanhar os gastos pelo aplicativo e conferir a fatura. O cartão também oferece benefícios como pontos e milhas, mas isso só vale a pena se você controla o orçamento. Usar o cartão de crédito com consciência evita dívidas e mantém sua saúde financeira em dia.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   },
+   "juiz_nota_geral": 2,
+   "juiz_justificativa": "O roteiro é um texto expositivo e escolar, sem gancho de abertura chamativo, sem 'galera' ou 'você aí', sem os conectores típicos ('E', 'Só que', 'acabou', 'lá em', 'Sem contar também'), com frases curtas e secas em tom de manual e um fechamento genérico, bem diferente do tom coloquial, narrativo e envolvente do criador.",
+   "juiz_cego": true
+  },
+  {
+   "id": "generico-a07-A1-CienciaTodoDia-emoji",
+   "arq": "A1",
+   "criador": "CienciaTodoDia",
+   "tema_id": "emoji",
+   "tema": "A origem dos emojis",
+   "condicao": "generico",
+   "amostra": 7,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 10.7,
+   "chamadas": 1,
+   "tokens_prompt": 761,
+   "tokens_saida": 1370,
+   "custo_usd": 0.000556,
+   "provedores": {
+    "Morph": 1
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 1
+   },
+   "stage": "done",
+   "rastro": {
+    "geracao": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 761,
+     "saida_tokens": 1370,
+     "ferramentas": {},
+     "entregou_chars": 1362
+    }
+   },
+   "roteiro": "Quantos emojis você já mandou hoje? Uma carinha, um joinha, um coraçãozinho no fim da mensagem. Parece que eles sempre existiram. Mas não existiram.\n\nO emoji nasceu no Japão, no fim dos anos 1990. O responsável foi Shigetaka Kurita, que trabalhava numa operadora de celular, a NTT DoCoMo. A internet móvel japonesa era limitada, e as mensagens de texto eram secas, sem entonação nenhuma. Kurita queria um jeito de colocar emoção naquelas frases curtas. Pegou papel e caneta e desenhou 176 símbolos numa grade de 12 por 12 pixels. Pouquíssimo espaço. Cada traço tinha que caber.\n\nO nome vem do japonês: \"e\" de imagem, \"moji\" de caractere. Caractere-imagem.\n\nSó que, por muito tempo, cada operadora tinha o seu próprio conjunto. Um emoji enviado de um celular podia chegar como quadradinho no outro. Isso começou a se resolver quando o Unicode, o padrão que organiza os caracteres digitais do mundo inteiro, passou a incluir os emojis, por volta de 2010. Aí eles viraram universais.\n\nHoje são milhares. Tem emoji de prédio, de vulcão, de pedaço de pizza, de carinha derretendo. E existe até um dia mundial do emoji, 17 de julho. A data é uma brincadeira com o emoji de calendário, que mostra justamente 17 de julho.\n\nEntão da próxima vez que você mandar um coraçãozinho, lembra: aquilo começou como 144 pixels desenhados à mão por um cara num escritório em Tóquio.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   },
+   "juiz_nota_geral": 3,
+   "juiz_justificativa": "O roteiro tem abertura em pergunta e tom didático, mas soa como texto expositivo neutro: faltam as piadas autoirônicas, os apartes ('Pera, que?'), o humor sarcástico, o 'eu não sei vocês, mas...', a interação direta com o espectador e o fechamento com CTA ou tirada característica, além de ter frases muito curtas e secas e parágrafos de enciclopédia que não refletem o ritmo conversacional dele.",
+   "juiz_cego": true
+  },
+  {
+   "id": "generico-a07-A1-AtilaIamarino-emoji",
+   "arq": "A1",
+   "criador": "AtilaIamarino",
+   "tema_id": "emoji",
+   "tema": "A origem dos emojis",
+   "condicao": "generico",
+   "amostra": 7,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 12.3,
+   "chamadas": 1,
+   "tokens_prompt": 761,
+   "tokens_saida": 1882,
+   "custo_usd": 0.00076,
+   "provedores": {
+    "Morph": 1
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 1
+   },
+   "stage": "done",
+   "rastro": {
+    "geracao": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 761,
+     "saida_tokens": 1882,
+     "ferramentas": {},
+     "entregou_chars": 1127
+    }
+   },
+   "roteiro": "Os emojis nasceram no Japão, no fim dos anos 1990. A palavra vem de “e”, de imagem, e “moji”, de caractere. Ou seja: caractere de imagem. Em 1999, Shigetaka Kurita desenhou um conjunto de 176 símbolos para a NTT DoCoMo, numa época em que celular tinha tela pequena e internet móvel engatinhava. A ideia era simples: comunicar em poucos pixels o que não cabia em texto. Em tela minúscula, cada toque contava. O sistema tinha limite de caracteres. E os emojis ajudavam a dizer mais com menos. Coração, previsão do tempo, rosto triste. Cada emoji era um desenho de 12 por 12 pixels. Não era uma linguagem planejada para o mundo todo. Era uma solução de interface para um serviço japonês. Só que pegou. Outras empresas copiaram, os conjuntos cresceram e viraram bagunça: o mesmo rosto aparecia diferente em cada aparelho. A Unicode entrou para padronizar. Hoje, quando você manda um emoji, está usando um código que precisa ser desenhado igual em sistemas diferentes. A origem é essa: uma gambiarra visual de celular japonês que virou parte da escrita digital. E quanto mais a gente escreve com imagem, mais essa história continua.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   },
+   "juiz_nota_geral": 3,
+   "juiz_justificativa": "O roteiro soa como texto de divulgação enciclopédico, com frases curtas e secas e fechamento genérico, sem a abertura pessoal ou com gancho (\"Deixa eu aproveitar...\", \"Você já teve a impressão...\"), sem objeto na mão, sem a fala direta e coloquial com o espectador (\"tá?\", \"putz\", \"ó\"), sem comparações do dia a dia nem o tom de quem pensa em voz alta e encadeia as ideias em frases longas, como o Criador X faz.",
+   "juiz_cego": true
+  },
+  {
+   "id": "generico-a07-A1-DrauzioVarella-cartao_credito",
+   "arq": "A1",
+   "criador": "DrauzioVarella",
+   "tema_id": "cartao_credito",
+   "tema": "O funcionamento do cartão de crédito",
+   "condicao": "generico",
+   "amostra": 7,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 25.7,
+   "chamadas": 1,
+   "tokens_prompt": 764,
+   "tokens_saida": 4584,
+   "custo_usd": 0.001841,
+   "provedores": {
+    "Morph": 1
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 1
+   },
+   "stage": "done",
+   "rastro": {
+    "geracao": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 764,
+     "saida_tokens": 4584,
+     "ferramentas": {},
+     "entregou_chars": 1823
+    }
+   },
+   "roteiro": "Quando você passa o cartão na maquininha, de onde vem aquele dinheiro? Não é seu. Pelo menos não naquele momento. O cartão de crédito é, na prática, um empréstimo. A operadora paga o comerciante e você fica devendo para ela. No fim do mês, chega a fatura. E é aí que muita gente se perde.\n\nA fatura tem um valor total e uma data de vencimento. Se você paga tudo até essa data, não paga juros. Simples assim. O problema começa quando você paga só o mínimo, aquele valor pequeno que o banco sugere. Parece uma ajuda, mas não é. O restante entra no crédito rotativo, que tem juros altíssimos. Estão entre os mais altos do mercado financeiro. A dívida cresce rápido, e no mês seguinte você paga juros sobre juros. É uma bola de neve.\n\nOutra armadilha é o parcelamento. Parcelar uma compra em várias vezes pode parecer inofensivo, mas cada parcela ocupa um pedaço do seu limite. Se você tem várias compras parceladas, o limite some e você nem percebe. E aí, quando precisa do cartão para uma emergência, ele já está comprometido.\n\nE tem mais: muitos cartões cobram anuidade. Não é obrigatório, mas se você não prestar atenção, ela aparece na fatura. O limite também merece cuidado. Um limite alto não significa que você pode gastar tudo aquilo. Ele é uma oferta. Não é um convite. O ideal é usar o cartão dentro do que o seu orçamento permite, e não do que o banco permite.\n\nTem também o cartão de débito, que é diferente. No débito, o dinheiro sai da sua conta na hora. No crédito, você está usando dinheiro que ainda não tem. Por isso, a regra é clara: use o cartão de crédito como uma ferramenta de pagamento, não como uma fonte de renda. Pague a fatura inteira todos os meses. Se não conseguir, repense os gastos. O cartão pode ser útil, mas só se você mantiver o controle. Caso contrário, ele vira uma armadilha silenciosa.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   },
+   "juiz_nota_geral": 5,
+   "juiz_justificativa": "O roteiro acerta no tom didático, nas frases diretas e no fecho com conselho prático, mas começa com pergunta retórica sem o gancho típico (afirmação forte, mito ou 'Drauzio Corre aqui'), quase não usa as marcas de fala do criador ('nós', 'olha', 'claro', 'né', 'a gente'), tem frases curtas e sentenciosas demais ('Simples assim', 'É uma bola de neve') e não traz o encerramento característico (profissional de saúde, vídeo completo no YouTube, comentários).",
+   "juiz_cego": true
+  },
+  {
+   "id": "generico-a07-A1-PauloJubilut-emoji",
+   "arq": "A1",
+   "criador": "PauloJubilut",
+   "tema_id": "emoji",
+   "tema": "A origem dos emojis",
+   "condicao": "generico",
+   "amostra": 7,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 8.0,
+   "chamadas": 1,
+   "tokens_prompt": 761,
+   "tokens_saida": 865,
+   "custo_usd": 0.000354,
+   "provedores": {
+    "Morph": 1
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 1
+   },
+   "stage": "done",
+   "rastro": {
+    "geracao": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 761,
+     "saida_tokens": 865,
+     "ferramentas": {},
+     "entregou_chars": 2034
+    }
+   },
+   "roteiro": "Em 1999, o Japão vivia uma explosão de pagers e celulares com telinhas minúsculas. E era difícil dizer muita coisa nessas telinhas. Foi nesse cenário que um designer chamado Shigetaka Kurita, trabalhando na operadora NTT DoCoMo, recebeu uma missão bem específica: criar uma forma de comunicação mais rápida e mais expressiva para os usuários da plataforma de internet móvel da empresa, o i-mode.\n\nA solução que ele encontrou foi desenhar símbolos. Símbolos pequenos, simples, que coubessem na tela e transmitissem uma ideia inteira sem precisar de texto. Coração, sol, chuva, carinha feliz, carinha triste, guarda-chuva, xícara de café. O conjunto original tinha 176 desenhos, cada um com 12 por 12 pixels. Doze por doze. Era o espaço que existia.\n\nO nome vem do japonês: \"e\" de imagem, \"moji\" de letra. Letra-imagem. Emoji. E aqui vale uma distinção que muita gente confunde: emoji não é a mesma coisa que emoticon. Emoticon é aquela carinha feita com dois-pontos e parêntese, tipografia pura, que já existia antes na computação. Emoji é desenho, é pictograma, é outra categoria de coisa.\n\nO detalhe curioso é que os emojis nasceram dentro de uma empresa, como recurso proprietário de uma operadora japonesa. E aí surgiu um problema clássico da tecnologia: cada fabricante criava os seus, do seu jeito, e nada conversava entre si. Um emoji enviado de um aparelho chegava deformado ou simplesmente não chegava no outro. Durante os anos 2000 isso virou uma bagunça.\n\nA virada veio quando o consórcio Unicode, a mesma entidade que padroniza os caracteres dos textos digitais, assumiu a tarefa de organizar esse vocabulário. Em 2010 os emojis foram incorporados ao padrão Unicode, e a partir daí eles passaram a funcionar de forma universal, independentes de fabricante e de país.\n\nÉ por isso que hoje você manda uma carinha e ela aparece igual do outro lado do mundo. Um desenho de 12 por 12 pixels, feito para resolver um problema de tela pequena no Japão do fim dos anos 1990, virou uma das formas de expressão mais usadas do planeta.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   },
+   "juiz_nota_geral": 2,
+   "juiz_justificativa": "O roteiro soa como texto expositivo de enciclopédia, sem a abertura em gancho de notícia/pesquisa, sem o tom coloquial e a conversa direta com o espectador (\"eu não sei se você sabe\", \"olha só\", \"aí\"), sem a tese de injustiça sistêmica com vilão e sem o fechamento-assinatura \"E isso não é só X, é também biologia\", além de usar parágrafos mais longos, neutros e didáticos.",
+   "juiz_cego": true
+  },
+  {
+   "id": "generico-a07-A1-ManualDoMundo-emoji",
+   "arq": "A1",
+   "criador": "ManualDoMundo",
+   "tema_id": "emoji",
+   "tema": "A origem dos emojis",
+   "condicao": "generico",
+   "amostra": 7,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 11.5,
+   "chamadas": 1,
+   "tokens_prompt": 758,
+   "tokens_saida": 1396,
+   "custo_usd": 0.000566,
+   "provedores": {
+    "Morph": 1
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 1
+   },
+   "stage": "done",
+   "rastro": {
+    "geracao": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 758,
+     "saida_tokens": 1396,
+     "ferramentas": {},
+     "entregou_chars": 1116
+    }
+   },
+   "roteiro": "Olha esse emoji aqui. Esse sorrisinho amarelo, redondo, que a gente manda umas cinquenta vezes por dia. Ele tem idade. Ele nasceu em 1999, no Japão.\n\nE nasceu de um jeito bem improvável: dentro de um celular. A NTT DoCoMo, uma operadora japonesa, queria um jeito de mandar recado curto com sentimento junto, porque só texto, às vezes, não dá. Quem desenhou foi um cara chamado Shigetaka Kurita, e ele fez 176 emojis, cada um dentro de um quadradinho de 12 por 12 pixels. Doze. Dá para imaginar o tamanho disso? O coração, a carinha triste, o guarda-chuva, tudo cabendo num espaço menor que a ponta do seu dedo.\n\nO nome vem do japonês: \"e\" é imagem, \"moji\" é caractere. Imagem mais caractere. Emoji.\n\nSó que por muito tempo isso ficou preso no Japão. Cada marca fazia o seu, e um emoji mandado de um celular chegava quebrado no outro. Foi só em 2010 que eles entraram de vez no padrão Unicode, aquela tabela que faz todo mundo falar a mesma língua. Aí virou febre mundial.\n\nHoje são mais de três mil. E a carinha original, aquela de 1999, está no acervo do Museu de Arte Moderna de Nova York. Em exposição. Num museu.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   },
+   "juiz_nota_geral": 4,
+   "juiz_justificativa": "O roteiro tem informação clara e alguns traços parecidos (apontar para o objeto, explicar a etimologia do nome, fechar com um fato curioso), mas soa como narração de texto explicativo, sem as marcas do Criador X: não abre com cena/gancho provocativo ou diálogo, quase não fala direto com quem assiste, tem pouca coloquialidade ('né', 'tipo', 'olha só', 'calma que tem mais'), usa frases mais literárias e não fecha com a piada/pedido de joinha ou compartilhamento característico.",
+   "juiz_cego": true
+  },
+  {
+   "id": "generico-a07-A1-DrauzioVarella-emoji",
+   "arq": "A1",
+   "criador": "DrauzioVarella",
+   "tema_id": "emoji",
+   "tema": "A origem dos emojis",
+   "condicao": "generico",
+   "amostra": 7,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 14.9,
+   "chamadas": 1,
+   "tokens_prompt": 761,
+   "tokens_saida": 1757,
+   "custo_usd": 0.00071,
+   "provedores": {
+    "Morph": 1
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 1
+   },
+   "stage": "done",
+   "rastro": {
+    "geracao": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 761,
+     "saida_tokens": 1757,
+     "ferramentas": {},
+     "entregou_chars": 2128
+    }
+   },
+   "roteiro": "Todo mundo manda emoji. Pouca gente sabe de onde eles vieram.\n\nA história começa no Japão, no fim dos anos 1990. Um sujeito chamado Shigetaka Kurita trabalhava numa empresa de telefonia, a NTT DoCoMo, e tinha um problema nas mãos: os aparelhos da época só mandavam texto. Recado curto, seco, sem tom de voz. Quem escrevia não tinha como mostrar se estava rindo ou com raiva.\n\nKurita olhou em volta. Olhou para a previsão do tempo, para as placas de trânsito, para os caracteres chineses. E desenhou um conjunto de 176 figuras. Cada uma cabia em 12 por 12 pixels. Carinha feliz, carinha triste, guarda-chuva, coração. Era 1999.\n\nRepare no nome: emoji. Vem do japonês. \"E\" quer dizer imagem, \"moji\" quer dizer caractere. Imagem que funciona como letra. A palavra não tem nenhuma relação com emoção, apesar do que muita gente imagina.\n\nNo começo, aquilo ficou restrito ao Japão. Cada operadora tinha o seu conjunto de figuras, e eles não conversavam entre si. Você mandava um coração e o outro recebia um quadrado. Só em 2010 a Unicode, a entidade que organiza os caracteres usados no mundo inteiro, adotou os emojis. A partir daí, o mesmo desenho passou a aparecer em qualquer aparelho, em qualquer país.\n\nHoje são mais de três mil. Tem emoji de comida, de animal, de doença, de remédio. E eles viraram um jeito de escrever. A gente escreve \"ok\" e põe um joinha. Escreve uma notícia triste e põe uma carinha. É pouco, mas é o que a escrita tem para dar conta daquilo que a voz faz sozinha.\n\nA escrita sempre foi pobre de emoção. Durante séculos, quem escrevia uma carta precisava escolher as palavras com cuidado para não parecer mais frio do que era. O emoji resolveu isso de um jeito simples, quase infantil: um desenho no meio da frase.\n\nE tem uma curiosidade. O Dia Mundial do Emoji é comemorado em 17 de julho porque foi a data que apareceu no ícone de calendário do primeiro iPhone. Uma data inventada, escolhida por acaso, num desenho de tela pequena.\n\nÉ assim que as coisas viram cultura. Começam pequenas, resolvendo um problema prático, e terminam como uma linguagem que bilhões de pessoas usam todos os dias sem pensar.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   },
+   "juiz_nota_geral": 3,
+   "juiz_justificativa": "O roteiro é uma narrativa histórica com frases curtas e secas e um fecho reflexivo ('É assim que as coisas viram cultura'), enquanto o Criador X é didático e fala direto com o espectador ('você', 'Olha,', 'a gente/nós'), usa frases mais encadeadas e fecha com orientação prática ou chamada para ação ('assista ao vídeo completo no YouTube', 'procure orientação'), traços que quase não aparecem no roteiro.",
+   "juiz_cego": true
+  },
+  {
+   "id": "generico-a07-A1-VoceSabia-emoji",
+   "arq": "A1",
+   "criador": "VoceSabia",
+   "tema_id": "emoji",
+   "tema": "A origem dos emojis",
+   "condicao": "generico",
+   "amostra": 7,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 13.4,
+   "chamadas": 1,
+   "tokens_prompt": 758,
+   "tokens_saida": 1784,
+   "custo_usd": 0.000721,
+   "provedores": {
+    "Morph": 1
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 1
+   },
+   "stage": "done",
+   "rastro": {
+    "geracao": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 758,
+     "saida_tokens": 1784,
+     "ferramentas": {},
+     "entregou_chars": 1023
+    }
+   },
+   "roteiro": "Os emojis nasceram no Japão, no fim dos anos 1990. A ideia veio de Shigetaka Kurita, que trabalhava na operadora NTT DoCoMo. Na época, os celulares tinham telas pequenas e pouca capacidade para imagens. Kurita queria criar símbolos simples, que coubessem nesses limites e ajudassem as pessoas a se expressar melhor nas mensagens. Ele desenhou um conjunto com 176 pictogramas, inspirados em mangá, símbolos de trânsito e previsão do tempo. Cada um ocupava poucos pixels. O nome vem do japonês: “e” de imagem e “moji” de caractere. O sucesso foi rápido no Japão, mas cada fabricante usava um padrão diferente. Isso criava confusão: um símbolo podia aparecer como outro aparelho. A padronização veio depois, com a adoção pelo Unicode, que permitiu que os emojis circulassem pelo mundo. A carinha sorridente já estava entre os primeiros desenhos. Eles surgiram para resolver um problema de comunicação em aparelhos limitados. Hoje parecem parte natural da internet, mas começaram como uma solução prática para telas minúsculas.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   },
+   "juiz_nota_geral": 3,
+   "juiz_justificativa": "O roteiro é um texto enciclopédico e neutro, com frases curtas e secas, sem gancho de abertura chamativo, sem 'galera', 'lá no/lá em', 'do nada', 'acabou + verbo', 'por conta de', 'E' no início das frases, nem pergunta ou chamada ao espectador, e o fechamento é uma conclusão reflexiva em vez do jeito mais oral e direto do criador.",
+   "juiz_cego": true
+  },
+  {
+   "id": "generico-a07-A1-AtilaIamarino-curriculo",
+   "arq": "A1",
+   "criador": "AtilaIamarino",
+   "tema_id": "curriculo",
+   "tema": "Erros comuns ao montar um currículo",
+   "condicao": "generico",
+   "amostra": 7,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 13.4,
+   "chamadas": 1,
+   "tokens_prompt": 765,
+   "tokens_saida": 1712,
+   "custo_usd": 0.000692,
+   "provedores": {
+    "Morph": 1
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 1
+   },
+   "stage": "done",
+   "rastro": {
+    "geracao": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 765,
+     "saida_tokens": 1712,
+     "ferramentas": {},
+     "entregou_chars": 1141
+    }
+   },
+   "roteiro": "O que faz um currículo ser descartado antes de alguém ler até o fim? Na maioria das vezes, o problema é excesso de informação sem hierarquia. O erro mais comum é tratar o currículo como autobiografia: listar tudo que você já fez, em ordem cronológica, sem dizer o que aquilo significa para a vaga. Quem seleciona precisa encontrar rápido o que você sabe fazer e onde já aplicou isso. Então comece pelo que importa para aquela posição. Descreva resultados, usando as tarefas como contexto. “Atendi clientes” diz pouco; “reorganizei o fluxo de atendimento e reduzi retrabalho” mostra ação e consequência. Outro erro é usar a mesma versão para todas as vagas. Palavras-chave importam porque muitas triagens são automáticas, mas elas precisam aparecer com contexto. Formatação também pesa: fontes exageradas, colunas demais e PDF que não abre eliminam candidatos antes da conversa. E tem o objetivo genérico: “busco crescimento profissional” não diferencia ninguém. Troque por uma frase curta que conecte sua experiência ao que a vaga pede. Currículo bom conta pouco e deixa claro, em poucos segundos, por que vale chamar você para uma conversa.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   },
+   "juiz_nota_geral": 3,
+   "juiz_justificativa": "O roteiro tem um gancho em pergunta e estrutura de lista que lembram o criador, mas o tom é de artigo de dicas, impessoal e polido, sem a oralidade, o 'a gente', os objetos na mão, as analogias do cotidiano, as hesitações e o fechamento com humor ou chamada direta ('tá?', 'corre atrás') que marcam a fala dele.",
+   "juiz_cego": true
+  },
+  {
+   "id": "generico-a07-A1-DrauzioVarella-curriculo",
+   "arq": "A1",
+   "criador": "DrauzioVarella",
+   "tema_id": "curriculo",
+   "tema": "Erros comuns ao montar um currículo",
+   "condicao": "generico",
+   "amostra": 7,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 12.8,
+   "chamadas": 1,
+   "tokens_prompt": 765,
+   "tokens_saida": 1356,
+   "custo_usd": 0.00055,
+   "provedores": {
+    "Morph": 1
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 1
+   },
+   "stage": "done",
+   "rastro": {
+    "geracao": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 765,
+     "saida_tokens": 1356,
+     "ferramentas": {},
+     "entregou_chars": 1621
+    }
+   },
+   "roteiro": "Montar um currículo parece uma tarefa simples. Uma folha de papel com o seu nome, seus dados e o que você fez até hoje. Na prática, é ali que muita gente se perde.\n\nO primeiro erro é o tamanho. Chega currículo com três, quatro páginas. Quem seleciona lê dezenas por dia, e ninguém vai dedicar meia hora ao seu. Uma página resolve. Duas, no máximo, quando a trajetória é longa.\n\nO segundo erro é o objetivo genérico. \"Busco crescimento profissional em uma empresa dinâmica.\" Isso não diz nada a ninguém. Se você tem um objetivo, diga qual é a vaga, qual é a área.\n\nDepois vem a lista de tarefas. O candidato descreve tudo o que fazia, dia a dia, como se estivesse escrevendo um manual de instruções. O que interessa é o resultado. \"Responsável pelo setor de compras\" informa pouco. \"Negociei com fornecedores e reduzi prazos de entrega\" já mostra o que você é capaz de fazer.\n\nTem também a mentira. O curso que não terminou, o inglês fluente que não é. A entrevista descobre. E quando descobre, acabou a conversa.\n\nMuita gente enche o currículo de informações que ninguém pediu: foto, estado civil, número de filhos, pretensão salarial. Depende da vaga, mas na maioria dos casos isso só ocupa espaço.\n\nUm erro que parece pequeno e é decisivo: a falta de revisão. Erro de português, telefone trocado, e-mail que não existe. É o primeiro filtro que o recrutador faz.\n\nE o formato. Letra miúda, cores demais, gráficos que ninguém entende. Simples, legível, organizado. O conteúdo é que precisa chamar atenção.\n\nUm bom currículo não conta a sua vida inteira. Ele convence alguém de que vale a pena sentar e conversar com você.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   },
+   "juiz_nota_geral": 4,
+   "juiz_justificativa": "O roteiro tem tom didático e estrutura de lista, mas as frases são curtas e secas, quase aforísticas (\"Uma página resolve.\", \"acabou a conversa\"), enquanto o Criador X faz frases mais longas e explicativas, com \"a gente\"/\"nós\", marcadores como \"Olha\", \"Por isso\" e \"Por exemplo\", e fecha com recomendação direta ou chamada para ação (procure um profissional, assista ao vídeo completo), algo que o roteiro não tem.",
+   "juiz_cego": true
+  },
+  {
+   "id": "generico-a07-A1-Nerdologia-curriculo",
+   "arq": "A1",
+   "criador": "Nerdologia",
+   "tema_id": "curriculo",
+   "tema": "Erros comuns ao montar um currículo",
+   "condicao": "generico",
+   "amostra": 7,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 20.0,
+   "chamadas": 1,
+   "tokens_prompt": 759,
+   "tokens_saida": 2611,
+   "custo_usd": 0.001052,
+   "provedores": {
+    "Morph": 1
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 1
+   },
+   "stage": "done",
+   "rastro": {
+    "geracao": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 759,
+     "saida_tokens": 2611,
+     "ferramentas": {},
+     "entregou_chars": 882
+    }
+   },
+   "roteiro": "O currículo é a primeira impressão que você causa. E como toda primeira impressão, ele pode ser arruinado por erros bobos. O mais comum? Achar que quantidade é qualidade. Recrutadores não têm tempo. Eles batem o olho e decidem. Então, um currículo de três páginas cheio de informações irrelevantes é um tiro no pé. Outro erro clássico: a foto. A menos que a vaga exija, ela só abre espaço para julgamentos precipitados. E tem também o excesso de criatividade: fontes rebuscadas, cores vibrantes, gráficos de pizza. Isso não é um trabalho de escola. O recrutador quer clareza. Erro número quatro: não personalizar. Cada vaga pede palavras-chave específicas. Se você manda o mesmo currículo para tudo, ele vai ser descartado pelo filtro. Por fim, revisar. Um erro de português pode custar a vaga. O currículo não é um romance, é um anúncio de você. Seja direto, relevante e impecável.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   },
+   "juiz_nota_geral": 2,
+   "juiz_justificativa": "O criador real usa tom de narração didática e neutra, frases longas e encadeadas, datas, nomes e conectores como 'entretanto' e 'então', sem falar diretamente com o espectador, enquanto o roteiro usa tom de coach com 'você', frases curtíssimas, perguntas retóricas ('O mais comum?'), listas numeradas e sentenças de efeito ('tiro no pé', 'anúncio de você'), o que destoa quase por completo.",
+   "juiz_cego": true
+  },
+  {
+   "id": "generico-a07-A1-CienciaTodoDia-curriculo",
+   "arq": "A1",
+   "criador": "CienciaTodoDia",
+   "tema_id": "curriculo",
+   "tema": "Erros comuns ao montar um currículo",
+   "condicao": "generico",
+   "amostra": 7,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 21.6,
+   "chamadas": 1,
+   "tokens_prompt": 765,
+   "tokens_saida": 2891,
+   "custo_usd": 0.001164,
+   "provedores": {
+    "Morph": 1
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 1
+   },
+   "stage": "done",
+   "rastro": {
+    "geracao": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 765,
+     "saida_tokens": 2891,
+     "ferramentas": {},
+     "entregou_chars": 1451
+    }
+   },
+   "roteiro": "Por que tantos currículos bons ficam pelo caminho? Muitas vezes, a dificuldade está na forma como a história é contada. Um dos erros mais comuns é querer colocar tudo: cada curso, cada experiência, cada tarefa. O currículo vira um depoimento longo. O recrutador precisa encontrar rápido o que importa para a vaga. Uma boa estrutura ajuda a entender seu perfil em pouco tempo. Outro erro é usar um objetivo genérico. “Busco crescimento profissional” não diz nada. Melhor dizer o que você faz, em que área quer atuar e o que entrega. Também aparece muito currículo sem palavras-chave. Se a vaga pede gestão de projetos, atendimento ao cliente ou análise de dados, esses termos precisam aparecer com honestidade. Formatação confusa atrapalha. Letras minúsculas, cores demais, tabelas quebradas. Simples funciona: nome, contato, resumo curto, experiências, formação e habilidades. Erros de português chamam atenção negativa. Revise, leia em voz alta, peça para alguém olhar. E não invente informação. Mentira em currículo costuma aparecer na entrevista. Falta de adaptação é outro tropeço. O mesmo currículo para todas as vagas raramente funciona. Ajuste o resumo e destaque as experiências mais próximas do que a vaga pede. Por fim, dados de contato incompletos. E-mail errado, telefone sem DDD, LinkedIn desatualizado. Currículo bom é currículo claro, honesto e direcionado. Ele mostra o que faz sentido para aquela oportunidade, sem tentar exibir tudo.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   },
+   "juiz_nota_geral": 1,
+   "juiz_justificativa": "O roteiro é um texto corporativo, seco e de lista de dicas, sem as marcas do Criador X: não tem o gancho 'Você sabia que...', as piadas autodepreciativas, os apartes ('Pera, que?', 'Ai, chato'), o humor e a interação com o público, nem o fechamento típico ('Manda esse vídeo pra alguém...', 'eu não sei vocês, mas...').",
+   "juiz_cego": true
+  },
+  {
+   "id": "generico-a07-A1-PauloJubilut-curriculo",
+   "arq": "A1",
+   "criador": "PauloJubilut",
+   "tema_id": "curriculo",
+   "tema": "Erros comuns ao montar um currículo",
+   "condicao": "generico",
+   "amostra": 7,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 14.6,
+   "chamadas": 1,
+   "tokens_prompt": 765,
+   "tokens_saida": 1609,
+   "custo_usd": 0.000651,
+   "provedores": {
+    "Morph": 1
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 1
+   },
+   "stage": "done",
+   "rastro": {
+    "geracao": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 765,
+     "saida_tokens": 1609,
+     "ferramentas": {},
+     "entregou_chars": 1924
+    }
+   },
+   "roteiro": "O currículo tem uma função muito simples e muito específica: conseguir uma conversa. Ele precisa responder rápido a uma pergunta que quem está lendo está se fazendo. Não precisa contar sua vida inteira. E é justamente aí que aparecem os erros mais comuns.\n\nO primeiro é o excesso de informação pessoal. Foto, estado civil, número de documento, endereço completo. Nada disso ajuda na decisão de te chamar. O que ajuda é o que você sabe fazer e o que você já entregou.\n\nO segundo erro é o objetivo genérico. Aquele \"busco crescimento profissional em uma empresa que valorize o meu potencial\". Repare: essa frase serve para qualquer vaga, então ela não serve para nenhuma. Se você for usar objetivo, ele tem que dizer a que vaga você está se candidatando.\n\nO terceiro, e talvez o mais comum, é descrever tarefas em vez de resultados. \"Responsável por atendimento ao cliente\" não diz nada. Agora, \"atendia tantas pessoas por dia e reduzi o volume de reclamações\" mostra o que você fez. Sempre que puder, transforme a tarefa em consequência.\n\nO quarto é o currículo comprido. Duas páginas já é bastante para a maioria das trajetórias. Quem tem pouca experiência resolve em uma página. Colocar tudo o que você já fez na vida dilui o que importa.\n\nO quinto é o desleixo com o formato. Fonte estranha, coluna dupla, gráfico de barras para dizer que você tem nível avançado de Excel. Muitos sistemas leem o currículo antes de qualquer pessoa, e layout complicado atrapalha essa leitura. Simples, em uma coluna, com títulos claros, funciona melhor.\n\nE o sexto: erro de português e informação desatualizada. Telefone que não existe mais, e-mail estranho, data errada. Parece bobagem, mas é o tipo de coisa que faz quem está lendo duvidar do resto.\n\nResumindo: currículo curto, específico para a vaga, com resultados no lugar de tarefas, formato limpo e bem revisado. Se você acertar essas cinco coisas, já sai na frente de muita gente.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   },
+   "juiz_nota_geral": 2,
+   "juiz_justificativa": "O roteiro é uma lista didática e genérica de dicas (primeiro, segundo, terceiro...), sem a abertura com caso real ou dado impactante, sem a narrativa de causa e efeito, sem o tom coloquial e as marcas de fala (\"olha só\", \"eu não sei se você sabe\", \"aí\", \"né\"), sem a crítica ao sistema e sem o fechamento característico \"isso não é só X, é também biologia\".",
+   "juiz_cego": true
+  },
+  {
+   "id": "generico-a07-A1-VoceSabia-curriculo",
+   "arq": "A1",
+   "criador": "VoceSabia",
+   "tema_id": "curriculo",
+   "tema": "Erros comuns ao montar um currículo",
+   "condicao": "generico",
+   "amostra": 7,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 9.2,
+   "chamadas": 1,
+   "tokens_prompt": 762,
+   "tokens_saida": 1136,
+   "custo_usd": 0.000462,
+   "provedores": {
+    "Morph": 1
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 1
+   },
+   "stage": "done",
+   "rastro": {
+    "geracao": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 762,
+     "saida_tokens": 1136,
+     "ferramentas": {},
+     "entregou_chars": 986
+    }
+   },
+   "roteiro": "Montar currículo parece simples, mas a maioria dos erros aparece nas primeiras linhas.\n\nUm deles é encher o topo com foto, estado civil, número de documento. Quem contrata não precisa disso. Precisa saber o que você faz bem.\n\nOutro erro comum: listar funções em vez de resultados. \"Responsável pelo atendimento\" não diz nada. Descrever o que mudou por causa do seu trabalho diz muito.\n\nCurrículo de cinco páginas também não ajuda. Quem seleciona passa os olhos em segundos. Uma página, duas no máximo, com o que é relevante para aquela vaga.\n\nE mandar o mesmo currículo para tudo? A vaga pede palavras específicas. Se elas não aparecem no seu texto, o sistema que filtra currículos passa direto pelo seu, e você nem fica sabendo.\n\nErro de português, então, derruba antes da entrevista. Releia. Peça para outra pessoa ler também, porque a gente sempre lê o que quis escrever, não o que está lá.\n\nTem ainda o mais silencioso de todos: escrever o currículo uma vez e nunca mais mexer nele.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   },
+   "juiz_nota_geral": 2,
+   "juiz_justificativa": "O roteiro usa frases curtas e secas, tom de dicas em lista, sem gancho de curiosidade na abertura, sem \"galera\", \"lá no/lá na\", \"acabou + verbo\", \"Estamos falando de\", \"Por conta disso\" nem fechamento com pergunta ou convite a comentar, ao contrário do Criador X, que narra com frases mais longas, encadeadas por \"E\" e \"Só que\", em tom de curiosidade.",
+   "juiz_cego": true
+  },
+  {
+   "id": "generico-a07-A1-ManualDoMundo-curriculo",
+   "arq": "A1",
+   "criador": "ManualDoMundo",
+   "tema_id": "curriculo",
+   "tema": "Erros comuns ao montar um currículo",
+   "condicao": "generico",
+   "amostra": 7,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 15.1,
+   "chamadas": 1,
+   "tokens_prompt": 762,
+   "tokens_saida": 2145,
+   "custo_usd": 0.000866,
+   "provedores": {
+    "Morph": 1
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 1
+   },
+   "stage": "done",
+   "rastro": {
+    "geracao": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 762,
+     "saida_tokens": 2145,
+     "ferramentas": {},
+     "entregou_chars": 1413
+    }
+   },
+   "roteiro": "Você já mandou currículo para um monte de lugares e não recebeu nem uma resposta? Às vezes o problema está no jeito que o currículo foi montado. Olha só alguns erros que aparecem o tempo todo.\n\nO primeiro é o currículo do tamanho de uma lista de supermercado. Quem contrata passa poucos segundos olhando cada currículo. Se a informação importante está no meio de três páginas, ela simplesmente não é vista. Uma página, duas no máximo, já resolve.\n\nO segundo erro é a foto. Repara: foto de festa, foto de óculos escuros, foto cortada do grupo de amigos. Nem precisa ter foto, mas se tiver, que seja simples e com o rosto visível.\n\nTem também o e-mail. Aquele endereço que você criou com quinze anos continua lá, e é ele que vai receber a resposta da empresa. Vale criar um endereço só com o seu nome.\n\nOutro erro comum é copiar a descrição da vaga e colar no currículo. Parece prático, mas quem lê percebe na hora. O currículo bom conta o que você fez de concreto: um projeto, um resultado, uma tarefa que você resolveu.\n\nE o campeão de todos: erro de português. Uma vírgula fora do lugar tudo bem, agora escrever \"concluso\" no lugar de \"concluído\" pega mal demais. Releia em voz alta, peça para alguém ler também.\n\nAh, e mentir. Nunca. A entrevista vai cobrar cada linha que você escreveu.\n\nO currículo é a primeira conversa que você tem com a empresa, antes mesmo de abrir a boca. Caprichar nele custa uma tarde.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   },
+   "juiz_nota_geral": 3,
+   "juiz_justificativa": "O roteiro é uma lista de dicas bem organizada e correta, mas perde o gancho de demonstração/provocação do Criador X (\"vou te provar agora\", \"parou parou parou\"), não usa o recurso de mostrar na prática com objetos, nem o humor de piada com o próprio vídeo, nem as perguntas retóricas de explicação (\"[trecho de fala omitido]?\"), nem o fecho típico pedindo joinha/compartilhar, soando mais como texto de artigo/blog do que como a fala conversada e curiosa dele.",
+   "juiz_cego": true
+  }
+ ]
+}

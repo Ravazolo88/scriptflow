@@ -1,0 +1,33 @@
+# segredos e ambiente
+.env
+.env.*
+*.key
+API*KEYS*
+banco*.json
+cookies*.txt
+.venv/
+venv/
+
+# dados do trabalho que não são redistribuídos (transcrições, áudios, vídeos, legendas, resultados privados)
+corpus/
+videos/
+sources/
+pesquisas/
+legendas_yt/
+results/
+experimentos/dados/
+audios/
+*.mp3
+*.m4a
+*.wav
+*.webm
+*.vtt
+
+# gerados
+__pycache__/
+*.pyc
+*.bak*
+node_modules/
+dist/
+*.tsbuildinfo
+.ipynb_checkpoints/

@@ -1,0 +1,1971 @@
+{
+ "resumo": {
+  "pares": 84,
+  "certo": {
+   "media": 6.548,
+   "mediana": 7.0
+  },
+  "errado": {
+   "media": 3.107,
+   "mediana": 3.0
+  },
+  "auc": 0.9524,
+  "certo_maior": 78,
+  "empate": 4,
+  "certo_menor": 2,
+  "parou_no_limite": false,
+  "distribuicao_certo": {
+   "3.0": 1,
+   "4.0": 7,
+   "5.0": 9,
+   "6.0": 22,
+   "7.0": 22,
+   "8.0": 19,
+   "9.0": 4
+  },
+  "distribuicao_errado": {
+   "1.0": 10,
+   "2.0": 20,
+   "3.0": 23,
+   "4.0": 16,
+   "5.0": 12,
+   "6.0": 3
+  },
+  "por_criador": {
+   "CienciaTodoDia": {
+    "n": 12,
+    "certo": {
+     "media": 5.833,
+     "mediana": 6.0
+    },
+    "errado": {
+     "media": 3.833,
+     "mediana": 4.0
+    },
+    "auc": 0.7917
+   },
+   "Nerdologia": {
+    "n": 12,
+    "certo": {
+     "media": 7.0,
+     "mediana": 7.5
+    },
+    "errado": {
+     "media": 2.083,
+     "mediana": 2.0
+    },
+    "auc": 1.0
+   },
+   "AtilaIamarino": {
+    "n": 12,
+    "certo": {
+     "media": 6.5,
+     "mediana": 6.5
+    },
+    "errado": {
+     "media": 3.75,
+     "mediana": 4.0
+    },
+    "auc": 0.9583
+   },
+   "DrauzioVarella": {
+    "n": 12,
+    "certo": {
+     "media": 6.5,
+     "mediana": 6.5
+    },
+    "errado": {
+     "media": 2.167,
+     "mediana": 2.0
+    },
+    "auc": 1.0
+   },
+   "PauloJubilut": {
+    "n": 12,
+    "certo": {
+     "media": 7.417,
+     "mediana": 8.0
+    },
+    "errado": {
+     "media": 4.417,
+     "mediana": 4.0
+    },
+    "auc": 0.9583
+   },
+   "ManualDoMundo": {
+    "n": 12,
+    "certo": {
+     "media": 6.25,
+     "mediana": 6.5
+    },
+    "errado": {
+     "media": 3.083,
+     "mediana": 3.0
+    },
+    "auc": 0.9583
+   },
+   "VoceSabia": {
+    "n": 12,
+    "certo": {
+     "media": 6.333,
+     "mediana": 6.0
+    },
+    "errado": {
+     "media": 2.417,
+     "mediana": 2.5
+    },
+    "auc": 1.0
+   }
+  }
+ },
+ "julgamentos": [
+  {
+   "k": "errado|CienciaTodoDia|0",
+   "video": "CienciaTodoDia|0",
+   "criador": "CienciaTodoDia",
+   "condicao": "errado",
+   "criador_referencia": "PauloJubilut",
+   "resp": {
+    "nota_geral": 2,
+    "justificativa": "O roteiro soa como um canal genérico de curiosidades (abertura com pergunta, frases picotadas, tom de piada e fecho de 'curte o vídeo'), sem a abertura direta com dado ou caso, o ritmo encadeado, a explicação causal/biológica, a crítica ao sistema nem o fecho 'isso não é só X, é também biologia' que marcam o Criador X."
+   }
+  },
+  {
+   "k": "certo|CienciaTodoDia|0",
+   "video": "CienciaTodoDia|0",
+   "criador": "CienciaTodoDia",
+   "condicao": "certo",
+   "criador_referencia": "CienciaTodoDia",
+   "resp": {
+    "nota_geral": 6,
+    "justificativa": "A abertura \"Você conhece a história...\", os comentários curtos tipo \"Essa história só melhora\", o \"Só que\" e a piada final com Minecraft lembram bem o Criador X, mas o roteiro é raso e fragmentado (frases quebradas, \"Jó Jó Jó\"), tem menos explicação conduzida (\"Tanto é que\", \"Pra você ter ideia\") e fecha com um pedido genérico de curtida, em vez do \"Manda esse vídeo pra alguém que...\" dele."
+   }
+  },
+  {
+   "k": "errado|CienciaTodoDia|1",
+   "video": "CienciaTodoDia|1",
+   "criador": "CienciaTodoDia",
+   "condicao": "errado",
+   "criador_referencia": "AtilaIamarino",
+   "resp": {
+    "nota_geral": 3,
+    "justificativa": "O roteiro abre com pergunta hipotética e tem alguma informalidade, mas o humor forçado e aleatório (\"sou quente\", \"Gloob! Gloob!\", \"Esse vídeo sopiou!\"), o tom de piada solta e o fecho de \"marca nos comentários\" destoam do criador, que explica de forma didática e fluida, em frases longas e encadeadas (\"primeiro... segundo...\"), e fecha amarrando a ideia com uma conclusão tranquila ou um \"tá?\" ou \"corre atrás\", sem pedir engajamento."
+   }
+  },
+  {
+   "k": "certo|CienciaTodoDia|1",
+   "video": "CienciaTodoDia|1",
+   "criador": "CienciaTodoDia",
+   "condicao": "certo",
+   "criador_referencia": "CienciaTodoDia",
+   "resp": {
+    "nota_geral": 6,
+    "justificativa": "A abertura com pergunta hipotética, as piadinhas e apartes em tom de erro de gravação, o \"Ou seja\" e o fecho com \"Marca nos comentários alguém...\" lembram o criador, mas as piadas soam forçadas e sem sentido (\"Esse vídeo sopiou!\", \"Gloob!\", \"e não diga mais nada\"), e falta o fluxo didático de explicar com transições como \"Mas por que...\", \"Tanto é que...\" e \"Só que...\" e o fechamento mais natural."
+   }
+  },
+  {
+   "k": "errado|CienciaTodoDia|2",
+   "video": "CienciaTodoDia|2",
+   "criador": "CienciaTodoDia",
+   "condicao": "errado",
+   "criador_referencia": "Nerdologia",
+   "resp": {
+    "nota_geral": 2,
+    "justificativa": "O roteiro abre com pergunta retórica, usa tom coloquial e brincalhão (\"Sim, isso mesmo, luz!\", \"não é só no seu WhatsApp\"), frases curtas e exclamativas e fecha com chamada para comentários, enquanto o Criador X é sério, didático e impessoal, com frases longas e densas em datas e nomes, sem interpelar o público, sem humor nem call to action, e abre direto no fato histórico."
+   }
+  },
+  {
+   "k": "certo|CienciaTodoDia|3",
+   "video": "CienciaTodoDia|3",
+   "criador": "CienciaTodoDia",
+   "condicao": "certo",
+   "criador_referencia": "CienciaTodoDia",
+   "resp": {
+    "nota_geral": 7,
+    "justificativa": "A abertura com \"Você sabia que...\", as frases curtas, o \"Tanto é que\", os apartes autoconscientes (\"E eu sei, eu sei, eu sei\", \"O GELO DERRETE!\") e o fecho \"Marca aqui... alguém que...\" lembram bem o Criador X, mas faltam a piada final seca e o \"eu não sei vocês, mas...\", e o \"Até a próxima\", o \"É um anti-Titanic\" e o \"Infelizmente...\" soam mais formais ou forçados do que ele."
+   }
+  },
+  {
+   "k": "certo|CienciaTodoDia|2",
+   "video": "CienciaTodoDia|2",
+   "criador": "CienciaTodoDia",
+   "condicao": "certo",
+   "criador_referencia": "CienciaTodoDia",
+   "resp": {
+    "nota_geral": 7,
+    "justificativa": "A abertura com \"Você sabia que...\", o ritmo explicativo, a piada lateral e o fechamento pedindo comentário lembram bem o criador, mas o roteiro tem mais exclamações e ênfase de empolgação (\"Gelo! Gelo no deserto!\") e menos o humor seco e autoirônico dele, como o \"Pera, que?\" e o \"Eu não sei vocês, mas...\"."
+   }
+  },
+  {
+   "k": "errado|CienciaTodoDia|4",
+   "video": "CienciaTodoDia|4",
+   "criador": "CienciaTodoDia",
+   "condicao": "errado",
+   "criador_referencia": "ManualDoMundo",
+   "resp": {
+    "nota_geral": 5,
+    "justificativa": "A abertura com pergunta e o tom coloquial ('tranquilão', 'pra nossa sorte') lembram o criador, mas o roteiro é um texto expositivo e didático, sem o 'você' direto, sem humor ou esquetes, sem demonstração com objeto, sem analogias do cotidiano, sem o fechamento com chamada pro joinha/compartilhar, e termina abruptamente sem conclusão."
+   }
+  },
+  {
+   "k": "certo|CienciaTodoDia|4",
+   "video": "CienciaTodoDia|4",
+   "criador": "CienciaTodoDia",
+   "condicao": "certo",
+   "criador_referencia": "CienciaTodoDia",
+   "resp": {
+    "nota_geral": 4,
+    "justificativa": "A abertura com pergunta e o tom didático/explicativo se aproximam, mas falta quase toda a personalidade do criador (piadas autodepreciativas, apartes como 'Pera, que?', ironias com o próprio roteiro, interações com o espectador, fechamento com 'manda pra alguém' ou comentário final engraçado), e o roteiro termina abruptamente, num tom de texto expositivo mais seco e com frases mais longas e encadeadas ('O que consequentemente torna...') do que as frases curtas e conversacionais dele."
+   }
+  },
+  {
+   "k": "errado|CienciaTodoDia|3",
+   "video": "CienciaTodoDia|3",
+   "criador": "CienciaTodoDia",
+   "condicao": "errado",
+   "criador_referencia": "VoceSabia",
+   "resp": {
+    "nota_geral": 4,
+    "justificativa": "O roteiro tem a abertura em pergunta e algumas marcas como 'galera'-style fechamento com comentário, mas o tom é de humor autoral e irônico ('eu sei, eu sei', 'O GELO DERRETE!', 'anti-Titanic', 'não diga mais nada'), com frases picotadas, caixa alta e piadas que destoam do estilo do Criador X, que é informativo, direto, em tom de narrador neutro, com conectivos como 'Só que', 'Então', 'acabou', 'lá no', 'Por conta disso' e fechamento com chamada simples ou fato final."
+   }
+  },
+  {
+   "k": "errado|CienciaTodoDia|5",
+   "video": "CienciaTodoDia|5",
+   "criador": "CienciaTodoDia",
+   "condicao": "errado",
+   "criador_referencia": "VoceSabia",
+   "resp": {
+    "nota_geral": 4,
+    "justificativa": "O roteiro acerta em frases curtas, conectivos iniciados por 'E' e 'Será que', mas abre com data e nome próprio em vez do gancho direto do criador, não usa 'galera', 'lá no/lá em', 'do nada' nem 'acabou' + verbo, tem um tom mais informal e anedótico ('Ah, coelha!', 'curiosidade aleatória', piada) e um fechamento de pedido de seguir que difere dos fechamentos dele (pergunta/comentário ou conclusão do fato)."
+   }
+  },
+  {
+   "k": "certo|CienciaTodoDia|6",
+   "video": "CienciaTodoDia|6",
+   "criador": "CienciaTodoDia",
+   "condicao": "certo",
+   "criador_referencia": "CienciaTodoDia",
+   "resp": {
+    "nota_geral": 4,
+    "justificativa": "A abertura com pergunta e a pergunta final aos comentários lembram o Criador X, mas faltam as piadas autodepreciativas, os apartes (\"Pera, que?\", \"Que bom que você perguntou\"), o humor sarcástico e o tom conversacional; o texto é mais didático e seco, com frases curtas e quebradas no fim que soam artificiais, e o fecho \"esse é o ano do Ex\" não tem a marca de fala dele."
+   }
+  },
+  {
+   "k": "certo|CienciaTodoDia|5",
+   "video": "CienciaTodoDia|5",
+   "criador": "CienciaTodoDia",
+   "condicao": "certo",
+   "criador_referencia": "CienciaTodoDia",
+   "resp": {
+    "nota_geral": 4,
+    "justificativa": "O roteiro abre com narrativa histórica ('Em 1967, a astrônoma...') em vez do gancho de pergunta ou imagem do Criador X, e tem tom mais didático e seco, quase sem piadas, sem 'a gente', sem 'eu não sei vocês' e sem comentários de si mesmo; o 'Ah, coelha!' e o 'curiosidade aleatória' parecem imitação forçada das marcas dele, e o fechamento ('[trecho de fala omitido]') não tem a piada ou o 'Manda esse vídeo pra alguém que...' típicos."
+   }
+  },
+  {
+   "k": "errado|CienciaTodoDia|6",
+   "video": "CienciaTodoDia|6",
+   "criador": "CienciaTodoDia",
+   "condicao": "errado",
+   "criador_referencia": "VoceSabia",
+   "resp": {
+    "nota_geral": 5,
+    "justificativa": "A abertura em pergunta e o fecho com convite a comentar combinam com o criador, mas o roteiro tem frases curtas e secas demais, quase sem os conectores típicos dele ('E por conta disso', 'Só que', 'acabou', 'lá no', 'galera'), com explicação técnica mais didática e um final truncado e quebrado ('Que nunca veio Resumo da história...', 'esse é o ano do Ex') que foge da condução fluida e do fecho do criador."
+   }
+  },
+  {
+   "k": "certo|CienciaTodoDia|7",
+   "video": "CienciaTodoDia|7",
+   "criador": "CienciaTodoDia",
+   "condicao": "certo",
+   "criador_referencia": "CienciaTodoDia",
+   "resp": {
+    "nota_geral": 6,
+    "justificativa": "A abertura apontando para a imagem, o tom didático com \"Eu não sei se vocês perceberam\" e o fechamento com \"[trecho de fala omitido]\" combinam com o Criador X, mas faltam o humor autodepreciativo com punchline final, os diálogos consigo mesmo (\"Pera, que?\"), as interrupções e o encerramento com piada ou \"Manda esse vídeo pra alguém\", e o \"Caliente.\" solto soa forçado."
+   }
+  },
+  {
+   "k": "certo|CienciaTodoDia|8",
+   "video": "CienciaTodoDia|8",
+   "criador": "CienciaTodoDia",
+   "condicao": "certo",
+   "criador_referencia": "CienciaTodoDia",
+   "resp": {
+    "nota_geral": 7,
+    "justificativa": "Acerta a abertura com \"Você sabia que...\", os comentários de si mesmo no meio da explicação (\"Fácil.\", a piada cortada \"mo...\"), a comparação absurda de escala (GTA 6 por segundo) e o fecho com piada sobre crise existencial, mas escreve \"para\" em vez do \"pra\" característico, tem frases explicativas mais longas e formais, e faltam o chamado final típico (\"manda pra alguém...\") e algumas interações mais diretas com quem assiste."
+   }
+  },
+  {
+   "k": "certo|CienciaTodoDia|9",
+   "video": "CienciaTodoDia|9",
+   "criador": "CienciaTodoDia",
+   "condicao": "certo",
+   "criador_referencia": "CienciaTodoDia",
+   "resp": {
+    "nota_geral": 6,
+    "justificativa": "O roteiro acerta na abertura com \"Você sabia que...\", nas perguntas retóricas e no tom de piada autodepreciativa (\"Brincadeira!\", \"[trecho de fala omitido]?\"), mas perde o ritmo e as marcas do criador: faltam as interações com o espectador (\"Manda esse vídeo pra alguém...\", \"Eu não sei vocês, mas...\"), as tiradas finais engraçadas e leves, o fechamento característico, e acaba num tom pesado e dramático (criança morrendo) em vez de um fecho bem-humorado, com trechos corridos sem pontuação que destoam da fluidez dele."
+   }
+  },
+  {
+   "k": "errado|CienciaTodoDia|8",
+   "video": "CienciaTodoDia|8",
+   "criador": "CienciaTodoDia",
+   "condicao": "errado",
+   "criador_referencia": "AtilaIamarino",
+   "resp": {
+    "nota_geral": 6,
+    "justificativa": "A abertura em pergunta, a explicação passo a passo com analogias do cotidiano e o fecho com frase de efeito lembram o Criador X, mas o excesso de piadas e interrupções (\"[trecho de fala omitido]...\", GTA 6, \"foto da sua mãe\"), o \"vocês\" no plural e o tom mais de humorista de internet que de divulgador calmo, que fala com \"você\" e usa \"a gente\", afastam o roteiro do estilo real."
+   }
+  },
+  {
+   "k": "errado|CienciaTodoDia|7",
+   "video": "CienciaTodoDia|7",
+   "criador": "CienciaTodoDia",
+   "condicao": "errado",
+   "criador_referencia": "ManualDoMundo",
+   "resp": {
+    "nota_geral": 4,
+    "justificativa": "A abertura com gancho e a pergunta \"qual que é a diferença\" lembram o Criador X, mas o roteiro usa \"nós\" e \"vocês\" em vez de \"a gente\" e \"você\", tem vocabulário técnico e formal (\"da ordem de milhões de graus\", \"isótopos\"), quase nenhuma analogia do dia a dia, nenhum \"né?\" ou humor, e termina de forma seca, sem a piada ou o pedido de joinha/compartilhar que ele costuma fazer."
+   }
+  },
+  {
+   "k": "certo|CienciaTodoDia|10",
+   "video": "CienciaTodoDia|10",
+   "criador": "CienciaTodoDia",
+   "condicao": "certo",
+   "criador_referencia": "CienciaTodoDia",
+   "resp": {
+    "nota_geral": 7,
+    "justificativa": "O roteiro acerta na abertura com pergunta curiosa, nas frases curtas, no humor autoconsciente ('[trecho de fala omitido]'), nas comparações de escala (Spotify, YouTube) e no fecho com punchline final, mas falta a interação direta com o público (\"Manda esse vídeo...\", \"eu não sei vocês\"), as marcas de fala coloquiais (\"Pera\", \"tá ligado\", \"cê\"), os autointerrompimentos e o pedido de comentário típicos dele, soando um pouco mais polido e escrito do que o criador real."
+   }
+  },
+  {
+   "k": "certo|CienciaTodoDia|11",
+   "video": "CienciaTodoDia|11",
+   "criador": "CienciaTodoDia",
+   "condicao": "certo",
+   "criador_referencia": "CienciaTodoDia",
+   "resp": {
+    "nota_geral": 6,
+    "justificativa": "A abertura \"Você sabia que...\", o tom de curiosidade com números concretos e os apartes de humor autodepreciativo lembram o Criador X, mas os apartes ficam forçados e sem referente (\"[trecho de fala omitido].\"), o meio do roteiro explica demais e o fecho com \"Tome!\" não tem o tipo de encerramento dele (convite pra mandar o vídeo, piada de fim ou \"eu não sei vocês, mas...\")."
+   }
+  },
+  {
+   "k": "errado|CienciaTodoDia|9",
+   "video": "CienciaTodoDia|9",
+   "criador": "CienciaTodoDia",
+   "condicao": "errado",
+   "criador_referencia": "DrauzioVarella",
+   "resp": {
+    "nota_geral": 3,
+    "justificativa": "O roteiro tem um tom de storytelling sensacionalista e irônico (\"Brincadeira!\", \"ideia brilhante\", fecho dramático sobre a criança), enquanto Criador X é sóbrio, didático e informativo, com \"nós\" e \"a gente\", dados explicados com clareza e fecho com orientação prática ou chamada para o vídeo completo, e só o \"né?\" e a pergunta de abertura se aproximam um pouco."
+   }
+  },
+  {
+   "k": "errado|CienciaTodoDia|10",
+   "video": "CienciaTodoDia|10",
+   "criador": "CienciaTodoDia",
+   "condicao": "errado",
+   "criador_referencia": "ManualDoMundo",
+   "resp": {
+    "nota_geral": 5,
+    "justificativa": "Tem pontos de contato, como a abertura em pergunta, o 'Tá, vamos supor' e o 'você' direto, mas faltam o apelo ao objeto na mão ('olha só', 'aqui'), o 'né?' e o fechamento típico com chamada pro joinha ou compartilhar, e o tom de humor irônico com listas longas de comparações soa mais como outro estilo, mais de ensaio do que a explicação simples e direta do criador."
+   }
+  },
+  {
+   "k": "errado|CienciaTodoDia|11",
+   "video": "CienciaTodoDia|11",
+   "criador": "CienciaTodoDia",
+   "condicao": "errado",
+   "criador_referencia": "Nerdologia",
+   "resp": {
+    "nota_geral": 3,
+    "justificativa": "Os textos reais são narração didática, formal e impessoal, com frases longas e encadeadas, datas e fatos históricos, sem gírias, sem interações com o público e sem humor; o roteiro abre com pergunta de gancho ('Você sabia que...'), usa tom coloquial e gírias ('farmar aura', 'Tome!'), fala direto com os espectadores, faz apartes e brincadeiras ('Não precisa fazer de novo, né? Tá.') e tem frases mais curtas, o que destoa bastante do estilo do criador."
+   }
+  },
+  {
+   "k": "errado|Nerdologia|0",
+   "video": "Nerdologia|0",
+   "criador": "Nerdologia",
+   "condicao": "errado",
+   "criador_referencia": "PauloJubilut",
+   "resp": {
+    "nota_geral": 1,
+    "justificativa": "O roteiro soa como verbete de enciclopédia, com tom acadêmico e impessoal, frases longas e travadas, sem gancho narrativo, sem fala direta ao espectador, sem coloquialismo ('né', 'olha só', 'eu não sei se você sabe'), sem tensão ou ironia e sem o fecho característico 'isso não é só X, é também biologia'."
+   }
+  },
+  {
+   "k": "certo|Nerdologia|1",
+   "video": "Nerdologia|1",
+   "criador": "Nerdologia",
+   "condicao": "certo",
+   "criador_referencia": "Nerdologia",
+   "resp": {
+    "nota_geral": 9,
+    "justificativa": "O roteiro reproduz bem o estilo do Criador X: tom didático e narrativo em terceira pessoa, sem abordar o espectador, frases longas e encadeadas com datas e nomes precisos, conectivos como 'E', 'inclusive' e 'ainda mais', e a mesma sequência de contexto geográfico seguido de evento histórico pontual, embora falte uma abertura ou fechamento mais marcado."
+   }
+  },
+  {
+   "k": "certo|Nerdologia|0",
+   "video": "Nerdologia|0",
+   "criador": "Nerdologia",
+   "condicao": "certo",
+   "criador_referencia": "Nerdologia",
+   "resp": {
+    "nota_geral": 7,
+    "justificativa": "O roteiro acerta o tom expositivo e didático, as frases longas e encadeadas, o vocabulário acadêmico e a ancoragem em datas e instituições, mas falta o que marca o Criador X: pergunta retórica para conduzir ('E o que explica...?'), conectivos como 'entretanto' e 'então', a comparação com o 'século XXI' e um fecho com fato concreto, já que o final com 'que já vimos por aqui' é mais genérico."
+   }
+  },
+  {
+   "k": "certo|Nerdologia|2",
+   "video": "Nerdologia|2",
+   "criador": "Nerdologia",
+   "condicao": "certo",
+   "criador_referencia": "Nerdologia",
+   "resp": {
+    "nota_geral": 3,
+    "justificativa": "O criador usa tom didático e impessoal, com datas, nomes e fatos precisos, frases longas e encadeadas, sem interpelar o espectador e sem adjetivos de entusiasmo, enquanto o roteiro tem tom promocional e coloquial, com 'o mais incrível', 'muito legal pensar', 'micro-ondas esquentando a sua pizza', 'soluções fora da caixa', e fala direto com o espectador de forma publicitária, sem dados concretos nem estrutura narrativa histórica."
+   }
+  },
+  {
+   "k": "errado|Nerdologia|2",
+   "video": "Nerdologia|2",
+   "criador": "Nerdologia",
+   "condicao": "errado",
+   "criador_referencia": "PauloJubilut",
+   "resp": {
+    "nota_geral": 2,
+    "justificativa": "O roteiro soa como texto institucional/publicitário (\"fora da caixa\", \"símbolo da colaboração e inovação\", elogios genéricos) e não tem a abertura com gancho narrativo ou dado, o tom direto com o espectador (\"eu não sei se você sabe\", \"olha só\"), as frases curtas e cortantes, a crítica ao sistema e o fecho característico \"E isso não é só X, é também biologia\" do Criador X."
+   }
+  },
+  {
+   "k": "errado|Nerdologia|3",
+   "video": "Nerdologia|3",
+   "criador": "Nerdologia",
+   "condicao": "errado",
+   "criador_referencia": "PauloJubilut",
+   "resp": {
+    "nota_geral": 1,
+    "justificativa": "O roteiro soa como texto histórico/enciclopédico seco, sem gancho de abertura no estilo 'Olha essa', sem dirigir-se ao espectador ('você', 'eu não sei se você sabe'), sem tom opinativo, sem conectivos de conversa ('Aí', 'Só que', 'Ou seja'), sem a virada para a biologia nem o fecho 'E isso não é só X, é também biologia', com frases fragmentadas e quebradas que fogem do ritmo fluido e explicativo do criador."
+   }
+  },
+  {
+   "k": "errado|Nerdologia|1",
+   "video": "Nerdologia|1",
+   "criador": "Nerdologia",
+   "condicao": "errado",
+   "criador_referencia": "ManualDoMundo",
+   "resp": {
+    "nota_geral": 2,
+    "justificativa": "O roteiro soa como texto de aula ou Wikipédia, com frases longas e formais, sem gancho de abertura, sem perguntas ao espectador, sem 'você', sem humor, sem demonstração prática, sem marcas orais como 'né', 'olha só', 'calma que tem mais' e sem fechamento com chamada para compartilhar ou dar joinha."
+   }
+  },
+  {
+   "k": "errado|Nerdologia|4",
+   "video": "Nerdologia|4",
+   "criador": "Nerdologia",
+   "condicao": "errado",
+   "criador_referencia": "CienciaTodoDia",
+   "resp": {
+    "nota_geral": 2,
+    "justificativa": "O roteiro até abre com pergunta direta, mas segue num tom de aula expositiva, com frases longas e densas, sem interpelar o espectador, sem piadas autodepreciativas, sem interrupções ou apartes ('Pera, que?'), sem marcas de fala informais, sem exemplos cotidianos e sem fechamento característico (CTA ou tirada final), ficando bem distante da voz descontraída e cheia de humor do Criador X."
+   }
+  },
+  {
+   "k": "certo|Nerdologia|3",
+   "video": "Nerdologia|3",
+   "criador": "Nerdologia",
+   "condicao": "certo",
+   "criador_referencia": "Nerdologia",
+   "resp": {
+    "nota_geral": 6,
+    "justificativa": "O início com fatos históricos em tom expositivo, as datas e os nomes próprios combinam com o criador, mas o final tem frases curtas e fragmentadas, sem pontuação e com maiúsculas soltas, o que quebra o ritmo das frases longas e encadeadas dele, e faltam o fechamento analítico e conectivos como 'entretanto' e 'ou seja'."
+   }
+  },
+  {
+   "k": "certo|Nerdologia|5",
+   "video": "Nerdologia|5",
+   "criador": "Nerdologia",
+   "condicao": "certo",
+   "criador_referencia": "Nerdologia",
+   "resp": {
+    "nota_geral": 8,
+    "justificativa": "O roteiro reproduz bem o tom didático e impessoal do Criador X, com datas e personagens históricos, conectivos como 'Na verdade' e 'Para ele', referência ao contexto da época e fechamento factual, mas falta a pergunta retórica típica ('E o que explica...?'), as frases longas e encadeadas com muitas orações subordinadas e o fecho com ganho ou consequência atual, então soa um pouco mais simples e fragmentado."
+   }
+  },
+  {
+   "k": "errado|Nerdologia|5",
+   "video": "Nerdologia|5",
+   "criador": "Nerdologia",
+   "condicao": "errado",
+   "criador_referencia": "DrauzioVarella",
+   "resp": {
+    "nota_geral": 4,
+    "justificativa": "O roteiro tem tom didático e frases médias parecidas com os textos de saúde do criador, mas soa como narração histórica impessoal: não abre com pergunta ou gancho direto, nunca fala com 'você', não usa marcas como 'Olha', 'nós temos', 'a gente', e termina sem fechamento nem convite típico (conselho prático, 'assista ao vídeo completo', 'procure um profissional'), parando seco numa informação."
+   }
+  },
+  {
+   "k": "certo|Nerdologia|4",
+   "video": "Nerdologia|4",
+   "criador": "Nerdologia",
+   "condicao": "certo",
+   "criador_referencia": "Nerdologia",
+   "resp": {
+    "nota_geral": 8,
+    "justificativa": "O roteiro reproduz bem o tom expositivo e didático do Criador X, com frases longas e encadeadas, datas e termos precisos, explicação de etimologia e abertura com pergunta direta, embora a piada final ('vamos os empanturrar') seja mais coloquial e brincalhona do que o tom habitualmente sóbrio dele."
+   }
+  },
+  {
+   "k": "errado|Nerdologia|6",
+   "video": "Nerdologia|6",
+   "criador": "Nerdologia",
+   "condicao": "errado",
+   "criador_referencia": "VoceSabia",
+   "resp": {
+    "nota_geral": 2,
+    "justificativa": "O roteiro tem tom acadêmico e analítico, com frases longas e sem pontuação, sem gancho de abertura direto, sem 'galera', 'lá em', 'acabou' ou 'do nada', sem falar com o espectador e sem fechamento com curiosidade ou chamada, enquanto Criador X usa linguagem oral, frases curtas a médias, conectivos como 'E', 'Só que' e 'Por conta disso', e abre com uma afirmação chocante."
+   }
+  },
+  {
+   "k": "certo|Nerdologia|6",
+   "video": "Nerdologia|6",
+   "criador": "Nerdologia",
+   "condicao": "certo",
+   "criador_referencia": "Nerdologia",
+   "resp": {
+    "nota_geral": 8,
+    "justificativa": "O roteiro reproduz bem o tom didático e impessoal do criador, com abertura que contextualiza uma explicação comum, frases médias e encadeadas, vocabulário como \"hipótese obsoleta\", \"evidência documental\" e referência a períodos históricos, além de ausência de gírias ou interpelações informais; só perde pontos por frases curtas e soltas sem pontuação e por não ter o fechamento ou o encadeamento mais longo típico dele."
+   }
+  },
+  {
+   "k": "certo|Nerdologia|7",
+   "video": "Nerdologia|7",
+   "criador": "Nerdologia",
+   "condicao": "certo",
+   "criador_referencia": "Nerdologia",
+   "resp": {
+    "nota_geral": 8,
+    "justificativa": "O roteiro replica bem o tom expositivo e didático, abrindo com data precisa e contexto histórico, com frases longas e densas em datas, números e nomes, narrando em terceira pessoa com explicações em aposto e fechando com um dado de legado, como nos textos reais; falta só um pouco das marcas de condução como as perguntas retóricas ('E o que explica...?') e conectores como 'entretanto' e 'então'."
+   }
+  },
+  {
+   "k": "errado|Nerdologia|7",
+   "video": "Nerdologia|7",
+   "criador": "Nerdologia",
+   "condicao": "errado",
+   "criador_referencia": "ManualDoMundo",
+   "resp": {
+    "nota_geral": 1,
+    "justificativa": "O roteiro soa como texto jornalístico/enciclopédico distante, sem gancho provocativo, sem falar diretamente com quem assiste ('você'), sem perguntas retóricas, humor, expressões coloquiais ('tá', 'né', 'olha só'), demonstração prática nem fechamento com chamada ao 'joinha', tudo o que marca o estilo do Criador X."
+   }
+  },
+  {
+   "k": "errado|Nerdologia|8",
+   "video": "Nerdologia|8",
+   "criador": "Nerdologia",
+   "condicao": "errado",
+   "criador_referencia": "AtilaIamarino",
+   "resp": {
+    "nota_geral": 3,
+    "justificativa": "O roteiro soa como texto de livro didático/histórico, sem o gancho conversacional do criador (pergunta ao espectador, \"Deixa eu aproveitar\", objeto na mão), sem marcas orais como \"a gente\", \"tá?\", \"ó\", sem exemplos cotidianos nem comparações, e termina sem fechamento próprio, sendo só parcialmente salvo pelas frases curtas quebradas no final."
+   }
+  },
+  {
+   "k": "certo|Nerdologia|8",
+   "video": "Nerdologia|8",
+   "criador": "Nerdologia",
+   "condicao": "certo",
+   "criador_referencia": "Nerdologia",
+   "resp": {
+    "nota_geral": 6,
+    "justificativa": "O início combina bem com o criador (frases longas e informativas, nomes próprios, uso de \"os chamados\" e \"especialmente\"), mas o roteiro não tem gancho de abertura, pergunta retórica nem fechamento, e a segunda metade quebra em frases curtas e soltas, sem pontuação, num ritmo bem mais fragmentado do que o dele."
+   }
+  },
+  {
+   "k": "errado|Nerdologia|9",
+   "video": "Nerdologia|9",
+   "criador": "Nerdologia",
+   "condicao": "errado",
+   "criador_referencia": "ManualDoMundo",
+   "resp": {
+    "nota_geral": 1,
+    "justificativa": "O roteiro soa como texto de enciclopédia ou aula de história, formal e em terceira pessoa, sem gancho, sem falar com quem assiste, sem perguntas, humor, expressões coloquiais, frases curtas nem fechamento com pedido de joinha, o oposto do estilo conversacional, didático e bem-humorado do Criador X."
+   }
+  },
+  {
+   "k": "certo|Nerdologia|9",
+   "video": "Nerdologia|9",
+   "criador": "Nerdologia",
+   "condicao": "certo",
+   "criador_referencia": "Nerdologia",
+   "resp": {
+    "nota_geral": 7,
+    "justificativa": "O tom didático e factual, as frases longas e encadeadas, a precisão de datas e nomes e a abertura contextualizadora lembram bastante o criador, mas faltam as marcas mais próprias dele, como a pergunta retórica que conduz ('E o que explica...?'), o 'entretanto' como conector, o convite à reflexão ('É essencial compreendermos') e algum fecho ou gancho, deixando o texto um pouco mais seco e enciclopédico."
+   }
+  },
+  {
+   "k": "errado|Nerdologia|10",
+   "video": "Nerdologia|10",
+   "criador": "Nerdologia",
+   "condicao": "errado",
+   "criador_referencia": "DrauzioVarella",
+   "resp": {
+    "nota_geral": 3,
+    "justificativa": "O roteiro tem tom de texto histórico/enciclopédico, sem abertura com gancho ou pergunta, sem falar com quem assiste ('você'), sem marcas de fala como 'Olha', 'nós', 'né?', sem exemplos práticos e sem fechamento com conselho ou chamada para ação, destoando do jeito didático, direto e próximo do criador."
+   }
+  },
+  {
+   "k": "certo|Nerdologia|10",
+   "video": "Nerdologia|10",
+   "criador": "Nerdologia",
+   "condicao": "certo",
+   "criador_referencia": "Nerdologia",
+   "resp": {
+    "nota_geral": 9,
+    "justificativa": "O roteiro reproduz bem o estilo expositivo e didático do criador, com frases longas e encadeadas, tom neutro e factual, conectivos como 'Inclusive', 'Já o' e 'embora', fechamento por dado concreto e curioso (como o Dia das Crianças no Paraguai) e ausência de gírias ou interpelações ao público, embora falte uma abertura com contexto temporal marcado e o uso de 'entretanto' típico dele."
+   }
+  },
+  {
+   "k": "certo|Nerdologia|11",
+   "video": "Nerdologia|11",
+   "criador": "Nerdologia",
+   "condicao": "certo",
+   "criador_referencia": "Nerdologia",
+   "resp": {
+    "nota_geral": 5,
+    "justificativa": "O roteiro acerta no tom expositivo e informativo, com frases longas e exemplos concretos (nomes de jogos, 'por exemplo', 'Durante a pandemia...'), mas escorrega em 'a gente' e '[trecho de fala omitido]', mais coloquial e opinativo que o criador, que é formal, factual, cronológico, usa conectores como 'entretanto' e 'inclusive' e quase não faz especulação nem fala na primeira pessoa do plural informal."
+   }
+  },
+  {
+   "k": "errado|Nerdologia|11",
+   "video": "Nerdologia|11",
+   "criador": "Nerdologia",
+   "condicao": "errado",
+   "criador_referencia": "AtilaIamarino",
+   "resp": {
+    "nota_geral": 3,
+    "justificativa": "O roteiro soa como texto de artigo ou release, com tom impessoal, frases formais ('exploram', '[trecho de fala omitido]') e sem abertura gancho, objeto na mão, conversa direta com o espectador, coloquialismos ('putz', 'tá?', 'ó'), exemplos do cotidiano ou fechamento marcante, apesar de usar 'a gente' e exemplos concretos."
+   }
+  },
+  {
+   "k": "errado|AtilaIamarino|0",
+   "video": "AtilaIamarino|0",
+   "criador": "AtilaIamarino",
+   "condicao": "errado",
+   "criador_referencia": "PauloJubilut",
+   "resp": {
+    "nota_geral": 3,
+    "justificativa": "A abertura com pergunta retórica genérica ('Você já bateu o olho...') e o tom hesitante e repetitivo ('[trecho de fala omitido]') destoam do criador, que abre com um fato concreto ('Olha essa', um caso, um dado) e usa frases enxutas e firmes, e o roteiro ainda termina sem o fecho de marca 'E isso não é só X, é também biologia', sem a virada de causa biológica/sistêmica, sem o fio 'quem lucra' e sem o tom de indignação direta."
+   }
+  },
+  {
+   "k": "certo|AtilaIamarino|0",
+   "video": "AtilaIamarino|0",
+   "criador": "AtilaIamarino",
+   "condicao": "certo",
+   "criador_referencia": "AtilaIamarino",
+   "resp": {
+    "nota_geral": 8,
+    "justificativa": "A abertura com pergunta \"Você já...\", o tom conversacional com marcadores como \"simplesmente\", \"mesmo\" e \"Ou seja\", a explicação em sequência de experimentos e o ritmo de frases médias lembram bastante o Criador X (textos 5 e 10), mas falta o fechamento típico com punchline ou chamada direta ao espectador, e o final parece um pouco cortado e mais explicativo do que o dele."
+   }
+  },
+  {
+   "k": "errado|AtilaIamarino|1",
+   "video": "AtilaIamarino|1",
+   "criador": "AtilaIamarino",
+   "condicao": "errado",
+   "criador_referencia": "ManualDoMundo",
+   "resp": {
+    "nota_geral": 6,
+    "justificativa": "O roteiro acerta na abertura mostrando o objeto, no tom conversacional e na explicação etimológica (drágea, confete), mas falta a progressão de dúvida e resposta ('Mas o que é isso?'), a interação com o espectador, o fechamento com gancho de humor ou pedido de joinha, e o ritmo fica mais arrastado, com frases soltas e repetitivas."
+   }
+  },
+  {
+   "k": "certo|AtilaIamarino|1",
+   "video": "AtilaIamarino|1",
+   "criador": "AtilaIamarino",
+   "condicao": "certo",
+   "criador_referencia": "AtilaIamarino",
+   "resp": {
+    "nota_geral": 8,
+    "justificativa": "O roteiro captura bem a abertura com objeto na mão, o tom conversado com digressões ('Pera, desculpa'), a estrutura 'Primeiro... segundo...', a explicação de etimologia em frases curtas e o fim em cadeia de nomes, mas o fechamento é menos redondo que os do criador (sem frase-síntese ou chamada final) e há um tom um pouco mais hesitante e repetitivo."
+   }
+  },
+  {
+   "k": "errado|AtilaIamarino|2",
+   "video": "AtilaIamarino|2",
+   "criador": "AtilaIamarino",
+   "condicao": "errado",
+   "criador_referencia": "PauloJubilut",
+   "resp": {
+    "nota_geral": 2,
+    "justificativa": "O roteiro abre com um \"[trecho de fala omitido]\" genérico em vez de um caso concreto ou dado forte, tem frases soltas e repetitivas sem a progressão de causa e consequência do Criador X, não traz números, mecanismo biológico nem crítica ao sistema, e termina sem o fecho de marca \"e isso não é só X, é também biologia\"."
+   }
+  },
+  {
+   "k": "certo|AtilaIamarino|2",
+   "video": "AtilaIamarino|2",
+   "criador": "AtilaIamarino",
+   "condicao": "certo",
+   "criador_referencia": "AtilaIamarino",
+   "resp": {
+    "nota_geral": 6,
+    "justificativa": "A abertura falando direto com o espectador numa cena de mercado, o tom coloquial, as frases longas e a quebra de linha sem pontuação lembram bem o Criador X, mas faltam a conexão clara com o gancho (o pombo surge do nada), os dados concretos e datas, o 'a gente', o 'Primeiro/Segundo' e um fechamento com frase de efeito, e o texto repete 'coisa' demais."
+   }
+  },
+  {
+   "k": "certo|AtilaIamarino|3",
+   "video": "AtilaIamarino|3",
+   "criador": "AtilaIamarino",
+   "condicao": "certo",
+   "criador_referencia": "AtilaIamarino",
+   "resp": {
+    "nota_geral": 7,
+    "justificativa": "A abertura com pergunta/mito seguida de resposta, o uso de 'a gente', a explicação em etapas e o fecho com chamado à ação ('Confia na ciência e toca se proteger') lembram bem os vídeos de vacina do criador (textos 4 e 9), mas as frases ficam mais longas e burocráticas, sem exemplos concretos, analogias do dia a dia, toques de humor ou marcas orais como 'tá?', 'ó', 'na verdade', e o final soa mais genérico e moralizante do que o dele."
+   }
+  },
+  {
+   "k": "certo|AtilaIamarino|4",
+   "video": "AtilaIamarino|4",
+   "criador": "AtilaIamarino",
+   "condicao": "certo",
+   "criador_referencia": "AtilaIamarino",
+   "resp": {
+    "nota_geral": 4,
+    "justificativa": "O roteiro acerta no tom informativo e no fechamento com uma crítica direta, mas soa como um texto escrito e formal, sem a abertura com gancho ou objeto na mão, sem exemplos cotidianos e comparações caseiras, sem as marcas orais ('tá?', 'putz', 'ó', 'na verdade') e sem o humor e a informalidade do criador, com frases mais longas e sem ritmo falado."
+   }
+  },
+  {
+   "k": "errado|AtilaIamarino|3",
+   "video": "AtilaIamarino|3",
+   "criador": "AtilaIamarino",
+   "condicao": "errado",
+   "criador_referencia": "PauloJubilut",
+   "resp": {
+    "nota_geral": 3,
+    "justificativa": "O roteiro abre com perguntas retóricas em vez de uma cena ou dado concreto, tem tom institucional e explicativo, quase sem as marcas do criador (\"eu não sei se você sabe\", \"olha só\", \"aí\", \"sai mais barato\"), não constrói a virada com analogia nem o ponto de crítica cínica, e fecha com \"Confia na ciência\" em vez do bordão \"E isso não é só X, é também biologia\"."
+   }
+  },
+  {
+   "k": "errado|AtilaIamarino|4",
+   "video": "AtilaIamarino|4",
+   "criador": "AtilaIamarino",
+   "condicao": "errado",
+   "criador_referencia": "DrauzioVarella",
+   "resp": {
+    "nota_geral": 4,
+    "justificativa": "O roteiro acerta no tom explicativo e no uso de 'a gente', mas não tem a abertura direta com pergunta/gancho, os dados concretos, a condução com perguntas retóricas ('Olha', 'Claro que pode'), as orientações práticas ao espectador e o fechamento típico (cuidado, procure um profissional, vídeo completo no YouTube); termina em crítica política, o que destoa do estilo do criador, que fala com o espectador em 'você' e conduz a conclusão com recomendação."
+   }
+  },
+  {
+   "k": "certo|AtilaIamarino|5",
+   "video": "AtilaIamarino|5",
+   "criador": "AtilaIamarino",
+   "condicao": "certo",
+   "criador_referencia": "AtilaIamarino",
+   "resp": {
+    "nota_geral": 8,
+    "justificativa": "O roteiro replica bem a abertura com pergunta ao espectador (\"Você faz ideia...\", como nos textos 5 e 10), o tom conversacional com \"né?\", \"enfim\" e \"Descobri que\", as frases longas encadeadas com \"então\" e \"porque\", a explicação passo a passo da origem de algo cotidiano e o fechamento que retoma o ponto inicial, mas falta um pouco da marca pessoal do criador, como referência ao filho, ao programa ou ao objeto na mão, os exemplos com analogia do dia a dia e o fecho mais leve ou bem-humorado."
+   }
+  },
+  {
+   "k": "certo|AtilaIamarino|6",
+   "video": "AtilaIamarino|6",
+   "criador": "AtilaIamarino",
+   "condicao": "certo",
+   "criador_referencia": "AtilaIamarino",
+   "resp": {
+    "nota_geral": 5,
+    "justificativa": "O gancho com pergunta ('Sabia que...', 'Lembra daquelas...') e o fecho de moral ambiental combinam com o criador, mas o roteiro soa mais editorial e abstrato, com frases longas e carregadas, sem a oralidade, os exemplos do cotidiano, as analogias simples ('friozinho', 'cercadinho de curral') nem o tom de conversa direta ('tá?', 'ó', 'corre atrás') dos textos reais."
+   }
+  },
+  {
+   "k": "errado|AtilaIamarino|6",
+   "video": "AtilaIamarino|6",
+   "criador": "AtilaIamarino",
+   "condicao": "errado",
+   "criador_referencia": "Nerdologia",
+   "resp": {
+    "nota_geral": 3,
+    "justificativa": "O roteiro abre com pergunta direta ao espectador ('Sabia que...?', 'Lembra daquelas...?') e usa 'a gente' e tom coloquial e opinativo, enquanto o Criador X é impessoal e didático, em terceira pessoa, com frases longas e densas em datas, nomes e dados concretos, sem interpelar quem assiste, sem apelo emocional ('Sem falar...') e com conectivos próprios ('entretanto', 'então', 'além de'), e termina numa conclusão moralizante em vez de fechar com fato ou consequência."
+   }
+  },
+  {
+   "k": "errado|AtilaIamarino|5",
+   "video": "AtilaIamarino|5",
+   "criador": "AtilaIamarino",
+   "condicao": "errado",
+   "criador_referencia": "ManualDoMundo",
+   "resp": {
+    "nota_geral": 4,
+    "justificativa": "A abertura em pergunta e o \"né?\" combinam com ele, mas o roteiro tem frases longas e emboladas (\"desenharam como tinha que ser\", \"enfim, né?\"), não tem demonstração visual nem marcas como \"olha só\" ou \"presta atenção\", e termina numa recapitulação seca, sem a piada ou o pedido de joinha/compartilhar que ele costuma usar."
+   }
+  },
+  {
+   "k": "certo|AtilaIamarino|7",
+   "video": "AtilaIamarino|7",
+   "criador": "AtilaIamarino",
+   "condicao": "certo",
+   "criador_referencia": "AtilaIamarino",
+   "resp": {
+    "nota_geral": 4,
+    "justificativa": "O roteiro tem o tom explicativo e o uso de \"a gente\" e dados, mas abre com uma frase solene e genérica sobre desafios da geração em vez de um gancho concreto (objeto na mão, pergunta ao espectador, mito a desmentir), não tem as marcas de fala do criador (\"Deixa eu aproveitar\", \"na verdade\", \"ó\", \"tá?\"), não usa analogias do dia a dia nem humor leve, e fecha num tom de sermão catastrofista sem o chamado direto ou a virada leve típicos dele."
+   }
+  },
+  {
+   "k": "errado|AtilaIamarino|7",
+   "video": "AtilaIamarino|7",
+   "criador": "AtilaIamarino",
+   "condicao": "errado",
+   "criador_referencia": "PauloJubilut",
+   "resp": {
+    "nota_geral": 2,
+    "justificativa": "O roteiro abre de forma genérica e abstrata (\"Um dos maiores desafios da nossa geração\") em vez de com um caso concreto ou \"Olha essa\", usa frases longas e didáticas sem as marcas do criador (\"Eu não sei se você sabe\", \"Aí\", \"Ou seja\", \"sai mais barato\", analogias do cotidiano), não fala diretamente com o espectador, não constrói a virada de causa biológica/sistêmica e termina sem o fecho característico \"E isso não é só X, é também biologia\"."
+   }
+  },
+  {
+   "k": "certo|AtilaIamarino|8",
+   "video": "AtilaIamarino|8",
+   "criador": "AtilaIamarino",
+   "condicao": "certo",
+   "criador_referencia": "AtilaIamarino",
+   "resp": {
+    "nota_geral": 8,
+    "justificativa": "A abertura com a frase-mito seguida de 'Esse tipo de frase é... mentira' copia quase literalmente o padrão do texto 9, e o encadeamento explicativo, o tom didático e o fechamento com a conclusão 'na verdade' combinam com o criador, mas faltam o tom mais coloquial, as interpelações diretas ao espectador ('tá?', 'corre atrás'), exemplos do cotidiano e um chamado final à ação típicos dele."
+   }
+  },
+  {
+   "k": "certo|AtilaIamarino|9",
+   "video": "AtilaIamarino|9",
+   "criador": "AtilaIamarino",
+   "condicao": "certo",
+   "criador_referencia": "AtilaIamarino",
+   "resp": {
+    "nota_geral": 8,
+    "justificativa": "O roteiro reproduz bem a abertura com gancho do momento (\"Enquanto nos Estados Unidos...\", como o \"Deixa eu aproveitar que...\"), o tom coloquial com diminutivos (\"camadinha\", \"sanduíche de ar frio\"), as frases longas encadeadas com \"Aí\", \"Porque\" e \"Só que\", e a explicação causal passo a passo; falta só um fechamento mais característico, com a conclusão-tirada ou o chamado direto ao espectador, já que termina seco com a piada de Roswell/Área 51 e tem poucos apartes pessoais de bastidor."
+   }
+  },
+  {
+   "k": "errado|AtilaIamarino|8",
+   "video": "AtilaIamarino|8",
+   "criador": "AtilaIamarino",
+   "condicao": "errado",
+   "criador_referencia": "DrauzioVarella",
+   "resp": {
+    "nota_geral": 5,
+    "justificativa": "A abertura com o mito e a explicação didática em frases médias combinam com o criador, mas faltam o diálogo direto com quem assiste (\"você\", perguntas), as marcas como \"Olha\" e \"Por isso\", e o fechamento típico com orientação ou chamada final, além de \"mentira cruel demais\" e a sequência de \"E...\" soarem um pouco fora do tom dele."
+   }
+  },
+  {
+   "k": "certo|AtilaIamarino|10",
+   "video": "AtilaIamarino|10",
+   "criador": "AtilaIamarino",
+   "condicao": "certo",
+   "criador_referencia": "AtilaIamarino",
+   "resp": {
+    "nota_geral": 6,
+    "justificativa": "O roteiro acerta na abertura com pergunta, no tom explicativo corrido, na lógica de desmontar um mito e no fecho com chamada para ação (\"aproveita, faz o curso\"), mas fica mais abstrato e repetitivo (\"bastante complicado, bastante difícil\"), sem exemplos concretos, analogias cotidianas, objeto na mão, marcas pessoais como \"tá?\" ou \"ó\", nem a fechada com tirada de efeito que o Criador X costuma usar."
+   }
+  },
+  {
+   "k": "errado|AtilaIamarino|9",
+   "video": "AtilaIamarino|9",
+   "criador": "AtilaIamarino",
+   "condicao": "errado",
+   "criador_referencia": "ManualDoMundo",
+   "resp": {
+    "nota_geral": 4,
+    "justificativa": "O roteiro acerta no tom coloquial, nos diminutivos (\"camadinha\") e na analogia do \"sanduíche de ar frio\", mas abre de forma noticiosa e narrada (\"eu queria contar uma história do livro...\") em vez de partir de um gancho direto, uma pergunta ou uma cena. Falta o contato com quem assiste (\"né?\", \"olha só\", \"presta atenção\"), as frases são mais longas e escritas, e não há demonstração prática nem o fecho típico com pedido de joinha ou compartilhamento: ele termina de forma seca."
+   }
+  },
+  {
+   "k": "errado|AtilaIamarino|11",
+   "video": "AtilaIamarino|11",
+   "criador": "AtilaIamarino",
+   "condicao": "errado",
+   "criador_referencia": "PauloJubilut",
+   "resp": {
+    "nota_geral": 4,
+    "justificativa": "O roteiro pega o tom coloquial e a crítica ao sistema, mas abre com pergunta genérica em vez de um caso concreto, tem frases longas e emboladas, termina com pergunta retórica e não traz a assinatura do criador ('E isso não é só X, é também biologia'), nem o gancho biológico, as expressões como 'eu não sei se você sabe', nem o fechamento sarcástico de 'sai mais barato...'."
+   }
+  },
+  {
+   "k": "errado|AtilaIamarino|10",
+   "video": "AtilaIamarino|10",
+   "criador": "AtilaIamarino",
+   "condicao": "errado",
+   "criador_referencia": "DrauzioVarella",
+   "resp": {
+    "nota_geral": 5,
+    "justificativa": "A abertura com pergunta-gancho, o tom explicativo e o \"nós/a gente\" lembram o criador, mas faltam a estrutura didática por etapas, o vocabulário mais limpo e o fechamento típico (orientação ou \"assista ao vídeo completo no YouTube\"); o ritmo repetitivo (\"bastante complicado, bastante difícil\", \"eles... eles...\") e a CTA de venda do curso da Alura soam como outra voz."
+   }
+  },
+  {
+   "k": "certo|DrauzioVarella|0",
+   "video": "DrauzioVarella|0",
+   "criador": "DrauzioVarella",
+   "condicao": "certo",
+   "criador_referencia": "DrauzioVarella",
+   "resp": {
+    "nota_geral": 7,
+    "justificativa": "Abre com contexto factual e explica de forma didática e informativa, com orientações práticas e um \"você\"/\"a gente\" pontual, como nos textos de prevenção do criador, mas as frases são mais longas e escritas, sem pergunta de gancho, sem tom coloquial de conversa e sem o fechamento típico (orientação a procurar profissional de saúde, chamada para o vídeo completo ou \"se cuide\"), terminando de forma abrupta."
+   }
+  },
+  {
+   "k": "certo|AtilaIamarino|11",
+   "video": "AtilaIamarino|11",
+   "criador": "AtilaIamarino",
+   "condicao": "certo",
+   "criador_referencia": "AtilaIamarino",
+   "resp": {
+    "nota_geral": 6,
+    "justificativa": "O tom coloquial ('pra poder', 'né?'), o dado numérico e o fecho com pergunta retórica ('Quem saiu ganhando na história?') lembram o criador, mas faltam a abertura com objeto ou cena pessoal, a condução em 'Primeiro... Segundo...', as analogias do cotidiano e o ritmo explicativo; o 'Agora e se eu te contar que' e o tom opinativo e crítico soam mais forçados do que o jeito dele."
+   }
+  },
+  {
+   "k": "errado|DrauzioVarella|0",
+   "video": "DrauzioVarella|0",
+   "criador": "DrauzioVarella",
+   "condicao": "errado",
+   "criador_referencia": "CienciaTodoDia",
+   "resp": {
+    "nota_geral": 1,
+    "justificativa": "O roteiro é um texto informativo e institucional, sem gancho de abertura com pergunta ou imagem, sem humor, autointerrupções, piadas, \"Pera, que?\", interação direta com o espectador nem fechamento com chamada típica, e usa frases longas e formais, bem distantes do tom conversacional e brincalhão do criador."
+   }
+  },
+  {
+   "k": "errado|DrauzioVarella|1",
+   "video": "DrauzioVarella|1",
+   "criador": "DrauzioVarella",
+   "condicao": "errado",
+   "criador_referencia": "ManualDoMundo",
+   "resp": {
+    "nota_geral": 3,
+    "justificativa": "O roteiro é um apelo cívico em tom de discurso e de militância (\"junte-se a mim\", \"não deixe que decidam por você\"), sem a abertura de gancho/curiosidade do criador, sem demonstração prática, sem o jeito explicativo de \"Tá, mas o que é isso?\" e sem o humor autodepreciativo e o fechamento típico (\"vale o joinha, né?\"), embora tenha frases curtas e uma segunda pessoa direta que lembram um pouco o estilo."
+   }
+  },
+  {
+   "k": "certo|DrauzioVarella|1",
+   "video": "DrauzioVarella|1",
+   "criador": "DrauzioVarella",
+   "condicao": "certo",
+   "criador_referencia": "DrauzioVarella",
+   "resp": {
+    "nota_geral": 6,
+    "justificativa": "O roteiro tem marcas que combinam com o criador (\"Olha,\", \"nós\", dados numéricos, fala direta com \"você\", fechamento com chamada para o site no link da bio), mas a abertura acusatória (\"Que história é essa, cara?\"), as perguntas retóricas em sequência e a anáfora \"Vote porque...\" soam mais emotivas e de discurso do que o tom calmo, didático e explicativo dele."
+   }
+  },
+  {
+   "k": "certo|DrauzioVarella|2",
+   "video": "DrauzioVarella|2",
+   "criador": "DrauzioVarella",
+   "condicao": "certo",
+   "criador_referencia": "DrauzioVarella",
+   "resp": {
+    "nota_geral": 5,
+    "justificativa": "O tom informativo, o aviso de cautela e a recomendação de procurar um profissional de saúde lembram o criador, mas a abertura com chamada para ler um artigo (em vez de um gancho direto), as frases longas e burocráticas, a repetição de \"dispositivos\" e a falta de marcas orais como \"Olha\", \"a gente\" e perguntas retóricas diretas deixam o texto mais escrito do que falado, e o fechamento com uma pergunta confusa foge do padrão dele de encerrar com conselho ou chamada para o vídeo completo."
+   }
+  },
+  {
+   "k": "errado|DrauzioVarella|2",
+   "video": "DrauzioVarella|2",
+   "criador": "DrauzioVarella",
+   "condicao": "errado",
+   "criador_referencia": "ManualDoMundo",
+   "resp": {
+    "nota_geral": 1,
+    "justificativa": "O roteiro abre como chamada de artigo patrocinado, tem tom formal e didático de texto escrito, frases longas e impessoais, sem gancho, sem humor, sem interpelar o espectador de forma direta, sem analogias do cotidiano, sem expressões coloquiais como 'tá', 'né', 'olha só' e sem o fechamento característico com pergunta ou convite para compartilhar ou dar joinha."
+   }
+  },
+  {
+   "k": "errado|DrauzioVarella|3",
+   "video": "DrauzioVarella|3",
+   "criador": "DrauzioVarella",
+   "condicao": "errado",
+   "criador_referencia": "CienciaTodoDia",
+   "resp": {
+    "nota_geral": 1,
+    "justificativa": "O roteiro tem tom de comunicado de saúde pública, formal, informativo e cheio de termos técnicos, sem o gancho curioso, o humor autodepreciativo, as piadas, os apartes, o 'você sabia', a conversa direta com quem assiste, o ritmo coloquial e o fechamento característico do Criador X."
+   }
+  },
+  {
+   "k": "certo|DrauzioVarella|3",
+   "video": "DrauzioVarella|3",
+   "criador": "DrauzioVarella",
+   "condicao": "certo",
+   "criador_referencia": "DrauzioVarella",
+   "resp": {
+    "nota_geral": 7,
+    "justificativa": "O tom informativo de notícia de saúde, a abertura com dado factual, a lista de sintomas e complicações, os números e o fecho com chamado à ação lembram bem os textos 4, 6 e 12, mas faltam marcas mais pessoais do criador, como \"nós/a gente\", perguntas retóricas diretas (\"Dá para pegar?\") e o \"você\" logo no início, e o tom fica mais seco e técnico."
+   }
+  },
+  {
+   "k": "certo|DrauzioVarella|4",
+   "video": "DrauzioVarella|4",
+   "criador": "DrauzioVarella",
+   "condicao": "certo",
+   "criador_referencia": "DrauzioVarella",
+   "resp": {
+    "nota_geral": 6,
+    "justificativa": "O roteiro lembra o tom informativo e didático dos textos 1, 4 e 12 (abertura com dado, frases médias, explicação encadeada com \"Por isso\" e \"Assim como\"), mas é mais seco e enumerativo, com poucas perguntas retóricas ou apelos diretos ao espectador (\"Olha\", \"Pois é\"), e fecha com um resumo genérico em vez do encerramento típico dele (conselho curto, \"procure orientação\", chamada para o vídeo completo)."
+   }
+  },
+  {
+   "k": "errado|DrauzioVarella|4",
+   "video": "DrauzioVarella|4",
+   "criador": "DrauzioVarella",
+   "condicao": "errado",
+   "criador_referencia": "CienciaTodoDia",
+   "resp": {
+    "nota_geral": 1,
+    "justificativa": "O roteiro soa como texto institucional/informativo de saúde, sem gancho de abertura com pergunta ou imagem, sem humor, autointerrupções, piadas, interação com o espectador ('você sabia', 'manda esse vídeo'), frases curtas e fechamento característico, ficando muito distante do tom casual, irônico e conversado do Criador X."
+   }
+  },
+  {
+   "k": "errado|DrauzioVarella|5",
+   "video": "DrauzioVarella|5",
+   "criador": "DrauzioVarella",
+   "condicao": "errado",
+   "criador_referencia": "VoceSabia",
+   "resp": {
+    "nota_geral": 2,
+    "justificativa": "O roteiro é um depoimento institucional em primeira pessoa, com tom formal e de campanha (\"ressignificam\", \"exercício de cidadania\"), sem o gancho de curiosidade na abertura, sem \"galera\", \"lá no\", \"acabou\", \"do nada\" nem as frases curtas e narrativas do Criador X, que fala em terceira pessoa, informa de forma direta e fecha com um dado ou uma pergunta ao público."
+   }
+  },
+  {
+   "k": "certo|DrauzioVarella|6",
+   "video": "DrauzioVarella|6",
+   "criador": "DrauzioVarella",
+   "condicao": "certo",
+   "criador_referencia": "DrauzioVarella",
+   "resp": {
+    "nota_geral": 5,
+    "justificativa": "O tom informativo, as frases médias e o encadeamento didático de causas e consequências lembram os vídeos de saúde do criador, mas faltam a abertura com pergunta ou gancho direto, a fala dirigida a quem assiste ('você', 'nós', 'olha'), as expressões orais e o fechamento com conselho prático ou chamada para ação, e o texto fica impessoal, com jeito de matéria jornalística e lista de dados."
+   }
+  },
+  {
+   "k": "certo|DrauzioVarella|5",
+   "video": "DrauzioVarella|5",
+   "criador": "DrauzioVarella",
+   "condicao": "certo",
+   "criador_referencia": "DrauzioVarella",
+   "resp": {
+    "nota_geral": 6,
+    "justificativa": "O relato em primeira ppessoa com idade, a história pessoal, o 'Pelo contrário' e o fecho com link da bio e WhatsApp lembram os textos 7 e 11, mas o começo é institucional e abstrato ('percepções sociais acerca da velhice', 'ressignificam suas experiências'), sem gancho direto, sem 'Olha' e sem o 'você' e o 'a gente' do criador, e o fecho em slogan ('O futuro é de todos nós') soa mais publicitário do que a conversa didática dele."
+   }
+  },
+  {
+   "k": "errado|DrauzioVarella|6",
+   "video": "DrauzioVarella|6",
+   "criador": "DrauzioVarella",
+   "condicao": "errado",
+   "criador_referencia": "AtilaIamarino",
+   "resp": {
+    "nota_geral": 3,
+    "justificativa": "O roteiro soa como texto jornalístico/institucional, denso e técnico, sem abertura com gancho pessoal ou pergunta, sem marcas de fala oral (ó, tá?, putz, na verdade), sem analogias do dia a dia, sem interação direta com quem assiste e sem o fechamento com tom leve ou chamada de ação do criador."
+   }
+  },
+  {
+   "k": "errado|DrauzioVarella|7",
+   "video": "DrauzioVarella|7",
+   "criador": "DrauzioVarella",
+   "condicao": "errado",
+   "criador_referencia": "Nerdologia",
+   "resp": {
+    "nota_geral": 4,
+    "justificativa": "O roteiro tem pontos de contato, como o tom expositivo, as glosas explicativas (\"na veia\", \"no músculo\") e conectivos como \"inclusive\" e \"particularmente\", mas abre com pergunta direta ao espectador (\"Você acha que...\") e fecha com conselho moralizante (\"Tome cuidado...\"), o que destoa do criador, que narra em terceira pessoa, em frases longas e densas, sem se dirigir a quem assiste e terminando em fato, sem apelo."
+   }
+  },
+  {
+   "k": "certo|DrauzioVarella|7",
+   "video": "DrauzioVarella|7",
+   "criador": "DrauzioVarella",
+   "condicao": "certo",
+   "criador_referencia": "DrauzioVarella",
+   "resp": {
+    "nota_geral": 8,
+    "justificativa": "O roteiro acerta o tom informativo e didático da saúde: abre com pergunta direta ao espectador, usa frases curtas a médias, explica os termos (\"na veia\", \"no músculo\") e cita o \"nós\", entidades como Anvisa e CFM e a recomendação de cautela no fim; só falta o fechamento típico do criador, com chamada para o vídeo completo ou o \"Se cuide\", e o roteiro está um pouco mais técnico e seco que os textos reais."
+   }
+  },
+  {
+   "k": "certo|DrauzioVarella|8",
+   "video": "DrauzioVarella|8",
+   "criador": "DrauzioVarella",
+   "condicao": "certo",
+   "criador_referencia": "DrauzioVarella",
+   "resp": {
+    "nota_geral": 7,
+    "justificativa": "O roteiro acerta na abertura com pergunta direta, nas frases curtas e didáticas, no tom informativo em terceira pessoa, na lista de dicas e no fechamento com alerta para procurar avaliação médica, tudo muito próximo dos vídeos de saúde do criador, mas falta a marca de fala mais pessoal (\"nós chamamos de\", \"olha\", \"né?\", \"a gente\"), o fechamento com recomendação de cuidado ou chamada final como \"Se cuide\", e dirige-se menos ao espectador com \"você\"."
+   }
+  },
+  {
+   "k": "errado|DrauzioVarella|8",
+   "video": "DrauzioVarella|8",
+   "criador": "DrauzioVarella",
+   "condicao": "errado",
+   "criador_referencia": "CienciaTodoDia",
+   "resp": {
+    "nota_geral": 2,
+    "justificativa": "O roteiro é um texto informativo e neutro, sem humor, autointerrupções, piadas, apartes ('Pera, que?'), interação com quem assiste ou fechamento característico, além de abrir com pergunta genérica e terminar em aviso médico formal, bem distante do tom brincalhão, conversacional e cheio de marcas de fala do Criador X."
+   }
+  },
+  {
+   "k": "errado|DrauzioVarella|9",
+   "video": "DrauzioVarella|9",
+   "criador": "DrauzioVarella",
+   "condicao": "errado",
+   "criador_referencia": "VoceSabia",
+   "resp": {
+    "nota_geral": 3,
+    "justificativa": "O roteiro tem tom de reportagem institucional, com estatísticas, termos formais como \"infodemia\", frases longas e fecho reflexivo, e não traz as marcas do Criador X (\"galera\", \"lá na\", \"do nada\", \"acabou + verbo\", \"Estamos falando de\", \"Ou seja\"), embora a abertura em pergunta e o \"saiba que\" lembrem um pouco o gancho dele."
+   }
+  },
+  {
+   "k": "certo|DrauzioVarella|9",
+   "video": "DrauzioVarella|9",
+   "criador": "DrauzioVarella",
+   "condicao": "certo",
+   "criador_referencia": "DrauzioVarella",
+   "resp": {
+    "nota_geral": 7,
+    "justificativa": "A abertura com pergunta seguida de desmentido, os dados numéricos, as frases médias e didáticas, o \"Olha\" e a indicação de fontes oficiais lembram bem os textos sobre desinformação e meningite, mas o tom de indignação (\"ridiculamente falsas\", \"Olha que absurdo\") e o fecho de \"Fica a reflexão\" soam mais editoriais do que o fecho prático do criador, que costuma terminar com orientação direta (\"procure orientação médica\", \"se cuide\") e usa mais \"a gente/nós\" e dirige-se mais ao espectador."
+   }
+  },
+  {
+   "k": "errado|DrauzioVarella|10",
+   "video": "DrauzioVarella|10",
+   "criador": "DrauzioVarella",
+   "condicao": "errado",
+   "criador_referencia": "Nerdologia",
+   "resp": {
+    "nota_geral": 2,
+    "justificativa": "O roteiro soa como fala oral opinativa e coloquial (\"Você pega um trabalhador\", \"A gente fala, não\", \"Não há mais discussão\", \"nós\"), enquanto Criador X usa narração didática, impessoal e histórica, com frases longas e encadeadas, datas, nomes e conectores como \"entretanto\" e \"então\", sem se dirigir diretamente ao público nem argumentar em primeira pessoa."
+   }
+  },
+  {
+   "k": "certo|DrauzioVarella|10",
+   "video": "DrauzioVarella|10",
+   "criador": "DrauzioVarella",
+   "condicao": "certo",
+   "criador_referencia": "DrauzioVarella",
+   "resp": {
+    "nota_geral": 6,
+    "justificativa": "O tom falado, o 'nós' e o 'Não há mais discussão' lembram o Drauzio oral dos textos 3, 5 e 8, mas falta a abertura típica em pergunta ou gancho, o 'Olha' e o fechamento com orientação ou chamada ao espectador, e o tom de opinião e crítica social foge do padrão informativo dele."
+   }
+  },
+  {
+   "k": "certo|DrauzioVarella|11",
+   "video": "DrauzioVarella|11",
+   "criador": "DrauzioVarella",
+   "condicao": "certo",
+   "criador_referencia": "DrauzioVarella",
+   "resp": {
+    "nota_geral": 8,
+    "justificativa": "O roteiro reproduz bem o estilo informativo e didático dos textos de saúde do criador: abre com um fato direto, usa frases médias e explicativas, dá dados e orientação prática (hemocentro, site), fecha com uma frase curta de impacto e traz até a assinatura 'Legenda Adriana Zanotto'. Falta um pouco do tom de conversa direta com quem assiste (perguntas retóricas, 'olha', 'né') que aparece em outros textos, e a abertura é mais neutra que a de alguns vídeos."
+   }
+  },
+  {
+   "k": "errado|DrauzioVarella|11",
+   "video": "DrauzioVarella|11",
+   "criador": "DrauzioVarella",
+   "condicao": "errado",
+   "criador_referencia": "AtilaIamarino",
+   "resp": {
+    "nota_geral": 3,
+    "justificativa": "O roteiro soa como texto institucional/informativo, com abertura seca em definição, tom formal ('requerer', 'procura-se', 'condições graves'), sem gancho de curiosidade, sem objetos ou cenas pessoais, sem coloquialismos como 'tá?', 'putz', 'ó' ou 'na verdade', e sem o ritmo conversado do criador, embora o fecho com chamada à ação ('Para saber mais...') lembre vagamente os vídeos de vacina."
+   }
+  },
+  {
+   "k": "certo|PauloJubilut|0",
+   "video": "PauloJubilut|0",
+   "criador": "PauloJubilut",
+   "condicao": "certo",
+   "criador_referencia": "PauloJubilut",
+   "resp": {
+    "nota_geral": 9,
+    "justificativa": "O roteiro replica muito bem a fórmula do criador: abertura com dado concreto e impactante, frases médias e diretas, pronomes redundantes (\"o problema, ele vai\"; \"o coração, ele até tem\"), conectores como \"Aí\", \"Ou seja\", \"Porque\", \"E ainda\", \"sai mais barato/o negócio funcionando como desenhado\", a crítica ao sistema que lucra com o corpo das pessoas e o fecho clássico \"[trecho de fala omitido].\"; só falta um pouco do toque pessoal/conversacional (\"eu não sei se você sabe\", \"vem comigo\", retomada de gancho do início) e de uma história humana com personagem."
+   }
+  },
+  {
+   "k": "errado|PauloJubilut|0",
+   "video": "PauloJubilut|0",
+   "criador": "PauloJubilut",
+   "condicao": "errado",
+   "criador_referencia": "VoceSabia",
+   "resp": {
+    "nota_geral": 4,
+    "justificativa": "O roteiro pega algumas marcas do criador (\"busão\", \"galera\"-like informal, conectivos \"E\", \"Ou seja\", \"Sem falar\"), mas foge do estilo real: abre com dado estatístico em vez de gancho curioso/direto, usa frases mais longas e analíticas com tom de ensaio opinativo (crítica social, \"tem dono\"), repete o sujeito (\"O coração, ele...\", \"esse desgaste ele tem dono\") de forma que o criador não faz, não fala com o espectador (sem \"você\", \"galera\", pergunta ou CTA) e fecha com frase de efeito reflexiva em vez do fechamento simples e informativo típico dele, além de ter trechos corrompidos que quebram o ritmo."
+   }
+  },
+  {
+   "k": "certo|PauloJubilut|1",
+   "video": "PauloJubilut|1",
+   "criador": "PauloJubilut",
+   "condicao": "certo",
+   "criador_referencia": "PauloJubilut",
+   "resp": {
+    "nota_geral": 8,
+    "justificativa": "Acerta a abertura com dado numérico, o conectivo \"Aí\", o \"O problema é que\", a metáfora do cérebro em obra, o fecho cínico e a assinatura \"não é só X, é também biologia\"; falta falar diretamente com quem assiste (\"eu não sei se você sabe\", \"vem comigo\", \"me diz\") e o \"ó, desaparece\" soa um pouco forçado."
+   }
+  },
+  {
+   "k": "errado|PauloJubilut|1",
+   "video": "PauloJubilut|1",
+   "criador": "PauloJubilut",
+   "condicao": "errado",
+   "criador_referencia": "ManualDoMundo",
+   "resp": {
+    "nota_geral": 4,
+    "justificativa": "O roteiro pega alguns conectivos do criador (\"Só que\", \"Aí\", \"O problema é que\") e uma analogia didática (cérebro \"em obra\"), além de um fecho em frase de efeito parecido com o do vídeo sobre saneamento; mas abre com estatística seca, quase não fala com quem assiste (sem \"você\", \"olha só\", \"né?\"), não tem demonstração prática, humor nem o fecho com gancho de compartilhar/joinha, e o tom indignado e editorializante (\"o mais revoltante\") com frases longas e densas destoa do estilo leve e conduzido dele."
+   }
+  },
+  {
+   "k": "certo|PauloJubilut|2",
+   "video": "PauloJubilut|2",
+   "criador": "PauloJubilut",
+   "condicao": "certo",
+   "criador_referencia": "PauloJubilut",
+   "resp": {
+    "nota_geral": 5,
+    "justificativa": "O fecho \"[trecho de fala omitido]\" e alguns conectivos (\"Porque\", \"Aí\", \"só que não é\") lembram o criador, mas a abertura é um comando genérico de YouTuber (\"Eu quero que você olhe...\") em vez de um dado ou caso concreto, o tom repete \"assustador\" em vez do cinismo seco dele, falta o desfecho com a crítica ao sistema (\"sai mais barato...\") e o pedido de comentários nunca aparece nos textos reais."
+   }
+  },
+  {
+   "k": "errado|PauloJubilut|2",
+   "video": "PauloJubilut|2",
+   "criador": "PauloJubilut",
+   "condicao": "errado",
+   "criador_referencia": "VoceSabia",
+   "resp": {
+    "nota_geral": 5,
+    "justificativa": "Os conectores (\"E\", \"Só que\", \"Então\", \"Porque\"), o tom informativo e o convite para comentar lembram o Criador X, mas a abertura em primeira pessoa (\"Eu quero que você olhe\", \"Olha só, é assustador\"), o tom opinativo e dramático, a cobrança ao governo, o \"Aliás, onde você mora?\" e o fecho solto sobre biologia fogem da narração neutra, direta e factual dele, que abre com uma afirmação forte e fecha com um resumo ou uma pergunta simples."
+   }
+  },
+  {
+   "k": "certo|PauloJubilut|3",
+   "video": "PauloJubilut|3",
+   "criador": "PauloJubilut",
+   "condicao": "certo",
+   "criador_referencia": "PauloJubilut",
+   "resp": {
+    "nota_geral": 7,
+    "justificativa": "O roteiro acerta no fecho \"[trecho de fala omitido]\", na abertura com \"Olha só que interessante\", nas explicações evolutivas e nos conectores \"Aí\", \"Porque\" e \"Só que\", mas falta o que marca o criador: abrir com um caso concreto ou número forte, citar estudos e dados específicos e terminar numa crítica cínica ao sistema (\"sai mais barato...\"), em vez de ficar no nível do conselho pessoal ao espectador."
+   }
+  },
+  {
+   "k": "errado|PauloJubilut|3",
+   "video": "PauloJubilut|3",
+   "criador": "PauloJubilut",
+   "condicao": "errado",
+   "criador_referencia": "DrauzioVarella",
+   "resp": {
+    "nota_geral": 4,
+    "justificativa": "O roteiro tem frases curtas e um tom explicativo que lembram o criador, mas abre com uma cena dramática em segunda pessoa ('[trecho de fala omitido]...') e usa um 'eu vejo isso na minha prática' que não combina com as aberturas diretas dele (afirmação ou pergunta + resposta, 'Drauzio Corre aqui'), além de ficar mais narrativo e retórico, com muitas contraposições ('Só que', 'Porque'), sem os dados concretos, a lista de recomendações práticas, o fechamento com orientação ou chamada para ação (procure um profissional, assista ao vídeo, se cuide) e o 'nós'/'a gente' institucional típico dele."
+   }
+  },
+  {
+   "k": "certo|PauloJubilut|5",
+   "video": "PauloJubilut|5",
+   "criador": "PauloJubilut",
+   "condicao": "certo",
+   "criador_referencia": "PauloJubilut",
+   "resp": {
+    "nota_geral": 8,
+    "justificativa": "O roteiro replica bem a abertura com dado e fato concreto, as frases médias e diretas, a explicação em etapas com analogia (caixa d'água), o fechamento com pergunta ao espectador e a assinatura \"[trecho de fala omitido]\", mas fica um pouco mais didático e sem o tom de provocação, a ironia e os marcadores pessoais (\"eu não sei se você sabe\", \"olha essa\", \"sai mais barato\") que o criador usa com frequência."
+   }
+  },
+  {
+   "k": "certo|PauloJubilut|4",
+   "video": "PauloJubilut|4",
+   "criador": "PauloJubilut",
+   "condicao": "certo",
+   "criador_referencia": "PauloJubilut",
+   "resp": {
+    "nota_geral": 5,
+    "justificativa": "Acerta o fecho de assinatura (\"[trecho de fala omitido]\"), a abertura com dado e conectivos como \"Só que\", \"Porque\" e \"Então\", mas não tem o gancho com caso humano, não fala com o espectador (\"você\", \"eu não sei se você sabe\"), abusa do \"Inclusive\", que não é marca dele, e nunca explica o mecanismo biológico no corpo. Também termina em tom morno (\"extremamente complicada\") e não na frase cínica e afiada de fechamento que ele usa, tipo \"sai mais barato...\"."
+   }
+  },
+  {
+   "k": "errado|PauloJubilut|4",
+   "video": "PauloJubilut|4",
+   "criador": "PauloJubilut",
+   "condicao": "errado",
+   "criador_referencia": "DrauzioVarella",
+   "resp": {
+    "nota_geral": 4,
+    "justificativa": "O roteiro tem pontos de contato superficiais, como a abertura direta com um fato, o uso de dados numéricos, o 'a gente' e o 'Inclusive', mas o tom de comentário político irônico ('fiscalização malvada', 'essa turma', 'esse cara') destoa do estilo didático e sereno do criador. Falta também o diálogo direto com 'você' e o fechamento com orientação prática ou chamada para ação, que são marcas dos textos reais."
+   }
+  },
+  {
+   "k": "certo|PauloJubilut|6",
+   "video": "PauloJubilut|6",
+   "criador": "PauloJubilut",
+   "condicao": "certo",
+   "criador_referencia": "PauloJubilut",
+   "resp": {
+    "nota_geral": 9,
+    "justificativa": "O roteiro reproduz de perto a assinatura do criador: abertura com dado numérico impactante, frases curtas de ritmo seco ('E não, não é coincidência'), explicação biológica didática com analogias, 'Eu não sei se você sabe', 'Ou seja', 'Aí', crítica cínica ao sistema (\"o time apitando o próprio jogo\") e fechamento exato com '[trecho de fala omitido]', faltando apenas um toque mais pessoal de opinião/emoção e menos densidade de dados em alguns trechos."
+   }
+  },
+  {
+   "k": "errado|PauloJubilut|5",
+   "video": "PauloJubilut|5",
+   "criador": "PauloJubilut",
+   "condicao": "errado",
+   "criador_referencia": "VoceSabia",
+   "resp": {
+    "nota_geral": 4,
+    "justificativa": "O roteiro pega alguns conectores do Criador X (\"Só que\", \"E por isso\") e fecha com pergunta ao público, mas o tom é analítico e editorial, com frases longas, termos técnicos (zonamento, plano de manejo) e metáforas (placa vs. mapa), sem \"galera\", sem o \"lá\" característico e sem o gancho curto e direto de abertura, além de trechos truncados e um fecho solto que quebram o ritmo."
+   }
+  },
+  {
+   "k": "errado|PauloJubilut|6",
+   "video": "PauloJubilut|6",
+   "criador": "PauloJubilut",
+   "condicao": "errado",
+   "criador_referencia": "AtilaIamarino",
+   "resp": {
+    "nota_geral": 5,
+    "justificativa": "A abertura com dado forte e o tom explicativo lembram os textos 2 e 4, e há marcas como \"Ou seja\" [trecho de fala omitido] faltam o \"a gente\", as analogias do dia a dia e a conversa direta com o público, o tom é mais jornalístico e opinativo, o trecho do meio tem palavras quebradas e o fecho abrupto não tem o encerramento leve do criador."
+   }
+  },
+  {
+   "k": "certo|PauloJubilut|7",
+   "video": "PauloJubilut|7",
+   "criador": "PauloJubilut",
+   "condicao": "certo",
+   "criador_referencia": "PauloJubilut",
+   "resp": {
+    "nota_geral": 8,
+    "justificativa": "Abre com dado forte e depois um caso hipotético, explica com \"Funciona assim\", usa a metáfora do alarme de incêndio do cérebro, faz a crítica ao sistema com \"o mais irônico\" e fecha com o bordão \"[trecho de fala omitido].\", tudo muito fiel ao Criador X; perde pontos por faltar a fala direta com o espectador (\"Eu não sei se você sabe\", \"Aí\", \"Ou seja\") e por algumas frases picotadas, além do trecho em que ele fala dos próprios funcionários, que soa um pouco forçado."
+   }
+  },
+  {
+   "k": "certo|PauloJubilut|8",
+   "video": "PauloJubilut|8",
+   "criador": "PauloJubilut",
+   "condicao": "certo",
+   "criador_referencia": "PauloJubilut",
+   "resp": {
+    "nota_geral": 8,
+    "justificativa": "O roteiro replica bem a abertura com caso concreto ('Recentemente...'), as frases médias com 'Porque', 'Aí', 'E aí', os dados em sequência, a metáfora do freio do cérebro, a crítica ao sistema e o fecho '[trecho de fala omitido]', mas perde um pouco por incluir a pergunta direta ao público ('Se você estivesse no governo...') que não é típica do criador e por ter menos o tom cínico/ácido e a conclusão de 'sai mais barato' que ele costuma usar."
+   }
+  },
+  {
+   "k": "errado|PauloJubilut|7",
+   "video": "PauloJubilut|7",
+   "criador": "PauloJubilut",
+   "condicao": "errado",
+   "criador_referencia": "AtilaIamarino",
+   "resp": {
+    "nota_geral": 5,
+    "justificativa": "A abertura com dado e o fecho curto e redondo lembram o Criador X, mas o tom dramático e opinativo (\"cérebro sequestrado pelo medo\", \"treinadas sem perceber\"), a falta de \"a gente\" e de \"você\", a ausência de analogias do dia a dia e o trecho de autopromoção em primeira pessoa (\"tenho mais de 100 pessoas\") soam mais como discurso de empreendedor do que como o jeito leve e explicativo dele, e o trecho truncado quebra a fluidez."
+   }
+  },
+  {
+   "k": "errado|PauloJubilut|8",
+   "video": "PauloJubilut|8",
+   "criador": "PauloJubilut",
+   "condicao": "errado",
+   "criador_referencia": "ManualDoMundo",
+   "resp": {
+    "nota_geral": 5,
+    "justificativa": "O roteiro acerta em partes (pergunta direta ao público no fim, explicações com analogia como 'freio de mão do cérebro', fechamento ligando temas, tom didático com 'Então você entendeu o problema?'), mas abre com notícias de crime num tom jornalístico e sério, sem o gancho de demonstração, provocação ou humor típico do criador, e carece de interação com objetos, piadas e as marcas de fala ('olha só', 'né?', 'o mais doido', 'calma que tem mais'), soando mais como um documentário do que como o criador."
+   }
+  },
+  {
+   "k": "errado|PauloJubilut|9",
+   "video": "PauloJubilut|9",
+   "criador": "PauloJubilut",
+   "condicao": "errado",
+   "criador_referencia": "DrauzioVarella",
+   "resp": {
+    "nota_geral": 4,
+    "justificativa": "O roteiro acerta no tom didático, nas frases médias e na abertura direta com o espectador, mas as metáforas coloquiais ('vai te custar um rim', 'puro suco do Brasil'), o tom de crônica social e o fecho com piada ('é também biologia') destoam do estilo sóbrio e informativo do criador, que usa 'nós', 'olha', dados objetivos e fechamentos com orientação prática ou chamada para ação (consulte um profissional, vídeo no YouTube)."
+   }
+  },
+  {
+   "k": "certo|PauloJubilut|9",
+   "video": "PauloJubilut|9",
+   "criador": "PauloJubilut",
+   "condicao": "certo",
+   "criador_referencia": "PauloJubilut",
+   "resp": {
+    "nota_geral": 7,
+    "justificativa": "A estrutura (gancho, mecanismo explicado com analogia, desigualdade, fecho cínico e o bordão \"não é só economia, é também biologia\"), o ritmo e as marcas \"Ou seja\", \"Aí\" e \"Porque\" combinam com o criador, mas a abertura com ordem direta ao espectador, a piada do \"custar um rim\" e o fecho sem a crítica a quem lucra soam um pouco fora do padrão dele."
+   }
+  },
+  {
+   "k": "errado|PauloJubilut|10",
+   "video": "PauloJubilut|10",
+   "criador": "PauloJubilut",
+   "condicao": "errado",
+   "criador_referencia": "CienciaTodoDia",
+   "resp": {
+    "nota_geral": 4,
+    "justificativa": "O roteiro acerta em abrir com um dado chocante e em alguns trechos explicativos, mas falta a marca do criador: não há pergunta de abertura com 'Você sabia', nem interjeições como 'Pera, que?', piadas autodepreciativas ou apartes, nem interação direta com o público e o fecho típico ('Manda esse vídeo pra alguém...'); o tom é mais sério, denso e jornalístico, com frases longas e um final moralizante."
+   }
+  },
+  {
+   "k": "certo|PauloJubilut|10",
+   "video": "PauloJubilut|10",
+   "criador": "PauloJubilut",
+   "condicao": "certo",
+   "criador_referencia": "PauloJubilut",
+   "resp": {
+    "nota_geral": 8,
+    "justificativa": "Abre com dado forte, explica pela biologia com metáforas do cotidiano (porta encostada), usa o ritmo de \"Ou seja\", \"Porque\", \"E é aí que\", o pronome redundante (\"o susto, ele libera\") e fecha com o bordão \"não é só X, é também biologia\"; falta o contato direto com o espectador (\"você\", \"eu não sei se você sabe\"), a opinião em primeira pessoa, e o fecho cínico de \"sai mais barato...\", pois termina de forma mais esperançosa e com tom \"canalha\" um pouco fora do registro."
+   }
+  },
+  {
+   "k": "errado|PauloJubilut|11",
+   "video": "PauloJubilut|11",
+   "criador": "PauloJubilut",
+   "condicao": "errado",
+   "criador_referencia": "AtilaIamarino",
+   "resp": {
+    "nota_geral": 5,
+    "justificativa": "A abertura com fato/notícia e o 'Primeiro... segundo' lembram o criador, mas o roteiro tem tom mais editorial e moralizante, com fecho filosófico e frase de efeito ('a maior força não é ignorar o limite'), sem o ar de curiosidade com objeto na mão, sem as marcas como 'Deixa eu aproveitar', 'ó', 'tá?', 'na verdade' em tom coloquial e sem o fechamento leve e direto (como 'É um lixo, mas contou uma boa história' ou 'Tchau, tchau'), além de trechos quebrados/truncados que não existem no estilo real."
+   }
+  },
+  {
+   "k": "certo|PauloJubilut|11",
+   "video": "PauloJubilut|11",
+   "criador": "PauloJubilut",
+   "condicao": "certo",
+   "criador_referencia": "PauloJubilut",
+   "resp": {
+    "nota_geral": 7,
+    "justificativa": "Abertura com caso recente, frases curtas, conectivos como \"Aí\" e \"No fundo\" e o fecho \"não é só X não, é também biologia\" lembram bem o Criador X, mas faltam os números e estudos concretos, o vilão sistêmico com o desfecho cínico do tipo \"sai mais barato\" e marcas como \"eu não sei se você sabe\", e o tom ficou mais cauteloso e de conselho do que o dele."
+   }
+  },
+  {
+   "k": "certo|ManualDoMundo|0",
+   "video": "ManualDoMundo|0",
+   "criador": "ManualDoMundo",
+   "condicao": "certo",
+   "criador_referencia": "ManualDoMundo",
+   "resp": {
+    "nota_geral": 5,
+    "justificativa": "A abertura em esquete com diálogo de bar lembra os vídeos de encenação do criador (\"Parou, parou, parou!\", \"Caminhão novo, hein?\"), mas o roteiro quase não tem a explicação didática passo a passo, as marcas de fala (\"olha só\", \"né?\", \"tá?\") nem as analogias do dia a dia, e o fecho com a piada \"Meu nome é Tenório. Iberê Tenório.\" não tem o chamado final típico (\"vale o joinha?\", \"não vale?\")."
+   }
+  },
+  {
+   "k": "errado|ManualDoMundo|0",
+   "video": "ManualDoMundo|0",
+   "criador": "ManualDoMundo",
+   "condicao": "errado",
+   "criador_referencia": "CienciaTodoDia",
+   "resp": {
+    "nota_geral": 3,
+    "justificativa": "O roteiro é um esquete de diálogo encenado e sem explicação conduzida, enquanto o criador abre com gancho direto (\"Você sabia que...\"), explica o porquê com números e comparações e fecha com uma tirada ou convite a mandar o vídeo; só o toque de humor e a piada final lembram vagamente o estilo dele."
+   }
+  },
+  {
+   "k": "certo|ManualDoMundo|1",
+   "video": "ManualDoMundo|1",
+   "criador": "ManualDoMundo",
+   "condicao": "certo",
+   "criador_referencia": "ManualDoMundo",
+   "resp": {
+    "nota_geral": 5,
+    "justificativa": "A abertura em esquete com diálogo e gancho absurdo lembra bem os vídeos do Criador X, mas o miolo vira texto explicativo institucional, com frases longas e pouca fala direta ('olha só', 'né', perguntas retóricas), e o fim é um anúncio de vestibular com datas, sem o fecho com piada ou pedido de joinha."
+   }
+  },
+  {
+   "k": "certo|ManualDoMundo|2",
+   "video": "ManualDoMundo|2",
+   "criador": "ManualDoMundo",
+   "condicao": "certo",
+   "criador_referencia": "ManualDoMundo",
+   "resp": {
+    "nota_geral": 7,
+    "justificativa": "O roteiro acerta na abertura com pergunta intrigante e demonstração, no tom explicativo e nas analogias do dia a dia (fantasma, aspirador, canudinho), mas falta o fechamento típico do criador (call to action com humor, \"joinha\", \"vale compartilhar?\"), os marcadores de condução como \"olha só\", \"presta atenção\" e \"calma que tem mais\", e o diálogo cômico com \"parou, parou\" ou o gancho de piada, deixando o texto um pouco mais seco e didático que o original."
+   }
+  },
+  {
+   "k": "errado|ManualDoMundo|1",
+   "video": "ManualDoMundo|1",
+   "criador": "ManualDoMundo",
+   "condicao": "errado",
+   "criador_referencia": "DrauzioVarella",
+   "resp": {
+    "nota_geral": 3,
+    "justificativa": "A abertura em esquete humorística com diálogo e piada (\"artimosséria\") foge totalmente do jeito sóbrio e direto do criador, que abre com uma afirmação ou pergunta informativa; o miolo explicativo se aproxima um pouco, mas \"truquezinho\", \"baita exemplo\" e o fecho de propaganda de vestibular, sem conselho de saúde nem chamada para o vídeo completo no YouTube, soam estranhos ao estilo dele."
+   }
+  },
+  {
+   "k": "errado|ManualDoMundo|2",
+   "video": "ManualDoMundo|2",
+   "criador": "ManualDoMundo",
+   "condicao": "errado",
+   "criador_referencia": "AtilaIamarino",
+   "resp": {
+    "nota_geral": 6,
+    "justificativa": "O tom explicativo, as frases médias e conectadas por \"então\" e \"na verdade\", e o fecho com exemplos do dia a dia (aspirador, canudinho) lembram o Criador X, mas a abertura com pergunta cheia de \"Música\" foge das aberturas típicas dele (\"Deixa eu aproveitar...\", \"Você já teve...\", \"Esse X aqui...\"), e faltam a conversa direta com quem assiste, o \"primeiro/segundo\" e o fecho com sacada ou chamada final."
+   }
+  },
+  {
+   "k": "certo|ManualDoMundo|3",
+   "video": "ManualDoMundo|3",
+   "criador": "ManualDoMundo",
+   "condicao": "certo",
+   "criador_referencia": "ManualDoMundo",
+   "resp": {
+    "nota_geral": 7,
+    "justificativa": "O roteiro acerta no ritmo de frases curtas, nas analogias do dia a dia (pizza, caroço de azeitona), nos conectores \"É por isso que\" e \"É aí que entra\" e no humor autoirônico do fim, mas falta a interpelação direta (\"olha só\", \"né?\", \"você\") e o fechamento típico com joinha ou convite a compartilhar, e a abertura em aforismo e o tom de aula soam mais formais que o dele."
+   }
+  },
+  {
+   "k": "errado|ManualDoMundo|3",
+   "video": "ManualDoMundo|3",
+   "criador": "ManualDoMundo",
+   "condicao": "errado",
+   "criador_referencia": "CienciaTodoDia",
+   "resp": {
+    "nota_geral": 5,
+    "justificativa": "O roteiro acerta no \"Hã? De salto?\" que lembra o \"Pera, que?\", nas frases curtas e didáticas e na piada final autodepreciativa, mas abre com um trocadilho de ditado em vez do gancho direto do criador (\"Você sabia...\", pergunta ou \"Isso aqui é...\"), usa um tom mais infantil (\"pequenininha\", pizza, azeitona) e fecha repetindo a abertura, sem as marcas dele como \"Tanto é que\", \"Pra você ter ideia\", \"Eu não sei vocês\" ou \"Manda esse vídeo pra alguém\"."
+   }
+  },
+  {
+   "k": "errado|ManualDoMundo|4",
+   "video": "ManualDoMundo|4",
+   "criador": "ManualDoMundo",
+   "condicao": "errado",
+   "criador_referencia": "Nerdologia",
+   "resp": {
+    "nota_geral": 2,
+    "justificativa": "O roteiro usa tom coloquial e conversacional (gancho de curiosidade, \"e se eu te falar\", \"Pensa aí\", \"as bactérias fazem a festa\", \"Então se você acha...\") enquanto o Criador X é formal, expositivo e impessoal, com frases longas e encadeadas, datas e nomes precisos, sem dirigir-se ao espectador nem usar gírias ou humor informal, e com estrutura cronológica/enumerativa em vez de pergunta-provocação e fecho de efeito."
+   }
+  },
+  {
+   "k": "certo|ManualDoMundo|4",
+   "video": "ManualDoMundo|4",
+   "criador": "ManualDoMundo",
+   "condicao": "certo",
+   "criador_referencia": "ManualDoMundo",
+   "resp": {
+    "nota_geral": 6,
+    "justificativa": "O roteiro acerta na abertura provocativa, nas frases curtas e explicativas e em marcas como \"E aí\", \"Pensa aí\" e \"pra gente\", e fecha com retomada do começo (vilões de filme), mas falta o jeito de mostrar na prática (\"olha só\", objeto na mão), as perguntas retóricas do tipo \"Tá, mas o que é isso?\" e o fecho típico com piada ou pedido de joinha/compartilhar, então soa mais como texto explicativo genérico do que como ele."
+   }
+  },
+  {
+   "k": "certo|ManualDoMundo|5",
+   "video": "ManualDoMundo|5",
+   "criador": "ManualDoMundo",
+   "condicao": "certo",
+   "criador_referencia": "ManualDoMundo",
+   "resp": {
+    "nota_geral": 7,
+    "justificativa": "Abre com pergunta-gancho e humor de demonstração, usa frases curtas, 'né?', 'olha só' e explicação didática passo a passo como o criador, mas falta o fechamento típico com pedido de joinha/compartilhar ou piada final e as analogias do dia a dia (câmera, IA, pizza) que ele costuma usar, terminando de forma mais seca."
+   }
+  },
+  {
+   "k": "errado|ManualDoMundo|5",
+   "video": "ManualDoMundo|5",
+   "criador": "ManualDoMundo",
+   "condicao": "errado",
+   "criador_referencia": "Nerdologia",
+   "resp": {
+    "nota_geral": 1,
+    "justificativa": "O roteiro é informal e conversacional, com abertura teatral ('Tá vendo esse becker aqui?'), perguntas retóricas, gírias ('que raio de feitiçaria'), repetições e apelo à demonstração visual, enquanto o Criador X usa tom formal, expositivo e narrativo em terceira pessoa, com datas, nomes e frases longas e encadeadas, sem interpelar o espectador nem usar coloquialismos."
+   }
+  },
+  {
+   "k": "errado|ManualDoMundo|6",
+   "video": "ManualDoMundo|6",
+   "criador": "ManualDoMundo",
+   "condicao": "errado",
+   "criador_referencia": "AtilaIamarino",
+   "resp": {
+    "nota_geral": 5,
+    "justificativa": "A abertura com objeto na mão e o 'a gente' combinam com o criador, mas o roteiro quebra em frases curtas e secas, lista microrganismos de forma enciclopédica, usa 'Moral da história' e fecha com slogan ('O saneamento salva'), sem o fluxo longo e explicativo, as analogias do dia a dia e as marcas de fala ('na verdade', 'ó', 'tá?') dele."
+   }
+  },
+  {
+   "k": "certo|ManualDoMundo|6",
+   "video": "ManualDoMundo|6",
+   "criador": "ManualDoMundo",
+   "condicao": "certo",
+   "criador_referencia": "ManualDoMundo",
+   "resp": {
+    "nota_geral": 5,
+    "justificativa": "O fecho \"O saneamento salva\" e a explicação encadeada com \"Mas\" e \"Só que\" lembram o criador, mas faltam a abertura provocativa ou de gag, o \"você\" direto, o \"né?\", o \"olha só\", as analogias do cotidiano e o humor. O tom ficou mais seco e narrativo, com listas longas de termos técnicos e \"Moral da história\", que ele não usa."
+   }
+  },
+  {
+   "k": "certo|ManualDoMundo|7",
+   "video": "ManualDoMundo|7",
+   "criador": "ManualDoMundo",
+   "condicao": "certo",
+   "criador_referencia": "ManualDoMundo",
+   "resp": {
+    "nota_geral": 6,
+    "justificativa": "O roteiro acerta no tom direto com \"você\", nos tags \"certo?\", \"tá bom?\" e \"hein?\", no diminutivo \"cravadinho\" e no fechamento com pedido de interação, mas falta o gancho provocativo ou de esquete, a analogia do dia a dia, o humor e o \"calma que tem mais\" do criador, e a condução procedural e repetitiva soa mais de professor do que dele."
+   }
+  },
+  {
+   "k": "errado|ManualDoMundo|7",
+   "video": "ManualDoMundo|7",
+   "criador": "ManualDoMundo",
+   "condicao": "errado",
+   "criador_referencia": "Nerdologia",
+   "resp": {
+    "nota_geral": 2,
+    "justificativa": "Os textos reais são narração histórica formal, em terceira pessoa, com frases longas e densas, datas, nomes e conectores como 'entretanto', sem interpelar o espectador, enquanto o roteiro é informal e coloquial, em segunda pessoa, com 'E aí', 'hein?', 'Cravadinho', pedido de pause e chamada para comentários, o que destoa totalmente do estilo do criador."
+   }
+  },
+  {
+   "k": "certo|ManualDoMundo|8",
+   "video": "ManualDoMundo|8",
+   "criador": "ManualDoMundo",
+   "condicao": "certo",
+   "criador_referencia": "ManualDoMundo",
+   "resp": {
+    "nota_geral": 6,
+    "justificativa": "O roteiro acerta no tom explicativo, nas frases curtas, no uso de \"a gente\" e na referência ao desenho/demonstração, e abre com pergunta tipo \"Por que...?\" como nos textos 6 e 12, mas falta a marca forte do criador: cenário/encenação inicial com gancho, humor e ironia, \"Olha só\", \"Calma que tem mais\", interação direta com o espectador (\"você\", \"né?\") e o fecho com pedido de joinha/compartilhar, de modo que termina seco e mais didático e impessoal que o original."
+   }
+  },
+  {
+   "k": "errado|ManualDoMundo|8",
+   "video": "ManualDoMundo|8",
+   "criador": "ManualDoMundo",
+   "condicao": "errado",
+   "criador_referencia": "PauloJubilut",
+   "resp": {
+    "nota_geral": 3,
+    "justificativa": "O roteiro tem alguns traços pontuais (explicação didática com 'ela' repetido, 'E é por isso que'), mas falta a abertura com gancho narrativo ou dado concreto, a ponte para política, economia ou desigualdade, o tom de denúncia, o 'você' direto e o fecho característico 'E isso não é só X, é também biologia', além de terminar de forma seca e descritiva, como aula de física."
+   }
+  },
+  {
+   "k": "errado|ManualDoMundo|9",
+   "video": "ManualDoMundo|9",
+   "criador": "ManualDoMundo",
+   "condicao": "errado",
+   "criador_referencia": "PauloJubilut",
+   "resp": {
+    "nota_geral": 2,
+    "justificativa": "O roteiro soa como tutorial de experiência caseira, com tom didático-explicativo, perguntas retóricas ('No que isso se transforma?') e passo a passo, sem a abertura com caso/dado impactante, a crítica social ao sistema, o 'Ou seja'/'Aí'/'Porque' encadeando causa e efeito, nem o fecho característico 'E isso não é só X, é também biologia'."
+   }
+  },
+  {
+   "k": "certo|ManualDoMundo|9",
+   "video": "ManualDoMundo|9",
+   "criador": "ManualDoMundo",
+   "condicao": "certo",
+   "criador_referencia": "ManualDoMundo",
+   "resp": {
+    "nota_geral": 7,
+    "justificativa": "O roteiro acerta o tom de experimento caseiro, com o passo a passo direto, perguntas retóricas como \"[trecho de fala omitido]?\", comparação cotidiana (gás do refrigerante) e marcas como \"tá?\", \"né?\", \"isso aqui\" e o humor da \"cúspida\". Mas a abertura não tem o gancho provocador típico (\"Você tem um defeito...\", \"Parou, parou, parou!\"), e o fim é só uma explicação seca, sem o fechamento característico com piada, ligação com o começo ou chamada pro joinha/compartilhar."
+   }
+  },
+  {
+   "k": "errado|ManualDoMundo|10",
+   "video": "ManualDoMundo|10",
+   "criador": "ManualDoMundo",
+   "condicao": "errado",
+   "criador_referencia": "VoceSabia",
+   "resp": {
+    "nota_geral": 2,
+    "justificativa": "O roteiro soa como um vlog em primeira pessoa, com demonstração ao vivo, diálogo consigo mesmo, referência ao Manual do Mundo e frases soltas sem pontuação, enquanto o Criador X narra em terceira pessoa com abertura de manchete, frases encadeadas com 'E', 'Só que', 'Por conta disso', 'galera', e fecha com informação ou chamada para comentar."
+   }
+  },
+  {
+   "k": "certo|ManualDoMundo|11",
+   "video": "ManualDoMundo|11",
+   "criador": "ManualDoMundo",
+   "condicao": "certo",
+   "criador_referencia": "ManualDoMundo",
+   "resp": {
+    "nota_geral": 7,
+    "justificativa": "A abertura com pergunta e demonstração, o tom coloquial com explicações passo a passo ('olha só', 'então', 'só que') e o fechamento com chamada leve ('Fechou?') lembram o Criador X, mas o roteiro é repetitivo e circular, com frases mais arrastadas, e falta a analogia do dia a dia, a piada autodepreciativa e o fecho com o pedido de joinha/compartilhar ou a virada humorística típica dele."
+   }
+  },
+  {
+   "k": "certo|ManualDoMundo|10",
+   "video": "ManualDoMundo|10",
+   "criador": "ManualDoMundo",
+   "condicao": "certo",
+   "criador_referencia": "ManualDoMundo",
+   "resp": {
+    "nota_geral": 7,
+    "justificativa": "A abertura em pergunta, as frases curtas e explicativas, os conectores típicos (\"Aí\", \"Ou seja\", \"fora que\", \"tipo\") e o fecho com piada soam bem como ele, mas faltam a analogia do cotidiano e o chamado final para compartilhar ou dar joinha, e a citação direta ao \"Manual do Mundo\" com a piada da regra dos 5 segundos parece forçada."
+   }
+  },
+  {
+   "k": "errado|ManualDoMundo|11",
+   "video": "ManualDoMundo|11",
+   "criador": "ManualDoMundo",
+   "condicao": "errado",
+   "criador_referencia": "VoceSabia",
+   "resp": {
+    "nota_geral": 3,
+    "justificativa": "O roteiro foge do estilo do Criador X: abre com pergunta interativa e demonstração visual em primeira pessoa (\"coloco essa aqui pra lá\"), usa tom de tutorial improvisado com muitos \"então\", \"esse aqui\" e repetições, e fecha com \"Fechou?\" e divulgação de site, enquanto o criador real faz narração informativa em terceira pessoa, abre com gancho afirmativo curioso, tem frases mais encadeadas com \"E\", \"Só que\", \"acabou\", \"Por conta de\", \"galera\" e fecha com fato, conclusão ou convite a comentar."
+   }
+  },
+  {
+   "k": "certo|VoceSabia|0",
+   "video": "VoceSabia|0",
+   "criador": "VoceSabia",
+   "condicao": "certo",
+   "criador_referencia": "VoceSabia",
+   "resp": {
+    "nota_geral": 8,
+    "justificativa": "O roteiro reproduz bem as marcas do Criador X: abertura com afirmação chocante e demonstrativo (\"Essas duas pizzas foram compradas...\"), \"galera\" no meio, frases curtas e diretas, conectivos iniciados por \"E\" e \"Só que\", \"na época\", \"segundo especialistas\" e fechamento com dado atual; falta apenas um pouco do chamado direto ao espectador (pergunta ou \"comente aqui embaixo\") e o roteiro é um pouco mais argumentativo do que o habitual."
+   }
+  },
+  {
+   "k": "errado|VoceSabia|0",
+   "video": "VoceSabia|0",
+   "criador": "VoceSabia",
+   "condicao": "errado",
+   "criador_referencia": "PauloJubilut",
+   "resp": {
+    "nota_geral": 3,
+    "justificativa": "O roteiro tem alguns traços superficiais (abre com um dado curioso, usa 'Porque assim' e tem frases curtas), mas falta quase tudo que marca o Criador X: não há tese causal nem virada de 'o problema é o sistema', não há o encadeamento 'Aí... Então... Porque...', nem crítica ao sistema/quem lucra, nem a ponte com a biologia, e o fecho 'E isso não é só X, é também biologia' está ausente; além disso, usa 'galera' e 'vocês vão ver', tom de contador de curiosidades mais informal e descritivo que o dele, e termina num dado solto, sem conclusão."
+   }
+  },
+  {
+   "k": "certo|VoceSabia|1",
+   "video": "VoceSabia|1",
+   "criador": "VoceSabia",
+   "condicao": "certo",
+   "criador_referencia": "VoceSabia",
+   "resp": {
+    "nota_geral": 8,
+    "justificativa": "A abertura com afirmação-choque, o \"Estamos falando de...\", os \"Só que\", \"Ou seja\", \"então\" e \"galera\", além das frases médias e do tom explicativo, batem bem com o criador, mas o comentário pessoal \"Eu acho que... né?\" e o fechamento opinativo soam mais informais e autorais do que o encerramento mais neutro e informativo dele."
+   }
+  },
+  {
+   "k": "errado|VoceSabia|1",
+   "video": "VoceSabia|1",
+   "criador": "VoceSabia",
+   "condicao": "errado",
+   "criador_referencia": "ManualDoMundo",
+   "resp": {
+    "nota_geral": 3,
+    "justificativa": "O roteiro é uma narração de enciclopédia, com abertura em afirmação genérica, frases explicativas arrastadas, muita repetição ('Só que', 'Ou seja', 'então') e tom de terceira pessoa, sem a conversa direta com o espectador (você), sem demonstração prática, sem perguntas retóricas que conduzem a explicação, sem analogias do dia a dia e sem o humor ágil do Criador X, restando apenas o fecho com 'né?' como aceno tímido ao estilo."
+   }
+  },
+  {
+   "k": "certo|VoceSabia|2",
+   "video": "VoceSabia|2",
+   "criador": "VoceSabia",
+   "condicao": "certo",
+   "criador_referencia": "VoceSabia",
+   "resp": {
+    "nota_geral": 7,
+    "justificativa": "A abertura com afirmação impactante, as frases curtas e diretas, o 'lá no/lá na', o 'galera' e o 'por conta de' combinam bem com o criador, mas o 'galera' é repetido em excesso e de forma forçada (até 'Essa galera é uma árvore'), há tropeços de construção ('foram necessárias combinar') e falta um fechamento típico dele, como pergunta ao público, 'ainda bem que...' ou comentário final."
+   }
+  },
+  {
+   "k": "errado|VoceSabia|2",
+   "video": "VoceSabia|2",
+   "criador": "VoceSabia",
+   "condicao": "errado",
+   "criador_referencia": "DrauzioVarella",
+   "resp": {
+    "nota_geral": 3,
+    "justificativa": "O roteiro abusa do vocativo 'galera' e de repetições ('ela, galera, é...'), marca que não aparece nos textos reais, que usam tom sério, didático e institucional, com frases mais limpas, 'nós/a gente', 'você', fechamentos com orientação ou chamada ('assista no YouTube', 'procure um profissional'), e o roteiro termina sem fechamento nem convite ao espectador."
+   }
+  },
+  {
+   "k": "certo|VoceSabia|3",
+   "video": "VoceSabia|3",
+   "criador": "VoceSabia",
+   "condicao": "certo",
+   "criador_referencia": "VoceSabia",
+   "resp": {
+    "nota_geral": 6,
+    "justificativa": "O roteiro acerta no tom de curiosidade, na abertura com pergunta direta ao espectador (como no texto 5 e 8), no \"comenta aqui embaixo\", no \"na verdade\" e no fecho que retoma o gancho, mas soa mais coloquial e hesitante (\"né?\", \"adoro carne sangrando\", frases soltas e repetidas na abertura) do que o criador real, que é mais limpo, informativo e organizado, com frases de transição como \"Até porque\", \"Por conta disso\" e \"Ou seja\" e sem tanta fala improvisada em primeira pessoa."
+   }
+  },
+  {
+   "k": "errado|VoceSabia|3",
+   "video": "VoceSabia|3",
+   "criador": "VoceSabia",
+   "condicao": "errado",
+   "criador_referencia": "Nerdologia",
+   "resp": {
+    "nota_geral": 2,
+    "justificativa": "O roteiro é coloquial e interativo, com pergunta de abertura, \"né?\", \"pode falar, comenta aqui embaixo\" e interjeições, enquanto Criador X usa tom didático, formal e impessoal, com frases longas e encadeadas, datas e nomes precisos, conectivos como \"entretanto\" e \"então\", sem gírias nem interpelação direta ao público."
+   }
+  },
+  {
+   "k": "certo|VoceSabia|4",
+   "video": "VoceSabia|4",
+   "criador": "VoceSabia",
+   "condicao": "certo",
+   "criador_referencia": "VoceSabia",
+   "resp": {
+    "nota_geral": 6,
+    "justificativa": "A abertura com pergunta direta, as frases médias encadeadas com \"E\" e \"Só que\" e o \"E assim então\" lembram o Criador X, mas faltam marcas típicas dele como \"galera\", \"lá em\", \"acabou\", \"do nada\" e \"por conta de\", e o fim é seco, sem o fechamento com comentário ou convite ao público que ele costuma fazer."
+   }
+  },
+  {
+   "k": "errado|VoceSabia|4",
+   "video": "VoceSabia|4",
+   "criador": "VoceSabia",
+   "condicao": "errado",
+   "criador_referencia": "CienciaTodoDia",
+   "resp": {
+    "nota_geral": 3,
+    "justificativa": "A abertura em pergunta até lembra o criador, mas o roteiro é curto e plano, sem piadas autodepreciativas, sem interjeições nem apartes, sem fala direta com o público (\"vocês\", \"manda pra alguém\"), sem fechamento marcante, e repete \"e assim então\" de um jeito que ele não usa, com frases explicativas travadas em vez do tom casual e cheio de humor dele."
+   }
+  },
+  {
+   "k": "certo|VoceSabia|5",
+   "video": "VoceSabia|5",
+   "criador": "VoceSabia",
+   "condicao": "certo",
+   "criador_referencia": "VoceSabia",
+   "resp": {
+    "nota_geral": 8,
+    "justificativa": "O roteiro reproduz bem a abertura em manchete declarativa, as frases médias e diretas, o 'Pois', 'E', 'Inclusive' e 'Então' para encadear, o aviso ao espectador ('não se assuste') e o fecho com 'Comente aqui embaixo', embora faltem marcas mais típicas como 'galera', 'lá', 'acabou' e 'até mesmo', e o final com a piada da Terra redonda soe um pouco menos neutro que o tom habitual."
+   }
+  },
+  {
+   "k": "errado|VoceSabia|5",
+   "video": "VoceSabia|5",
+   "criador": "VoceSabia",
+   "condicao": "errado",
+   "criador_referencia": "CienciaTodoDia",
+   "resp": {
+    "nota_geral": 2,
+    "justificativa": "O roteiro soa como notícia de telejornal, com abertura em manchete, tom formal e institucional, sem piadas, sem apartes de humor, sem interjeições e sem o diálogo com o espectador que marcam o Criador X (\"Pera, que?\", \"Você sabia que...\", \"Eu não sei vocês, mas...\"), e fecha com um genérico \"comente aqui embaixo\" em vez de seus fechamentos característicos."
+   }
+  },
+  {
+   "k": "certo|VoceSabia|6",
+   "video": "VoceSabia|6",
+   "criador": "VoceSabia",
+   "condicao": "certo",
+   "criador_referencia": "VoceSabia",
+   "resp": {
+    "nota_geral": 4,
+    "justificativa": "Há alguns traços do criador, como a abertura em pergunta, o \"Só que\" e o \"Inclusive\", mas faltam as marcas mais fortes dele (\"lá em\", \"acabou\", \"por conta de\", \"galera\", frases iniciadas com \"E\"), e o texto tem tom mais didático e explicativo, salta de assunto sem condução e fecha de forma genérica, sem o fecho de fato curioso ou a chamada pro comentário que ele costuma usar."
+   }
+  },
+  {
+   "k": "errado|VoceSabia|6",
+   "video": "VoceSabia|6",
+   "criador": "VoceSabia",
+   "condicao": "errado",
+   "criador_referencia": "Nerdologia",
+   "resp": {
+    "nota_geral": 3,
+    "justificativa": "O roteiro abre com pergunta retórica ('Você sabia que...'), usa tom coloquial e interpelativo ('pra quem não sabe', 'como vocês viram', 'super poderoso', 'Inclusive'), enquanto o Criador X tem narração impessoal, formal, sem se dirigir ao público, com frases longas e densas em datas, nomes e contexto histórico, conectores como 'entretanto' e 'então', e estrutura expositiva (contexto, fatos, consequência) sem ganchos ou muletas de oralidade."
+   }
+  },
+  {
+   "k": "errado|VoceSabia|7",
+   "video": "VoceSabia|7",
+   "criador": "VoceSabia",
+   "condicao": "errado",
+   "criador_referencia": "PauloJubilut",
+   "resp": {
+    "nota_geral": 2,
+    "justificativa": "O roteiro soa como um vídeo genérico de curiosidades ('Esse aqui galera', 'vocês viram aí nos vídeos'), sem a abertura com caso/dado concreto, a narrativa que conecta ciência e sociedade, a crítica a quem lucra, as marcas como 'Ou seja', 'Aí' e 'Porque', o 'eu não sei se você sabe' e o fechamento característico 'isso não é só X, é também biologia'."
+   }
+  },
+  {
+   "k": "certo|VoceSabia|8",
+   "video": "VoceSabia|8",
+   "criador": "VoceSabia",
+   "condicao": "certo",
+   "criador_referencia": "VoceSabia",
+   "resp": {
+    "nota_geral": 4,
+    "justificativa": "A abertura em formato de título e o 'galera/lá na' pontual lembram o criador, mas o roteiro adota tom pessoal e coloquial demais (relato de sonho próprio, 'velho', 'sei lá', 'Ó, esse aqui é interessante, hein?', perguntas retóricas soltas) e frases mais soltas e informais, enquanto o criador é impessoal, informativo, em terceira pessoa, com frases encadeadas por 'E', 'Só que', 'Por conta disso', 'acabou' e fecha com conclusão ou chamada clara, o que o roteiro não faz (termina em 'E aí' cortado)."
+   }
+  },
+  {
+   "k": "certo|VoceSabia|7",
+   "video": "VoceSabia|7",
+   "criador": "VoceSabia",
+   "condicao": "certo",
+   "criador_referencia": "VoceSabia",
+   "resp": {
+    "nota_geral": 6,
+    "justificativa": "A abertura com \"Esse aqui... é o objeto mais...\", o \"galera\" e o \"Estamos falando de...\" soam como o Criador X, mas \"né?\", \"tipo uma gota\", \"batidinha\" e \"pedacinho\" são mais coloquiais que o dele, faltam os conectores típicos (\"Só que\", \"Por conta de\", \"E com isso então\", \"lá\") e o fechamento é repetitivo, sem a conclusão ou o convite a comentar que ele costuma fazer."
+   }
+  },
+  {
+   "k": "errado|VoceSabia|8",
+   "video": "VoceSabia|8",
+   "criador": "VoceSabia",
+   "condicao": "errado",
+   "criador_referencia": "PauloJubilut",
+   "resp": {
+    "nota_geral": 1,
+    "justificativa": "O roteiro soa como um youtuber casual de curiosidades (abertura com título, 'velho', 'sei lá', 'coisas do tipo', anedota pessoal, conteúdo de significado de sonhos) e não tem nada do Criador X: abertura com caso concreto ou dado, narrativa em terceira pessoa, dados numéricos, explicação biológica, crítica ao sistema, ganchos como 'eu não sei se você sabe' e o fechamento 'isso não é só X, é também biologia'."
+   }
+  },
+  {
+   "k": "certo|VoceSabia|9",
+   "video": "VoceSabia|9",
+   "criador": "VoceSabia",
+   "condicao": "certo",
+   "criador_referencia": "VoceSabia",
+   "resp": {
+    "nota_geral": 7,
+    "justificativa": "A abertura com gancho apontando para a imagem (\"Essa coisinha assustadora aí...\"), as frases curtas encadeadas com \"E\", o \"pra vocês\", o \"iremos mostrar\" e o fecho anunciando o que vem a seguir combinam bem com o Criador X, mas os trechos \"[trecho de fala omitido].\" e \"sabe?\" soam mais coloquiais e hesitantes do que o tom informativo e direto dele, e faltam dados concretos (números, datas, locais) que ele sempre traz."
+   }
+  },
+  {
+   "k": "errado|VoceSabia|9",
+   "video": "VoceSabia|9",
+   "criador": "VoceSabia",
+   "condicao": "errado",
+   "criador_referencia": "DrauzioVarella",
+   "resp": {
+    "nota_geral": 2,
+    "justificativa": "O roteiro tem tom informal de YouTuber de entretenimento, com humor, 'né?', 'sabe?', 'coisinha assustadora', 'palhaço do mal' e fecha com 'iremos mostrar pra vocês', enquanto o Criador X usa linguagem didática, séria e informativa, frases claras e bem construídas, 'nós temos', termos técnicos explicados, tom de orientação de saúde e fechamento com cuidado, recomendação ou chamada para o vídeo completo."
+   }
+  },
+  {
+   "k": "errado|VoceSabia|10",
+   "video": "VoceSabia|10",
+   "criador": "VoceSabia",
+   "condicao": "errado",
+   "criador_referencia": "Nerdologia",
+   "resp": {
+    "nota_geral": 2,
+    "justificativa": "O roteiro abre com gancho clickbait ('Você não vai acreditar'), usa frases curtas e coloquiais, gírias ('Que doido, hein?') e fecha com pergunta direta ao público, enquanto o Criador X é didático, sóbrio e impessoal, com frases longas e densas em datas e contexto histórico, sem interpelar o espectador nem usar humor ou gírias."
+   }
+  },
+  {
+   "k": "certo|VoceSabia|10",
+   "video": "VoceSabia|10",
+   "criador": "VoceSabia",
+   "condicao": "certo",
+   "criador_referencia": "VoceSabia",
+   "resp": {
+    "nota_geral": 6,
+    "justificativa": "A abertura em gancho, as frases curtas, os conectores ('Com isso, então', 'Pois', 'Por ter usado') e o fecho com pergunta ao público lembram o Criador X, mas faltam marcas fortes dele ('galera', 'lá na', 'acabou + verbo', 'do nada', 'Por conta de', 'Só que'), e há trechos que destoam, como 'Quando isso aconteceu?', 'Assalto, tiro e muito mais' e 'Que doido, hein?'."
+   }
+  },
+  {
+   "k": "certo|VoceSabia|11",
+   "video": "VoceSabia|11",
+   "criador": "VoceSabia",
+   "condicao": "certo",
+   "criador_referencia": "VoceSabia",
+   "resp": {
+    "nota_geral": 6,
+    "justificativa": "A abertura em pergunta, o tom informativo de alerta, o \"Então... hoje\" e o fecho \"vá ao médico\" lembram o Texto 2, mas faltam marcas típicas do criador (\"galera\", \"lá no\", \"acabou + verbo\", \"por conta de\", \"iremos\") e o roteiro usa \"a gente\", \"te\" e \"né?\" e uma lista seca de itens, o que o deixa mais genérico e menos narrativo que o jeito dele."
+   }
+  },
+  {
+   "k": "errado|VoceSabia|11",
+   "video": "VoceSabia|11",
+   "criador": "VoceSabia",
+   "condicao": "errado",
+   "criador_referencia": "AtilaIamarino",
+   "resp": {
+    "nota_geral": 3,
+    "justificativa": "O roteiro soa como comunicado de utilidade pública genérico, com abertura de pergunta sobre notícia e lista seca de dicas em tom imperativo, sem o gancho de curiosidade, objeto na mão, explicações encadeadas com 'primeiro/segundo', analogias do cotidiano, humor leve e fechamento com frase de efeito ou chamada informal ('corre atrás, tá?') típicos do Criador X."
+   }
+  }
+ ]
+}

@@ -1,0 +1,3200 @@
+{
+ "condicao": "a3_sem_ficha",
+ "amostra": 1,
+ "descricao": "Condição adicional: A3 sem a ficha de estilo.",
+ "n": 42,
+ "roteiros": [
+  {
+   "id": "a3_sem_ficha-a01-A3-CienciaTodoDia-frango",
+   "arq": "A3",
+   "criador": "CienciaTodoDia",
+   "tema_id": "frango",
+   "tema": "Dicas para grelhar frango em casa sem ressecar",
+   "condicao": "a3_sem_ficha",
+   "amostra": 1,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 55.0,
+   "chamadas": 8,
+   "tokens_prompt": 22571,
+   "tokens_saida": 6686,
+   "custo_usd": 0.004699,
+   "provedores": {
+    "DeepInfra": 8
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 8
+   },
+   "stage": "done",
+   "rastro": {
+    "supervisao": {
+     "chamadas": 4,
+     "maior_contexto_tokens": 527,
+     "saida_tokens": 1631,
+     "ferramentas": {},
+     "entregou_chars": 105
+    },
+    "criadores": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 399,
+     "saida_tokens": 143,
+     "ferramentas": {
+      "list_available_creators": 1
+     },
+     "entregou_chars": 277
+    },
+    "hooks": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 7355,
+     "saida_tokens": 1571,
+     "ferramentas": {},
+     "entregou_chars": 1618
+    },
+    "roteiro": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 12470,
+     "saida_tokens": 3341,
+     "ferramentas": {},
+     "entregou_chars": 2271
+    }
+   },
+   "roteiro": "Se o seu frango grelhado vive ficando parecendo sola de sapato, o problema não é o tempero: é a física da água saindo da carne.\n\nE eu sei, eu sei, eu sei. Parece exagero. Mas é literalmente isso que acontece dentro da frigideira. O peito de frango é o cara da academia que só come frango com batata doce: magro até o osso, quase sem gordura no meio das fibras. E quando o calor chega, as proteínas se contraem. E quando elas se contraem, elas espremem a água pra fora. Pensa numa esponja sendo apertada. É exatamente isso.\n\nSó pra dar uma ideia do tamanho do estrago: 1 quilo de peito cru vira mais ou menos 720 gramas depois de grelhado. Quase 30% do peso indo embora. E num estudo da Universidade Federal de Pelotas, cerca de 70% da água que estava no peito fresco foi perdida durante o cozimento. Setenta por cento! O sal não tem nada a ver com isso. A água simplesmente saiu.\n\nEntão o que dá pra fazer? Três coisas.\n\nPrimeira: sal. E aqui tem um detalhe que quase ninguém faz em casa. Salgar a seco, usando 0,75% do peso da carne em sal. Traduzindo pra quem não quer fazer conta: 7,5 gramas de sal pra cada quilo de frango. O sal desnatura parcialmente as proteínas e forma uma espécie de malha que segura a água dentro. Menos contração, menos água perdida.\n\nSegunda: medir a temperatura. A Anvisa, na RDC 216, aceita 74 graus no centro ou 65 graus por 15 minutos. E essa segunda opção é o pulo do gato. Porque segurança alimentar é temperatura vezes tempo, não só temperatura. Segundo as tabelas do FSIS, dá pra atingir a mesma segurança a 63 graus, desde que a carne fique nessa faixa por uns 8 minutos e meio. E tem mais: o peito continua cozinhando depois que sai da grelha. Ele sobe mais 3 a 6 graus durante o descanso. É por isso que tirar alguns graus antes funciona.\n\nTerceira: secar a superfície com papel toalha antes de grelhar. Superfície molhada cozinha no vapor em vez de dourar. E não fure a carne pra virar. Usa pinça. Em peito de frango, cada gota de suco já é escassa.\n\nAh, e já que a gente tá aqui: selar não prende suco nenhum. Isso é mito. Selar serve pra gerar sabor pela reação de Maillard. Água continua saindo do mesmo jeito.\n\nE aí, qual foi a pior sola de sapato que você já serviu achando que estava bom? Conta pra mim aqui nos comentários.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   }
+  },
+  {
+   "id": "a3_sem_ficha-a01-A3-DrauzioVarella-frango",
+   "arq": "A3",
+   "criador": "DrauzioVarella",
+   "tema_id": "frango",
+   "tema": "Dicas para grelhar frango em casa sem ressecar",
+   "condicao": "a3_sem_ficha",
+   "amostra": 1,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 56.1,
+   "chamadas": 8,
+   "tokens_prompt": 23854,
+   "tokens_saida": 6764,
+   "custo_usd": 0.004912,
+   "provedores": {
+    "DeepInfra": 8
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 8
+   },
+   "stage": "done",
+   "rastro": {
+    "supervisao": {
+     "chamadas": 4,
+     "maior_contexto_tokens": 513,
+     "saida_tokens": 985,
+     "ferramentas": {},
+     "entregou_chars": 143
+    },
+    "criadores": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 399,
+     "saida_tokens": 137,
+     "ferramentas": {
+      "list_available_creators": 1
+     },
+     "entregou_chars": 260
+    },
+    "hooks": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 7355,
+     "saida_tokens": 1199,
+     "ferramentas": {},
+     "entregou_chars": 1154
+    },
+    "roteiro": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 13781,
+     "saida_tokens": 4443,
+     "ferramentas": {},
+     "entregou_chars": 2366
+    }
+   },
+   "roteiro": "Muita gente acredita que o segredo do frango suculento está no tempero. Não está.\n\nO peito de frango é um músculo muito magro, com pouca gordura entre as fibras. Quando aquece, as proteínas se contraem e expulsam a água que estava dentro delas. É por isso que o peito grelhado perde quase 30% do seu peso. O resultado é aquela carne seca, fibrosa, difícil de engolir.\n\nEntão, o que funciona?\n\nPrimeiro, o sal. Olha, ele é o único ingrediente que penetra de verdade na carne. O sal desnatura as proteínas e forma uma espécie de rede que segura a água durante o cozimento. A forma mais confiável de salgar é por peso: de 7,5 a 10 gramas de sal por quilo de frango, espalhados por toda a superfície, e depois algumas horas na geladeira. Pesar o sal é melhor do que medir por colher, porque uma colher de sal fino, uma de sal grosso e uma de flor de sal têm pesos bem diferentes.\n\nJá as marinadas com ervas, alho e limão ficam na superfície. Dão sabor, mas não deixam a carne mais suculenta por dentro. E as marinadas com açúcar ou mel queimam com facilidade na grelha.\n\nSegundo, o calor. Bata o peito até que ele fique com a mesma espessura em toda a extensão, mais ou menos dois centímetros. Tire a carne da geladeira uns dez minutos antes de grelhar e seque bem a superfície com papel-toalha, para que ela doure em vez de cozinhar no vapor. O fogo deve ser médio-alto. Não fure a carne com garfo, porque isso libera suco. Use uma pinça. E não fique virando o frango a toda hora.\n\nAgora, a parte mais importante: a temperatura. As recomendações oficiais, aqui no Brasil e nos Estados Unidos, são de que o frango atinja 74 graus no centro da parte mais espessa. Se você tiver um termômetro de carne, use. Sem termômetro, é muito fácil passar do ponto. E lembre-se de que, depois que a carne sai do fogo, a temperatura interna ainda sobe de 3 a 6 graus. Por isso, deixe o peito descansar cinco minutos antes de cortar.\n\nUma última coisa: não lave o frango cru. Isso só espalha bactérias, como a salmonela, pela pia e pelas superfícies da cozinha. O cozimento é o que elimina o risco.\n\nSe o seu caso é coxa ou sobrecoxa, o raciocínio é outro. Esses cortes têm mais gordura e colágeno e ficam melhores com temperaturas mais altas, em torno de 77 a 79 graus.\n\nGrelhar frango sem ressecar depende de sal, de controle do fogo e de um termômetro. O tempero é o que vem depois.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   }
+  },
+  {
+   "id": "a3_sem_ficha-a01-A3-AtilaIamarino-frango",
+   "arq": "A3",
+   "criador": "AtilaIamarino",
+   "tema_id": "frango",
+   "tema": "Dicas para grelhar frango em casa sem ressecar",
+   "condicao": "a3_sem_ficha",
+   "amostra": 1,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 106.8,
+   "chamadas": 8,
+   "tokens_prompt": 21264,
+   "tokens_saida": 14865,
+   "custo_usd": 0.007951,
+   "provedores": {
+    "DeepInfra": 8
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 8
+   },
+   "stage": "done",
+   "rastro": {
+    "supervisao": {
+     "chamadas": 4,
+     "maior_contexto_tokens": 523,
+     "saida_tokens": 9925,
+     "ferramentas": {},
+     "entregou_chars": 106
+    },
+    "criadores": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 399,
+     "saida_tokens": 304,
+     "ferramentas": {
+      "list_available_creators": 1
+     },
+     "entregou_chars": 266
+    },
+    "hooks": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 7355,
+     "saida_tokens": 1114,
+     "ferramentas": {},
+     "entregou_chars": 1586
+    },
+    "roteiro": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 11171,
+     "saida_tokens": 3522,
+     "ferramentas": {},
+     "entregou_chars": 1969
+    }
+   },
+   "roteiro": "Selar o frango pra \"prender os sucos\" não prende suco nenhum — e é por isso que seu frango vive ressecando.\n\nE a explicação é mais simples do que parece. Selar serve pra gerar sabor, só isso. Aquela crosta dourada é a reação de Maillard, que acontece acima de uns 140 graus, quando aminoácidos e açúcares se encontram. Suco ela não prende, porque a carne não tem poro que fecha. Pelo contrário: selar perde água. Aquele chiado na frigideira é água saindo.\n\nEntão por que o peito de frango resseca tanto? Porque ele é um músculo muito magro, com pouquíssima gordura no meio. Quando você aquece, as proteínas se contraem e empurram a água pra fora. Na grelha, um peito chega a perder quase 30% do peso. E cerca de 70% da água que ele tinha vai embora.\n\nO que segura essa água de verdade é o sal. Ele desnatura as proteínas, e as cadeias desenroladas formam uma rede que prende a água ali dentro. É por isso que a salmoura funciona. Só que você não precisa de água nenhuma pra isso. A salga a seco, aquela de passar sal e deixar na geladeira, faz o mesmo efeito, e ainda deixa a superfície seca — e superfície seca doura muito melhor.\n\nA conta é simples: 7,5 a 10 gramas de sal por quilo de frango. Menos de 1% do peso. Pesa, porque colher engana.\n\nNa hora de grelhar, esquece a ideia de que 74 graus é o único número que importa. Segurança é temperatura vezes tempo. Manter o frango a 63 graus por uns 9 minutos mata a salmonela do mesmo jeito que 74 graus num instante. Por isso um termômetro de carne resolve mais que qualquer receita. E tira uns graus antes de chegar no ponto, porque a temperatura continua subindo depois que a carne sai do fogo.\n\nE não lava esse frango na pia, porque isso só espalha bactéria pela cozinha inteira. Quem mata é o cozimento.\n\nSe você não tem termômetro, tudo bem. Fogo médio, espessura igual, não fura a carne com garfo e descansa 5 minutos.\n\nPorque o frango não resseca porque faltou selar. Ele resseca porque a gente cozinha demais.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   }
+  },
+  {
+   "id": "a3_sem_ficha-a01-A3-Nerdologia-frango",
+   "arq": "A3",
+   "criador": "Nerdologia",
+   "tema_id": "frango",
+   "tema": "Dicas para grelhar frango em casa sem ressecar",
+   "condicao": "a3_sem_ficha",
+   "amostra": 1,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 149.7,
+   "chamadas": 11,
+   "tokens_prompt": 32231,
+   "tokens_saida": 20356,
+   "custo_usd": 0.010246,
+   "provedores": {
+    "DeepInfra": 11
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 11
+   },
+   "stage": "done",
+   "rastro": {
+    "supervisao": {
+     "chamadas": 6,
+     "maior_contexto_tokens": 532,
+     "saida_tokens": 10376,
+     "ferramentas": {},
+     "entregou_chars": 82
+    },
+    "criadores": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 399,
+     "saida_tokens": 132,
+     "ferramentas": {
+      "list_available_creators": 1
+     },
+     "entregou_chars": 281
+    },
+    "hooks": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 7353,
+     "saida_tokens": 1038,
+     "ferramentas": {},
+     "entregou_chars": 1946
+    },
+    "roteiro": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 10558,
+     "saida_tokens": 8810,
+     "ferramentas": {},
+     "entregou_chars": 1605
+    }
+   },
+   "roteiro": "Você já grelhou um peito de frango que parecia perfeito e, cinco minutos depois, ele virou uma sola de sapato? A culpa não é sua — é da física.\n\nO peito de frango é um músculo magro, com pouca gordura intramuscular. Quando o calor chega, as proteínas da carne se contraem e expulsam a água que estava dentro das fibras. Quanto maior a temperatura final e maior o tempo na grelha, mais água sai e mais firme fica a carne. O fator de cocção do peito grelhado é de cerca de 0,72: cada quilo cru vira 720 gramas. Ou seja, quase 30% do peso se perde, principalmente como água.\n\nA margem entre seguro e ressecado é estreita. O USDA recomenda 74 °C no centro, mas segurança é uma combinação de tempo e temperatura. A 63 °C, o frango precisa de cerca de 8 minutos e meio para pasteurizar. A 66 °C, menos de 3 minutos. A 71 °C, 15 segundos. Por isso, tirar a carne do fogo alguns graus antes e deixar descansar funciona: o calor residual continua cozinhando e a temperatura interna sobe de 3 a 6 °C.\n\nO sal é o único ingrediente que realmente penetra e ajuda a reter água. Ele desnatura parcialmente as proteínas e forma uma rede que prende as moléculas de água. A salga a seco com 0,75% do peso da carne, cerca de 7,5 gramas de sal por quilo, é o método mais reprodutível. A marinada comum fica na superfície e não deixa o centro suculento.\n\nNa prática: uniformize a espessura do peito, seque bem a superfície, use fogo médio-alto e não fure a carne. Meça a temperatura com um termômetro. Retire alguns graus antes do alvo e deixe descansar cinco minutos. A física explica o erro, e a técnica corrige o resultado.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   }
+  },
+  {
+   "id": "a3_sem_ficha-a01-A3-VoceSabia-frango",
+   "arq": "A3",
+   "criador": "VoceSabia",
+   "tema_id": "frango",
+   "tema": "Dicas para grelhar frango em casa sem ressecar",
+   "condicao": "a3_sem_ficha",
+   "amostra": 1,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 44.2,
+   "chamadas": 8,
+   "tokens_prompt": 20781,
+   "tokens_saida": 5620,
+   "custo_usd": 0.004001,
+   "provedores": {
+    "DeepInfra": 8
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 8
+   },
+   "stage": "done",
+   "rastro": {
+    "supervisao": {
+     "chamadas": 4,
+     "maior_contexto_tokens": 523,
+     "saida_tokens": 1305,
+     "ferramentas": {},
+     "entregou_chars": 105
+    },
+    "criadores": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 399,
+     "saida_tokens": 137,
+     "ferramentas": {
+      "list_available_creators": 1
+     },
+     "entregou_chars": 315
+    },
+    "hooks": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 7354,
+     "saida_tokens": 2399,
+     "ferramentas": {},
+     "entregou_chars": 1680
+    },
+    "roteiro": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 10690,
+     "saida_tokens": 1779,
+     "ferramentas": {},
+     "entregou_chars": 1300
+    }
+   },
+   "roteiro": "Você sabia que o maior erro que resseca o frango grelhado é tirar ele da geladeira e jogar direto na grelha?\n\nPois é, galera. Quando você pega o frango gelado e joga direto na grelha, ele abaixa a temperatura da grelha e começa a cozinhar por fora enquanto o meio ainda está frio. E aí a superfície queima antes do meio ficar pronto.\n\nE tem mais. O peito de frango é um músculo muito magro, com pouca gordura. Quando ele aquece demais, as proteínas se contraem e expulsam a água que tem dentro. E olha que essa água já é pouca. Cerca de 28% do peso do peito vai embora na hora de grelhar.\n\nSó que dá pra resolver isso de um jeito bem simples. Tire o frango da geladeira uns 10 minutos antes. Seque ele com papel-toalha, porque superfície molhada cozinha no vapor em vez de dourar. E tempere com sal, de preferência 0,75% do peso da carne, que dá mais ou menos 7,5 gramas de sal por quilo.\n\nNa grelha, fogo médio-alto, de 5 a 7 minutos por lado. E não fica furando o frango com garfo pra virar, porque isso libera o suco. Use uma pinça.\n\nO ponto certo é 74 graus no centro, medido com termômetro. Depois de tirar da grelha, deixa descansar 5 minutos antes de cortar, porque a temperatura ainda sobe um pouquinho ali fora do fogo.\n\nOu seja, o frango suculento começa bem antes de você acender a grelha.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   }
+  },
+  {
+   "id": "a3_sem_ficha-a01-A3-PauloJubilut-frango",
+   "arq": "A3",
+   "criador": "PauloJubilut",
+   "tema_id": "frango",
+   "tema": "Dicas para grelhar frango em casa sem ressecar",
+   "condicao": "a3_sem_ficha",
+   "amostra": 1,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 110.0,
+   "chamadas": 11,
+   "tokens_prompt": 39765,
+   "tokens_saida": 14738,
+   "custo_usd": 0.008437,
+   "provedores": {
+    "DeepInfra": 11
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 11
+   },
+   "stage": "done",
+   "rastro": {
+    "supervisao": {
+     "chamadas": 6,
+     "maior_contexto_tokens": 535,
+     "saida_tokens": 4559,
+     "ferramentas": {},
+     "entregou_chars": 156
+    },
+    "criadores": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 399,
+     "saida_tokens": 174,
+     "ferramentas": {
+      "list_available_creators": 1
+     },
+     "entregou_chars": 326
+    },
+    "hooks": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 7355,
+     "saida_tokens": 1517,
+     "ferramentas": {},
+     "entregou_chars": 1832
+    },
+    "roteiro": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 14317,
+     "saida_tokens": 8488,
+     "ferramentas": {},
+     "entregou_chars": 1749
+    }
+   },
+   "roteiro": "Você tá ressecando o frango não porque grelha mal, mas porque a proteína dele se contrai e espreme a água pra fora — e eu vou te mostrar como driblar isso. O peito de frango é um músculo magro, com pouca gordura intramuscular. Quando ele encosta na grelha quente, as proteínas se enrolam e se contraem. Essa contração aperta as fibras como uma mão fechando e expulsa a água que devia ficar dentro. Por isso o peito tem uma margem estreita entre seguro e ressecado. A literatura mostra que o peito grelhado perde cerca de 28% do peso, e boa parte disso é água. Então não adianta só grelhar mais rápido. Você precisa atacar três frentes.\n\nPrimeira: salgar antes. O sal desnatura parcialmente as proteínas e forma uma matriz que segura água. Use salga a seco com 0,75% a 1% do peso da carne. Num quilo de frango, isso dá 7,5 a 10 gramas de sal. Pesar é melhor que chutar na colher. Segunda: uniformizar a espessura. Bata o peito até cerca de 2 centímetros. Peça fina demais resseca antes de dourar. Terceira: controlar o calor. Seque bem a superfície com papel-toalha, tire da geladeira uns 10 minutos antes e use fogo médio-alto. Cinco a sete minutos por lado costuma bastar. Não fure com garfo e não fique virando. Isso solta suco e impede a crosta.\n\nO termômetro é seu melhor amigo. O alvo seguro é 74 °C no centro da parte mais espessa. Se você tem termômetro confiável e descansa direito, dá para tirar alguns graus antes, porque o calor residual ainda sobe de 3 a 6 °C. Mas sem controle, fique nos 74 °C. Depois descanse 5 minutos antes de cortar. E lembre: coxa e sobrecoxa pedem 77 a 79 °C, porque têm mais colágeno. O segredo está em impedir que a proteína esprema a água antes de você servir. E isso não é só culinária não, é também biologia.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   }
+  },
+  {
+   "id": "a3_sem_ficha-a01-A3-AtilaIamarino-horario_verao",
+   "arq": "A3",
+   "criador": "AtilaIamarino",
+   "tema_id": "horario_verao",
+   "tema": "A origem do horário de verão no Brasil",
+   "condicao": "a3_sem_ficha",
+   "amostra": 1,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 52.7,
+   "chamadas": 8,
+   "tokens_prompt": 17205,
+   "tokens_saida": 6879,
+   "custo_usd": 0.004307,
+   "provedores": {
+    "DeepInfra": 8
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 8
+   },
+   "stage": "done",
+   "rastro": {
+    "supervisao": {
+     "chamadas": 4,
+     "maior_contexto_tokens": 514,
+     "saida_tokens": 1453,
+     "ferramentas": {},
+     "entregou_chars": 127
+    },
+    "criadores": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 411,
+     "saida_tokens": 145,
+     "ferramentas": {
+      "list_available_creators": 1
+     },
+     "entregou_chars": 273
+    },
+    "hooks": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 5333,
+     "saida_tokens": 1967,
+     "ferramentas": {},
+     "entregou_chars": 1538
+    },
+    "roteiro": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 9148,
+     "saida_tokens": 3314,
+     "ferramentas": {},
+     "entregou_chars": 1708
+    }
+   },
+   "roteiro": "O horário de verão não foi inventado no Brasil, mas foi aqui que ele virou uma bagunça de decretos.\n\nA ideia é bem mais velha. Em 1784, Benjamin Franklin publicou uma carta em Paris calculando quanto a cidade economizaria se todo mundo acordasse mais cedo. Só que era sátira: ele propunha taxar janelas fechadas e disparar canhões ao nascer do sol. A proposta de verdade veio em 1895, com o neozelandês George Hudson, e em 1907, com o inglês William Willett. Quem adotou primeiro foram a Alemanha e a Áustria-Hungria, em 1916, no meio da Primeira Guerra, pra economizar carvão.\n\nAqui, a medida chegou em 1931, pelo Decreto 20.466, assinado por Getúlio Vargas. O texto tem três justificativas curtas e fala em \"economia da luz artificial\". Naquela época, eletricidade era rara e cara, e a iluminação pesava de verdade na conta.\n\nSó que a gente não conseguiu manter uma regra. Teve horário de verão em quatro blocos: 1931 a 1933, 1949 a 1953, 1963 a 1968 e 1985 a 2019. Em 1963, por causa de uma estiagem, a medida começou só no Sudeste e depois virou nacional. Em 2000, o governo tentou incluir o Nordeste inteiro, mas estados entraram na Justiça e o recuo veio em menos de duas semanas. Só a Bahia ficou. Em 2008, um decreto finalmente fixou uma regra previsível. E em 2019, o Decreto 9.772 acabou com tudo.\n\nPor que acabou? Porque a conta mudou. Com o ar-condicionado, o pico de consumo saiu do começo da noite e foi pro meio da tarde, justamente onde o horário de verão não mexe. As lâmpadas de LED também reduziram o peso da iluminação. A economia estimada caiu de 4% a 5% pra algo entre 0,5% e 0,7%.\n\nOu seja, a medida nasceu pra resolver um problema de 1931 e foi extinta quando o problema já era outro.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   }
+  },
+  {
+   "id": "a3_sem_ficha-a01-A3-DrauzioVarella-horario_verao",
+   "arq": "A3",
+   "criador": "DrauzioVarella",
+   "tema_id": "horario_verao",
+   "tema": "A origem do horário de verão no Brasil",
+   "condicao": "a3_sem_ficha",
+   "amostra": 1,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 72.7,
+   "chamadas": 11,
+   "tokens_prompt": 32625,
+   "tokens_saida": 9282,
+   "custo_usd": 0.005772,
+   "provedores": {
+    "DeepInfra": 11
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 11
+   },
+   "stage": "done",
+   "rastro": {
+    "supervisao": {
+     "chamadas": 6,
+     "maior_contexto_tokens": 510,
+     "saida_tokens": 4111,
+     "ferramentas": {},
+     "entregou_chars": 147
+    },
+    "criadores": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 399,
+     "saida_tokens": 151,
+     "ferramentas": {
+      "list_available_creators": 1
+     },
+     "entregou_chars": 326
+    },
+    "hooks": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 5333,
+     "saida_tokens": 1207,
+     "ferramentas": {},
+     "entregou_chars": 1439
+    },
+    "roteiro": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 11812,
+     "saida_tokens": 3813,
+     "ferramentas": {},
+     "entregou_chars": 1665
+    }
+   },
+   "roteiro": "Você sabia que o horário de verão brasileiro não foi ideia de nenhum brasileiro? A medida nasceu em 1931, mas foi importada. O Decreto nº 20.466, de 1º de outubro de 1931, assinado por Getúlio Vargas, determinou o adiantamento dos relógios em uma hora entre 3 de outubro de 1931 e 31 de março de 1932. A justificativa era economizar luz artificial no fim da tarde, quando o consumo de energia aumentava.\n\nA ideia já circulava lá fora. Em 1784, Benjamin Franklin publicou uma carta satírica em Paris, propondo que os parisienses acordassem mais cedo para economizar velas. Não era uma proposta séria de mudança de horário. Depois, em 1895, o neozelandês George Hudson propôs formalmente o deslocamento dos relógios. Em 1907, o inglês William Willett defendeu a medida no parlamento britânico. A Alemanha e a Áustria-Hungria adotaram o horário de verão em 1916, durante a Primeira Guerra Mundial, para poupar carvão.\n\nNo Brasil, o que chama atenção é a intermitência. O país teve horário de verão em quatro blocos: 1931 a 1933, 1949 a 1953, 1963 a 1968 e 1985 a 2019. A medida só virou rotina anual em 1985. Em 2019, o Decreto nº 9.772 encerrou a hora de verão.\n\nOs estudos mais recentes mostraram economia pequena, entre 0,5% e 0,7% na demanda de ponta. Com o ar-condicionado, o pico de consumo mudou para o meio da tarde, faixa que o horário de verão não consegue deslocar. A lâmpada LED também reduziu o peso da iluminação. Por isso, o governo decidiu não retomar a medida.\n\nFica a reflexão: antes de defender ou criticar o horário de verão, é bom conhecer a história. Ela ajuda a entender por que uma ideia nascida em outro contexto pode fazer menos sentido hoje.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   }
+  },
+  {
+   "id": "a3_sem_ficha-a01-A3-CienciaTodoDia-horario_verao",
+   "arq": "A3",
+   "criador": "CienciaTodoDia",
+   "tema_id": "horario_verao",
+   "tema": "A origem do horário de verão no Brasil",
+   "condicao": "a3_sem_ficha",
+   "amostra": 1,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 103.6,
+   "chamadas": 11,
+   "tokens_prompt": 30077,
+   "tokens_saida": 14589,
+   "custo_usd": 0.00853,
+   "provedores": {
+    "DeepInfra": 11
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 11
+   },
+   "stage": "done",
+   "rastro": {
+    "supervisao": {
+     "chamadas": 6,
+     "maior_contexto_tokens": 527,
+     "saida_tokens": 3522,
+     "ferramentas": {},
+     "entregou_chars": 147
+    },
+    "criadores": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 399,
+     "saida_tokens": 224,
+     "ferramentas": {
+      "list_available_creators": 1
+     },
+     "entregou_chars": 262
+    },
+    "hooks": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 5333,
+     "saida_tokens": 1988,
+     "ferramentas": {},
+     "entregou_chars": 1522
+    },
+    "roteiro": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 10504,
+     "saida_tokens": 8855,
+     "ferramentas": {},
+     "entregou_chars": 2007
+    }
+   },
+   "roteiro": "Você provavelmente acha que o horário de verão foi invenção de político brasileiro pra economizar energia — mas a origem dele é uma piada de 1784.\n\nCalma que essa história só melhora. Naquele ano, Benjamin Franklin estava em Paris e publicou uma carta satírica no Journal de Paris. Ele calculou que a cidade poderia economizar 64 milhões de libras de cera e sebo se os parisienses acordassem mais cedo. As soluções eram absurdas: taxar janelas com venezianas fechadas, racionar velas, disparar canhões ao nascer do sol. Ou seja, Franklin estava brincando. Não era uma proposta técnica de mudar os relógios.\n\nA ideia de verdade só veio depois. Em 1895, o neozelandês George Hudson propôs formalmente o deslocamento dos relógios. Em 1907, o inglês William Willett defendeu a medida no parlamento britânico. E em 1916, durante a Primeira Guerra Mundial, Alemanha e Áustria-Hungria adotaram o horário de verão em escala nacional para poupar carvão.\n\nNo Brasil, a coisa chegou em 1931. O Decreto nº 20.466, assinado por Getúlio Vargas, criou o horário de verão de 3 de outubro de 1931 a 31 de março de 1932. O texto falava em economia da luz artificial e em benefício ao erário público. E eu não tô nem brincando: a justificativa era curta e genérica.\n\nO que marca a história brasileira é a intermitência. Teve horário de verão em 1931–1933, 1949–1953, 1963–1968 e 1985–2019. Em 1985, ele voltou por causa dos reservatórios baixos das hidrelétricas e virou rotina anual por 34 anos. Só que o mundo mudou. O ar-condicionado deslocou o pico de consumo para o meio da tarde. As lâmpadas de LED e equipamentos eficientes reduziram o peso da iluminação. A economia esperada caiu de 4%–5% na ponta para algo entre 0,5% e 0,7%. E em 2019, o Decreto nº 9.772 encerrou a medida.\n\nEntão, da próxima vez que alguém falar que o horário de verão é invenção de político brasileiro, lembra: a origem é uma sátira de 1784. [trecho de fala omitido].",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 1
+   }
+  },
+  {
+   "id": "a3_sem_ficha-a01-A3-Nerdologia-horario_verao",
+   "arq": "A3",
+   "criador": "Nerdologia",
+   "tema_id": "horario_verao",
+   "tema": "A origem do horário de verão no Brasil",
+   "condicao": "a3_sem_ficha",
+   "amostra": 1,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 126.6,
+   "chamadas": 11,
+   "tokens_prompt": 26111,
+   "tokens_saida": 18325,
+   "custo_usd": 0.009075,
+   "provedores": {
+    "DeepInfra": 11
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 11
+   },
+   "stage": "done",
+   "rastro": {
+    "supervisao": {
+     "chamadas": 6,
+     "maior_contexto_tokens": 522,
+     "saida_tokens": 5011,
+     "ferramentas": {},
+     "entregou_chars": 144
+    },
+    "criadores": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 399,
+     "saida_tokens": 173,
+     "ferramentas": {
+      "list_available_creators": 1
+     },
+     "entregou_chars": 262
+    },
+    "hooks": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 5331,
+     "saida_tokens": 3271,
+     "ferramentas": {},
+     "entregou_chars": 1840
+    },
+    "roteiro": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 8533,
+     "saida_tokens": 9870,
+     "ferramentas": {},
+     "entregou_chars": 2013
+    }
+   },
+   "roteiro": "E aí, nerds, você já parou para pensar por que o Brasil adiantou os relógios por quase 90 anos e depois simplesmente parou?\n\nO horário de verão brasileiro começou em 1931, mas não como invenção nacional. Foi a importação de uma ideia que já circulava na Europa e na América do Norte desde a Primeira Guerra Mundial, quando Alemanha e Áustria-Hungria adiantaram os relógios para poupar carvão. A lógica era simples: esticar a luz natural da tarde até o fim do expediente e reduzir o acionamento da iluminação artificial no horário de ponta. No Brasil, a medida veio pelo Decreto 20.466, de 1º de outubro de 1931, assinado por Getúlio Vargas, com três justificativas curtas: economia para o erário público, uma prática já universal e a simples tarefa de avançar os ponteiros.\n\nO que marca a história brasileira é a intermitência. Foram quatro blocos: 1931 a 1933, 1949 a 1953, 1963 a 1968 e 1985 a 2019. Em 1963, a estiagem que derrubava a geração hidrelétrica fez o governo criar a Hora Especial só no Sudeste. Em 1985, com os reservatórios baixos, a medida voltou e virou rotina anual por 34 anos seguidos. Em 2000, o Nordeste entrou por menos de duas semanas e saiu depois de liminares e pressão de governadores.\n\nSó que a conta mudou. Com o ar-condicionado, o pico de consumo saiu do início da noite e foi para o meio da tarde, faixa que o horário de verão não desloca. Lâmpadas LED e equipamentos mais eficientes reduziram o peso da iluminação. Estudos do Ministério de Minas e Energia com o ONS apontaram economia perto de 0,5% a 0,7%, e o Decreto 9.772, de 25 de abril de 2019, encerrou a medida.\n\nEm 2024, um estudo do ONS estimou redução de até 2,9% da demanda máxima no Sul, Sudeste e Centro-Oeste, com até R$ 400 milhões de benefício em cinco meses. O governo decidiu não retomar, e repetiu a decisão em 2025. Para o ministério, o horário de verão não é medida estrutural. Enquanto isso, cronobiologistas lembram que mexer no relógio biológico tem custo, e a discussão segue mais política do que técnica.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   }
+  },
+  {
+   "id": "a3_sem_ficha-a01-A3-VoceSabia-horario_verao",
+   "arq": "A3",
+   "criador": "VoceSabia",
+   "tema_id": "horario_verao",
+   "tema": "A origem do horário de verão no Brasil",
+   "condicao": "a3_sem_ficha",
+   "amostra": 1,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 40.9,
+   "chamadas": 8,
+   "tokens_prompt": 16698,
+   "tokens_saida": 5625,
+   "custo_usd": 0.003692,
+   "provedores": {
+    "DeepInfra": 8
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 8
+   },
+   "stage": "done",
+   "rastro": {
+    "supervisao": {
+     "chamadas": 4,
+     "maior_contexto_tokens": 510,
+     "saida_tokens": 1128,
+     "ferramentas": {},
+     "entregou_chars": 107
+    },
+    "criadores": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 399,
+     "saida_tokens": 205,
+     "ferramentas": {
+      "list_available_creators": 1
+     },
+     "entregou_chars": 338
+    },
+    "hooks": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 5332,
+     "saida_tokens": 1711,
+     "ferramentas": {},
+     "entregou_chars": 1333
+    },
+    "roteiro": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 8663,
+     "saida_tokens": 2581,
+     "ferramentas": {},
+     "entregou_chars": 1767
+    }
+   },
+   "roteiro": "Você sabia que o horário de verão no Brasil começou em 1931 por causa de uma conta de luz?\n\nEm 1º de outubro de 1931, o Getúlio Vargas assinou o Decreto nº 20.466, que adiantou os relógios de todo o país em uma hora. E o motivo era bem simples, né? Economizar luz. Naquela época, a eletricidade era rara e cara, e a iluminação artificial pesava bastante no bolso. No próprio decreto, o Vargas falou que a medida traria \"grande proveito para o erário público\" e uma \"natural economia da luz artificial\". A primeira temporada durou de 3 de outubro de 1931 até 31 de março de 1932.\n\nSó que essa ideia, galera, não nasceu aqui. Ela já circulava lá fora havia décadas. A Alemanha e a Áustria-Hungria foram os primeiros países a adotar o horário de verão em 1916, durante a Primeira Guerra Mundial, pra economizar carvão. E o Brasil só foi importar essa ideia 15 anos depois.\n\nE aí vem a parte curiosa. O horário de verão no Brasil nunca foi uma rotina certa. Ele apareceu e sumiu várias vezes. Ficou de 1931 a 1933, voltou entre 1949 e 1953, depois entre 1963 e 1968. Só a partir de 1985, quando os reservatórios das hidrelétricas estavam baixos, é que a medida virou rotina anual. E durou 34 anos seguidos.\n\nMas aí a conta mudou. Com a popularização do ar-condicionado, o pico de consumo saiu do início da noite e foi pro meio da tarde, justamente o horário que o horário de verão não consegue mexer. As lâmpadas de LED também reduziram o peso da iluminação. A economia, que já foi de 4% a 5%, caiu pra algo entre 0,5% e 0,7%. Em 2019, o governo extinguiu a medida de vez, com o Decreto nº 9.772. E uma pesquisa da época mostrou que 53% dos brasileiros eram a favor do fim.\n\nE aí, você sente falta do horário de verão ou prefere que ele fique longe? Comenta aqui embaixo.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   }
+  },
+  {
+   "id": "a3_sem_ficha-a01-A3-CienciaTodoDia-lentilha",
+   "arq": "A3",
+   "criador": "CienciaTodoDia",
+   "tema_id": "lentilha",
+   "tema": "O costume de comer lentilha no Ano Novo",
+   "condicao": "a3_sem_ficha",
+   "amostra": 1,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 41.6,
+   "chamadas": 8,
+   "tokens_prompt": 17688,
+   "tokens_saida": 5128,
+   "custo_usd": 0.004352,
+   "provedores": {
+    "DeepInfra": 8
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 8
+   },
+   "stage": "done",
+   "rastro": {
+    "supervisao": {
+     "chamadas": 4,
+     "maior_contexto_tokens": 512,
+     "saida_tokens": 1585,
+     "ferramentas": {},
+     "entregou_chars": 109
+    },
+    "criadores": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 410,
+     "saida_tokens": 132,
+     "ferramentas": {
+      "list_available_creators": 1
+     },
+     "entregou_chars": 277
+    },
+    "hooks": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 4930,
+     "saida_tokens": 1092,
+     "ferramentas": {},
+     "entregou_chars": 1365
+    },
+    "roteiro": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 10039,
+     "saida_tokens": 2319,
+     "ferramentas": {},
+     "entregou_chars": 2439
+    }
+   },
+   "roteiro": "Você come lentilha no Ano Novo achando que é tradição romana — mas ninguém tem prova nenhuma disso. E calma, porque essa história é melhor do que parece.\n\nA versão que todo mundo repete é essa: os romanos celebravam o Ano-Novo em 1º de março e presenteavam os amigos com uma scarsella, uma bolsinha de couro cheia de lentilha crua. A ideia era que os grãos virassem dinheiro ao longo do ano. Só que essa história é repetida em dezenas de sites italianos e brasileiros, e praticamente nenhum deles mostra um documento da época. Pelo menos uma fonte, citando o jornal italiano Il Post, avisa: isso é tradição oral. Ninguém achou o registro romano que prova a cena da bolsinha.\n\nO que a gente tem de concreto é bem menos cinematográfico. A lentilha é pequena, redonda e achatada. Ela lembra uma moeda. E se você jogar lentilha seca numa panela, o barulho lembra o som de moedas caindo dentro de um saquinho. E é basicamente isso. A associação vem do formato e do som. Não de um ritual documentado.\n\nNa Itália, o costume aparece junto com o cotechino e o zampone, dois embutidos de porco. E a lógica é até bonita: a lentilha representa o dinheiro, e o porco representa a poupança da família camponesa, porque era o animal do qual não se desperdiçava nada. Daí o ditado que você provavelmente já ouviu: lenticchie a capod'anno, franchi tutto l'anno. Lentilha no Ano-Novo, dinheiro o ano todo.\n\nE tem ainda a versão bíblica, que é a que mais circula por aqui. Em Gênesis, Esaú vende a primogenitura para Jacó em troca de um ensopado de lentilhas. Só que no texto quem fica com a primogenitura é Jacó. E o simbolismo clássico da lentilha no judaísmo é o de alimento de luto, porque o grão redondo lembra o ciclo da vida e da morte. Ou seja, o oposto de prosperidade. Usar Gênesis como origem da superstição da sorte é uma leitura bem seletiva.\n\nO costume também existe na Hungria, onde a lentilha vira um ensopado cremoso, o lencsefőzelék, pelo mesmo motivo de sempre: o formato de moeda. E no Brasil a tradição tem efeito mensurável. Em dezembro, as vendas de lentilha no varejo chegam a ser cerca de 300% maiores do que num mês comum. Boa parte da população só come lentilha nessa época do ano.\n\nEntão come a sua lentilha tranquilo. Só não sai por aí contando que a tradição é romana, porque isso ninguém provou até hoje. E aí, qual é a superstição de Ano-Novo que você cumpre sem saber direito de onde veio? Conta pra mim aqui nos comentários.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   }
+  },
+  {
+   "id": "a3_sem_ficha-a01-A3-PauloJubilut-horario_verao",
+   "arq": "A3",
+   "criador": "PauloJubilut",
+   "tema_id": "horario_verao",
+   "tema": "A origem do horário de verão no Brasil",
+   "condicao": "a3_sem_ficha",
+   "amostra": 1,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 112.9,
+   "chamadas": 11,
+   "tokens_prompt": 33635,
+   "tokens_saida": 16140,
+   "custo_usd": 0.008707,
+   "provedores": {
+    "DeepInfra": 11
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 11
+   },
+   "stage": "done",
+   "rastro": {
+    "supervisao": {
+     "chamadas": 6,
+     "maior_contexto_tokens": 523,
+     "saida_tokens": 8980,
+     "ferramentas": {},
+     "entregou_chars": 95
+    },
+    "criadores": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 399,
+     "saida_tokens": 181,
+     "ferramentas": {
+      "list_available_creators": 1
+     },
+     "entregou_chars": 372
+    },
+    "hooks": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 5333,
+     "saida_tokens": 1227,
+     "ferramentas": {},
+     "entregou_chars": 1291
+    },
+    "roteiro": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 12291,
+     "saida_tokens": 5752,
+     "ferramentas": {},
+     "entregou_chars": 2139
+    }
+   },
+   "roteiro": "Cara, o horário de verão brasileiro não foi inventado aqui — e a história por trás disso é muito mais estranha do que você imagina.\n\nA ideia começou com uma piada. Em 1784, Benjamin Franklin escreveu uma carta em Paris calculando quanto a cidade economizaria se todo mundo acordasse mais cedo. Só que era sátira. Ele sugeriu taxar janelas fechadas e disparar canhões ao nascer do sol. Ninguém levou a sério.\n\nA coisa só virou proposta de verdade mais de cem anos depois. Em 1895, um neozelandês defendeu mexer nos relógios. Em 1907, um inglês levou o assunto pro parlamento britânico. E em 1916, a Alemanha e a Áustria-Hungria foram os primeiros países a adotar a medida, no meio da Primeira Guerra, pra economizar carvão.\n\nO Brasil só entrou nessa em 1931. Getúlio Vargas assinou o decreto em outubro daquele ano, e a justificativa era curta: economizar luz artificial. Só que o Brasil não fez como os outros. O país ligou e desligou o horário de verão quatro vezes. Teve em 1931, sumiu, voltou em 1949, sumiu de novo, voltou em 1963, e ficou fora por 17 anos até 1985. Só a partir dali virou rotina, e mesmo assim com regra mudando quase todo ano.\n\nE aí tem um detalhe que quase ninguém lembra. Em 2000, o governo tentou colocar o Nordeste inteiro dentro do horário de verão. Durou menos de duas semanas. Ceará e Pernambuco conseguiram liminar na Justiça, os governadores pressionaram, e o governo recuou.\n\nSó que o que matou a medida não foi briga política. Foi o ar-condicionado. Antes, o pico de consumo acontecia no início da noite, quando todo mundo acendia a luz. Hoje ele acontece no meio da tarde, com o sol ainda alto. Mexer no relógio não resolve isso. Junta com a lâmpada de LED, que gasta muito menos, e a economia virou quase nada. Em 2019, o decreto que acabou com o horário de verão encerrou 34 anos seguidos de mudança no relógio.\n\nO curioso é que a conta nunca fechou de verdade. Em 2024, um estudo do ONS estimou que a medida poderia reduzir a demanda em até 2,9% no Sul, Sudeste e Centro-Oeste. Mesmo assim, o governo decidiu não voltar. E não volta em 2025 nem em 2026.\n\nIsso não é só história não, é também biologia.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   }
+  },
+  {
+   "id": "a3_sem_ficha-a01-A3-ManualDoMundo-horario_verao",
+   "arq": "A3",
+   "criador": "ManualDoMundo",
+   "tema_id": "horario_verao",
+   "tema": "A origem do horário de verão no Brasil",
+   "condicao": "a3_sem_ficha",
+   "amostra": 1,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 96.6,
+   "chamadas": 11,
+   "tokens_prompt": 29653,
+   "tokens_saida": 13354,
+   "custo_usd": 0.007257,
+   "provedores": {
+    "DeepInfra": 11
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 11
+   },
+   "stage": "done",
+   "rastro": {
+    "supervisao": {
+     "chamadas": 6,
+     "maior_contexto_tokens": 512,
+     "saida_tokens": 5973,
+     "ferramentas": {},
+     "entregou_chars": 145
+    },
+    "criadores": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 399,
+     "saida_tokens": 176,
+     "ferramentas": {
+      "list_available_creators": 1
+     },
+     "entregou_chars": 377
+    },
+    "hooks": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 5332,
+     "saida_tokens": 1358,
+     "ferramentas": {},
+     "entregou_chars": 1415
+    },
+    "roteiro": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 10323,
+     "saida_tokens": 5847,
+     "ferramentas": {},
+     "entregou_chars": 1960
+    }
+   },
+   "roteiro": "Você já parou pra pensar de onde veio essa ideia de mexer nos ponteiros do relógio?\n\nA primeira pessoa que falou disso foi o Benjamin Franklin, em 1784, morando em Paris. Só que ele escreveu uma carta satírica. Ele tava tirando sarro dos franceses, calculando quanta vela a cidade economizaria se todo mundo acordasse mais cedo. As soluções que ele propôs eram absurdas de propósito, tipo taxar quem fechasse as venezianas e disparar canhão ao nascer do sol. Então não era uma proposta de verdade.\n\nQuem propôs mesmo foi um neozelandês, o George Hudson, em 1895. Depois veio um inglês, o William Willett, em 1907. Mas quem colocou em prática foram a Alemanha e a Áustria-Hungria, em 1916, no meio da Primeira Guerra Mundial, pra economizar carvão.\n\nNo Brasil, isso chegou em 1931. O Getúlio Vargas assinou o Decreto 20.466, de 1º de outubro, e os relógios adiantaram uma hora de 3 de outubro de 1931 a 31 de março de 1932. O texto do decreto é curtinho, tem só três justificativas. A ideia era economizar luz artificial no fim da tarde.\n\nE aqui a história brasileira é engraçada. A gente não adotou direto. Foram quatro blocos, com pausas no meio. De 1931 a 1933, de 1949 a 1953, de 1963 a 1968 e de 1985 a 2019. Só a partir de 1985 é que virou rotina anual.\n\nEm 1963, o horário de verão começou só em São Paulo, Rio, Guanabara, Minas e Espírito Santo, por causa de uma estiagem que atrapalhou as hidrelétricas. Em 1985 ele voltou depois de 17 anos sem, porque os reservatórios estavam baixos.\n\nE aí, por que acabou? Porque a conta mudou. Com o ar-condicionado, o pico de consumo saiu do começo da noite e foi pro meio da tarde, que é justamente o horário que o horário de verão não consegue mexer. As lâmpadas de LED também gastam muito menos. A economia estimada caiu de uns 4% pra menos de 1%. Em 2019, o Decreto 9.772 acabou com a brincadeira.\n\nNo fim, a gente passou quase 90 anos mexendo nos ponteiros por causa de uma conta de luz que já não fecha mais.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   }
+  },
+  {
+   "id": "a3_sem_ficha-a01-A3-AtilaIamarino-lentilha",
+   "arq": "A3",
+   "criador": "AtilaIamarino",
+   "tema_id": "lentilha",
+   "tema": "O costume de comer lentilha no Ano Novo",
+   "condicao": "a3_sem_ficha",
+   "amostra": 1,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 52.3,
+   "chamadas": 8,
+   "tokens_prompt": 16390,
+   "tokens_saida": 6265,
+   "custo_usd": 0.003987,
+   "provedores": {
+    "DeepInfra": 8
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 8
+   },
+   "stage": "done",
+   "rastro": {
+    "supervisao": {
+     "chamadas": 4,
+     "maior_contexto_tokens": 515,
+     "saida_tokens": 1605,
+     "ferramentas": {},
+     "entregou_chars": 115
+    },
+    "criadores": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 399,
+     "saida_tokens": 177,
+     "ferramentas": {
+      "list_available_creators": 1
+     },
+     "entregou_chars": 225
+    },
+    "hooks": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 4930,
+     "saida_tokens": 1257,
+     "ferramentas": {},
+     "entregou_chars": 1288
+    },
+    "roteiro": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 8746,
+     "saida_tokens": 3226,
+     "ferramentas": {},
+     "entregou_chars": 1802
+    }
+   },
+   "roteiro": "Todo ano alguém te promete que comer lentilha vai atrair dinheiro — e a história que vêm junto quase nunca tem fonte.\n\nA versão mais repetida é bonita. O grão é pequeno, redondo, achatado, e lembra uma moeda. Comer lentilha na virada faria o ano inteiro render. No Brasil, o costume é quase sempre atribuído à imigração italiana, que trouxe junto o ditado: *lenticchie a capod'anno, franchi tutto l'anno*. Lentilha no Ano-Novo, dinheiro o ano todo. Na Itália, o prato vem com cotechino ou zampone, embutidos de porco que representavam a poupança da família camponesa. Até aí, tudo bem.\n\nO problema começa quando a história recua mais no tempo.\n\nMuita gente diz que o costume vem da Roma antiga, onde se presenteava os amigos com uma *scarsella*, uma bolsa de couro cheia de lentilhas cruas, torcendo para que os grãos virassem dinheiro. Só que essa versão não aparece em documento nenhum da época. É tradição oral, repetida de site em site, sem fonte primária.\n\nTem ainda a versão bíblica. Em Gênesis, Esaú vende a primogenitura para Jacó em troca de um ensopado de lentilhas. Só que, no texto, quem fica com a primogenitura é Jacó. Ninguém promete riqueza a Esaú. E mais: na tradição judaica, a lentilha é o alimento do luto. É o oposto de prosperidade.\n\nE não tem mecanismo nenhum por trás disso. Nenhuma fonte séria mostra lentilha virando dinheiro. O que existe é um ritual de esperança, repetido há gerações, cheio de variantes que ninguém sabe de onde vieram: doze grãos, sete grãos na carteira, uma colher embaixo do prato.\n\nO que a gente sabe é que isso mexe com o mercado. Em dezembro, as vendas de lentilha no Brasil disparam, segundo reportagens que nunca explicam muito bem de onde tiraram o número.\n\nA lentilha é gostosa, tem proteína, faz bem. O dinheiro, se ele vier, vem de outro lugar.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   }
+  },
+  {
+   "id": "a3_sem_ficha-a01-A3-DrauzioVarella-lentilha",
+   "arq": "A3",
+   "criador": "DrauzioVarella",
+   "tema_id": "lentilha",
+   "tema": "O costume de comer lentilha no Ano Novo",
+   "condicao": "a3_sem_ficha",
+   "amostra": 1,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 53.2,
+   "chamadas": 8,
+   "tokens_prompt": 18980,
+   "tokens_saida": 6377,
+   "custo_usd": 0.004397,
+   "provedores": {
+    "DeepInfra": 8
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 8
+   },
+   "stage": "done",
+   "rastro": {
+    "supervisao": {
+     "chamadas": 4,
+     "maior_contexto_tokens": 505,
+     "saida_tokens": 1423,
+     "ferramentas": {},
+     "entregou_chars": 105
+    },
+    "criadores": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 399,
+     "saida_tokens": 137,
+     "ferramentas": {
+      "list_available_creators": 1
+     },
+     "entregou_chars": 271
+    },
+    "hooks": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 4930,
+     "saida_tokens": 1108,
+     "ferramentas": {},
+     "entregou_chars": 1058
+    },
+    "roteiro": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 11356,
+     "saida_tokens": 3709,
+     "ferramentas": {},
+     "entregou_chars": 2405
+    }
+   },
+   "roteiro": "Comer lentilha no Ano Novo traz dinheiro? Bom, vamos conversar sobre isso.\n\nA ideia de que a lentilha atrai prosperidade é antiga e muito difundida. O grão é pequeno, redondo e achatado, e lembra uma moeda. Daí a associação com dinheiro. Na Itália, existe um ditado popular: lenticchie a capod'anno, franchi tutto l'anno. Lentilha no Ano-Novo, dinheiro o ano todo. Foi com os imigrantes italianos, no fim do século XIX e início do século XX, que esse costume chegou ao Brasil. Aqui, ele se espalhou e ganhou variações.\n\nMuita gente repete que a tradição vem da Roma antiga. Os romanos presenteavam os amigos com uma bolsa de couro cheia de lentilhas cruas, na esperança de que os grãos se transformassem em moedas. A história é bonita, mas é preciso cuidado. Essa versão é tradição oral, não está documentada em registros da época. O mesmo vale para a ligação com os Saturnalia, as festas romanas de dezembro. O festival existiu, mas a ponte com a lentilha de Ano Novo é uma inferência, não um fato comprovado.\n\nHá também quem diga que a origem está na Bíblia, no episódio de Esaú e Jacó. Esaú teria vendido a primogenitura por um prato de lentilhas. Mas atenção: no texto bíblico, quem recebe a primogenitura é Jacó, não Esaú. E, na tradição judaica, a lentilha é o alimento do luto, não da prosperidade. Usar esse episódio como origem da superstição é uma leitura posterior e seletiva.\n\nNa Itália, a lentilha é servida com cotechino ou zampone, embutidos de porco. O porco, para a família camponesa, era uma forma de poupança. A lentilha representava o dinheiro, e o porco, a fartura. É um prato simbólico, não um investimento.\n\nOs rituais variam muito. Comer doze grãos, guardar sete na carteira, colocar uma colher de lentilhas sob o prato, comer sentado em lugar alto. Não existe uma versão original. Muitas dessas variantes são invenções recentes, criadas e repetidas na internet.\n\nO que existe de concreto é o efeito no comércio. As vendas de lentilha no Brasil aumentam bastante em dezembro. Muita gente só consome o grão nessa época do ano. A tradição tem um efeito mensurável, mas concentrado.\n\nAgora, uma coisa é certa: não há nenhuma evidência de que comer lentilha produza efeito financeiro. Nenhum estudo, nenhum mecanismo. É folclore, um ritual de esperança. Comer lentilha no Ano Novo pode ser gostoso, pode reunir a família, pode até dar sorte. Mas não conte com ela para pagar as contas.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   }
+  },
+  {
+   "id": "a3_sem_ficha-a01-A3-ManualDoMundo-lentilha",
+   "arq": "A3",
+   "criador": "ManualDoMundo",
+   "tema_id": "lentilha",
+   "tema": "O costume de comer lentilha no Ano Novo",
+   "condicao": "a3_sem_ficha",
+   "amostra": 1,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 59.5,
+   "chamadas": 8,
+   "tokens_prompt": 17503,
+   "tokens_saida": 6975,
+   "custo_usd": 0.004441,
+   "provedores": {
+    "DeepInfra": 8
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 8
+   },
+   "stage": "done",
+   "rastro": {
+    "supervisao": {
+     "chamadas": 4,
+     "maior_contexto_tokens": 510,
+     "saida_tokens": 2189,
+     "ferramentas": {},
+     "entregou_chars": 143
+    },
+    "criadores": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 399,
+     "saida_tokens": 345,
+     "ferramentas": {
+      "list_available_creators": 1
+     },
+     "entregou_chars": 309
+    },
+    "hooks": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 4929,
+     "saida_tokens": 738,
+     "ferramentas": {},
+     "entregou_chars": 1179
+    },
+    "roteiro": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 9871,
+     "saida_tokens": 3703,
+     "ferramentas": {},
+     "entregou_chars": 2209
+    }
+   },
+   "roteiro": "Você sabia que a lentilha do Ano Novo é redonda e achatada de propósito pra parecer moeda?\n\nOlha só, quando a gente pega uma lentilha na mão, o que a gente tem ali é uma moedinha. Pequena, redonda, achatada. E é exatamente por isso que ela virou o prato da virada.\n\nA tradição vem da Itália. Lá eles dizem assim: lenticchie a capod'anno, franchi tutto l'anno. Lentilha no Ano Novo, dinheiro o ano todo. E foram os imigrantes italianos que trouxeram esse costume pro Brasil, no fim do século XIX e no começo do século XX.\n\nNa Itália, a lentilha não vai sozinha pra mesa. Ela vem acompanhada de cotechino ou zampone, que são embutidos de porco. E aí tem uma lógica muito boa nisso. A lentilha representa o dinheiro. E o porco era a poupança da família, porque era o animal do qual não se desperdiçava nada. Então o prato inteiro é um pedido de fartura.\n\nTem gente que diz que essa história é ainda mais antiga e vem lá da Roma antiga. Os romanos presenteavam os amigos com uma scarsella, uma bolsinha de couro cheia de lentilha crua, desejando que os grãos virassem dinheiro ao longo do ano. Só que essa versão é contada de boca em boca. Não existe documento da época que comprove. Então ela vale como lenda, não como fato.\n\nE tem um detalhe que é bem físico, que dá pra você testar em casa. Pega um punhado de lentilha seca e joga dentro de uma panela. O som que ela faz é o som de um saquinho de moedas caindo. É por isso que a lentilha é redonda, achatada e ainda por cima tilinta, tá?\n\nE olha o tamanho desse costume. Em dezembro, a venda de lentilha no Brasil chega a ser 300% maior do que nos outros meses do ano. Tem muita gente que só come lentilha uma vez por ano, e é justamente na virada.\n\nAh, e existe uma versão que diz que a origem está na Bíblia, no episódio de Esaú e Jacó. Só que aí tem um detalhe: no judaísmo, a lentilha é o alimento do luto, do ciclo da vida. É o oposto da ideia de prosperidade que a gente coloca no Ano Novo.\n\nEntão come a sua lentilha. Pode ser uma colher depois da meia-noite, podem ser doze grãos, pode ser o prato cheio até o amanhecer. O importante é saber o que tem por trás desse grão. Uma moedinha de verdade, que a gente inventou de comer pra pedir um ano melhor.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   }
+  },
+  {
+   "id": "a3_sem_ficha-a01-A3-VoceSabia-lentilha",
+   "arq": "A3",
+   "criador": "VoceSabia",
+   "tema_id": "lentilha",
+   "tema": "O costume de comer lentilha no Ano Novo",
+   "condicao": "a3_sem_ficha",
+   "amostra": 1,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 48.7,
+   "chamadas": 8,
+   "tokens_prompt": 15937,
+   "tokens_saida": 5535,
+   "custo_usd": 0.003617,
+   "provedores": {
+    "DeepInfra": 8
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 8
+   },
+   "stage": "done",
+   "rastro": {
+    "supervisao": {
+     "chamadas": 4,
+     "maior_contexto_tokens": 525,
+     "saida_tokens": 1227,
+     "ferramentas": {},
+     "entregou_chars": 145
+    },
+    "criadores": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 399,
+     "saida_tokens": 174,
+     "ferramentas": {
+      "list_available_creators": 1
+     },
+     "entregou_chars": 249
+    },
+    "hooks": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 4929,
+     "saida_tokens": 691,
+     "ferramentas": {},
+     "entregou_chars": 1832
+    },
+    "roteiro": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 8275,
+     "saida_tokens": 3443,
+     "ferramentas": {},
+     "entregou_chars": 1578
+    }
+   },
+   "roteiro": "Você sabia que a lentilha que você come na virada do ano só virou tradição no Brasil por causa de um ditado italiano que quase ninguém aqui sabe traduzir?\n\nO ditado, galera, é esse: \"lenticchie a capod'anno, franchi tutto l'anno\". Traduzindo: lentilha no Ano-Novo, dinheiro o ano todo. E o motivo é simples. A lentilha é pequena, redonda e achatada, então ela lembra uma moeda. Comer lentilha na virada seria uma forma de atrair dinheiro pro ano que começa.\n\nE foi com os imigrantes italianos, entre o fim do século XIX e o começo do século XX, que esse costume chegou aqui no Brasil. Na Itália, inclusive, a lentilha não vai sozinha pra mesa. Ela vem acompanhada do cotechino ou do zampone, que são embutidos de porco. E o porco, pra quem não sabe, era tipo a poupança da família no campo. A lentilha representava o dinheiro, e o porco, a fartura.\n\nSó que tem uma parte dessa história que quase ninguém conta. Aquela versão de que os romanos antigos presenteavam com um saquinho de lentilhas não tem documento nenhum da época. É tradição oral. E tem também quem diga que a origem é bíblica, por causa de Esaú, que trocou a primogenitura por um ensopado de lentilhas. Só que no texto quem fica com a primogenitura é Jacó, e na tradição judaica a lentilha é o alimento do luto.\n\nE o detalhe que eu acho mais curioso é o barulho. Quando você joga as lentilhas secas na panela, o som lembra o som de moedas caindo. Ou seja, até o barulho do grão combinava com a ideia de dinheiro. E só em dezembro, as vendas de lentilha no Brasil chegam a crescer mais de 90% em relação ao normal.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   }
+  },
+  {
+   "id": "a3_sem_ficha-a01-A3-Nerdologia-lentilha",
+   "arq": "A3",
+   "criador": "Nerdologia",
+   "tema_id": "lentilha",
+   "tema": "O costume de comer lentilha no Ano Novo",
+   "condicao": "a3_sem_ficha",
+   "amostra": 1,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 154.5,
+   "chamadas": 11,
+   "tokens_prompt": 24850,
+   "tokens_saida": 21249,
+   "custo_usd": 0.010266,
+   "provedores": {
+    "DeepInfra": 11
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 11
+   },
+   "stage": "done",
+   "rastro": {
+    "supervisao": {
+     "chamadas": 6,
+     "maior_contexto_tokens": 513,
+     "saida_tokens": 12372,
+     "ferramentas": {},
+     "entregou_chars": 131
+    },
+    "criadores": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 399,
+     "saida_tokens": 138,
+     "ferramentas": {
+      "list_available_creators": 1
+     },
+     "entregou_chars": 315
+    },
+    "hooks": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 4928,
+     "saida_tokens": 2174,
+     "ferramentas": {},
+     "entregou_chars": 1499
+    },
+    "roteiro": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 8122,
+     "saida_tokens": 6565,
+     "ferramentas": {},
+     "entregou_chars": 1993
+    }
+   },
+   "roteiro": "Você já parou para pensar por que comer lentilha no Ano Novo virou sinônimo de dinheiro no bolso?\n\nA explicação mais repetida é simples. O grão é pequeno, redondo e achatado, e lembra uma moeda. Na Itália, o costume aparece resumido num ditado popular: lenticchie a capod'anno, franchi tutto l'anno. Lentilha no Ano-Novo, dinheiro o ano todo. O som das lentilhas secas caindo na panela também ajudaria, já que lembra o barulho de um saquinho de moedas.\n\nA tradição chegou ao Brasil com a imigração italiana, entre o fim [trecho de fala omitido], e foi adaptada aos ingredientes locais. Na Itália, o prato vem acompanhado do cotechino ou do zampone, embutidos de porco. A lógica simbólica é dupla: a lentilha representa o dinheiro e o porco, animal que a família camponesa não desperdiçava, representa a fartura.\n\nExiste também a versão de que os romanos presenteavam os amigos com uma bolsa de couro cheia de lentilhas cruas. É uma história repetida em dezenas de sites italianos e brasileiros. Mas ela vem de tradição oral. Documentos da época não a sustentam. O mesmo vale para a ligação direta com os Saturnalia, o festival romano de dezembro. O festival é bem documentado, mas a ponte com as lentilhas de Ano-Novo é inferência.\n\nE a versão bíblica? Em Gênesis, Esaú vende a primogenitura a Jacó em troca de um ensopado de lentilhas. Quem recebe a primogenitura é Jacó. E não há promessa de riqueza para Esaú. Mais que isso, na tradição judaica a lentilha aparece como alimento do luto.\n\nO efeito da tradição, porém, é mensurável. Em dezembro, as vendas de lentilha no varejo brasileiro chegam a ser cerca de 300% superiores ao mês normal. A lentilha é pouco consumida no Brasil, e boa parte da população só a come em datas específicas, como o réveillon.\n\nNenhuma fonte apresenta evidência de que comer lentilha produza efeito financeiro. O que existe é um ritual de esperança, repetido há mais de um século, e que diz bastante sobre como a gente transforma comida em promessa.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 1
+   }
+  },
+  {
+   "id": "a3_sem_ficha-a01-A3-AtilaIamarino-cartao_credito",
+   "arq": "A3",
+   "criador": "AtilaIamarino",
+   "tema_id": "cartao_credito",
+   "tema": "O funcionamento do cartão de crédito",
+   "condicao": "a3_sem_ficha",
+   "amostra": 1,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 41.6,
+   "chamadas": 8,
+   "tokens_prompt": 17757,
+   "tokens_saida": 5400,
+   "custo_usd": 0.003711,
+   "provedores": {
+    "DeepInfra": 8
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 8
+   },
+   "stage": "done",
+   "rastro": {
+    "supervisao": {
+     "chamadas": 4,
+     "maior_contexto_tokens": 511,
+     "saida_tokens": 1553,
+     "ferramentas": {},
+     "entregou_chars": 93
+    },
+    "criadores": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 399,
+     "saida_tokens": 136,
+     "ferramentas": {
+      "list_available_creators": 1
+     },
+     "entregou_chars": 252
+    },
+    "hooks": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 5619,
+     "saida_tokens": 1108,
+     "ferramentas": {},
+     "entregou_chars": 1371
+    },
+    "roteiro": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 9434,
+     "saida_tokens": 2603,
+     "ferramentas": {},
+     "entregou_chars": 2000
+    }
+   },
+   "roteiro": "Você já parou pra pensar que o cartão de crédito é a única coisa que você compra sem saber quanto custa?\n\nQuando você passa o cartão, você leva o produto pra casa, mas junto com ele vai uma linha de crédito que o banco te deu. E o preço dessa linha de crédito depende de uma coisa só: de quando você vai pagar. Se você paga a fatura inteira no vencimento, ela sai de graça, e o custo é só o tempo entre a compra e o vencimento, uns 30 a 40 dias. Se você paga o mínimo, o resto entra no rotativo, e aí o preço daquele produto que você já consumiu pode virar várias vezes ele mesmo.\n\nEm agosto de 2025, o juro médio do rotativo estava em 451,5% ao ano, segundo o Banco Central. E desde janeiro de 2024 existe uma lei que limita a dívida a no máximo o dobro do valor original. Ou seja, o pior caso previsto na lei ainda é você pagar duas vezes pelo mesmo produto.\n\nE tem um detalhe que quase ninguém lembra: o lojista também paga pra aceitar o seu cartão. É a MDR, um desconto que sai direto do que ele recebe. No segundo semestre de 2025, o Banco Central mediu uma média de 2,10% no crédito e 1,08% no débito. Esse custo entra no preço da etiqueta, e quem paga à vista paga junto. O parcelado sem juros, que respondeu por 42,6% do valor que passou no crédito no Brasil, também é financiado por alguém, e esse alguém está no preço.\n\nNão é à toa que a gente gasta mais no cartão. Estudos de economia comportamental mostram que separar o momento de consumir do momento de pagar reduz o desconforto de gastar. Em experimentos, quem paga com cartão chega a gastar de 12% a 18% mais do que quem paga em dinheiro na mesma compra.\n\nE dá pra ver o resultado disso nas contas: a maioria das famílias endividadas no Brasil cita o cartão de crédito entre as suas dívidas.\n\nSaber quanto custa o que a gente compra deveria ser o mínimo. E a informação existe, tá toda lá na sua fatura. O problema é que ela vem fatiada em juros, encargos, tarifas e prazos. O que falta é alguém somar tudo isso antes de você decidir.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   }
+  },
+  {
+   "id": "a3_sem_ficha-a01-A3-PauloJubilut-lentilha",
+   "arq": "A3",
+   "criador": "PauloJubilut",
+   "tema_id": "lentilha",
+   "tema": "O costume de comer lentilha no Ano Novo",
+   "condicao": "a3_sem_ficha",
+   "amostra": 1,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 199.0,
+   "chamadas": 11,
+   "tokens_prompt": 32342,
+   "tokens_saida": 26936,
+   "custo_usd": 0.013199,
+   "provedores": {
+    "DeepInfra": 11
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 11
+   },
+   "stage": "done",
+   "rastro": {
+    "supervisao": {
+     "chamadas": 6,
+     "maior_contexto_tokens": 509,
+     "saida_tokens": 15554,
+     "ferramentas": {},
+     "entregou_chars": 146
+    },
+    "criadores": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 399,
+     "saida_tokens": 174,
+     "ferramentas": {
+      "list_available_creators": 1
+     },
+     "entregou_chars": 260
+    },
+    "hooks": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 4930,
+     "saida_tokens": 3394,
+     "ferramentas": {},
+     "entregou_chars": 1113
+    },
+    "roteiro": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 11874,
+     "saida_tokens": 7814,
+     "ferramentas": {},
+     "entregou_chars": 1468
+    }
+   },
+   "roteiro": "Você já parou pra pensar por que a lentilha virou o símbolo do Ano Novo? A explicação mais repetida é simples: o grão é pequeno, redondo e achatado, e lembra uma moeda. Daí a ideia de que comer lentilha na virada atrai dinheiro para o ano inteiro. No Brasil, esse costume chegou com a imigração italiana. E veio junto com um ditado: lenticchie a capodanno, franchi tutto l'anno. Lentilha no Ano-Novo, dinheiro o ano todo. Na Itália, ela ainda aparece ao lado do cotechino e do zampone, embutidos de porco que representavam a poupança da família camponesa.\n\nSó que o cérebro humano adora encontrar padrão. Ele vê um grão redondo e procura um significado. Se a moeda representa dinheiro, a lentilha vira dinheiro simbólico. Tem até o som: lentilha seca caindo na panela soa parecido com moedas dentro de um saquinho. E aí entra outra parte. Na virada do ano, ninguém controla o futuro, mas todo mundo quer sentir que controla alguma coisa. Comer lentilha vira um ritual. Ele acalma a ansiedade e dá a sensação de que você fez a sua parte pela prosperidade.\n\nA versão de que romanos presenteavam amigos com saquinhos de lentilha é repetida por aí, mas vem de tradição oral, não de documento da época. E a leitura bíblica também é mais complicada: no Gênesis, a lentilha aparece ligada à venda da primogenitura e ao luto, não como amuleto de sorte. No fim, a lentilha virou símbolo porque junta comida, memória e esperança. E isso não é só tradição não, é também biologia.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   }
+  },
+  {
+   "id": "a3_sem_ficha-a01-A3-DrauzioVarella-cartao_credito",
+   "arq": "A3",
+   "criador": "DrauzioVarella",
+   "tema_id": "cartao_credito",
+   "tema": "O funcionamento do cartão de crédito",
+   "condicao": "a3_sem_ficha",
+   "amostra": 1,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 57.9,
+   "chamadas": 8,
+   "tokens_prompt": 20392,
+   "tokens_saida": 7273,
+   "custo_usd": 0.004867,
+   "provedores": {
+    "DeepInfra": 8
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 8
+   },
+   "stage": "done",
+   "rastro": {
+    "supervisao": {
+     "chamadas": 4,
+     "maior_contexto_tokens": 516,
+     "saida_tokens": 1070,
+     "ferramentas": {},
+     "entregou_chars": 104
+    },
+    "criadores": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 399,
+     "saida_tokens": 137,
+     "ferramentas": {
+      "list_available_creators": 1
+     },
+     "entregou_chars": 321
+    },
+    "hooks": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 5619,
+     "saida_tokens": 2380,
+     "ferramentas": {},
+     "entregou_chars": 2019
+    },
+    "roteiro": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 12059,
+     "saida_tokens": 3686,
+     "ferramentas": {},
+     "entregou_chars": 2347
+    }
+   },
+   "roteiro": "Você sabia que o cartão de crédito não é dinheiro? É uma linha de crédito que o banco coloca na sua mão.\n\nO banco define um limite, e tudo o que você gasta ao longo do mês se acumula numa fatura. Se você paga essa fatura inteira, até a data do vencimento, não paga juros nenhum. Nesse caso, o custo é só o tempo entre a compra e o pagamento, algo em torno de trinta a quarenta dias, dependendo do dia em que você comprou.\n\nO problema começa quando você paga só uma parte. O que sobra entra no crédito rotativo, e aí os juros são altíssimos. Em agosto de 2025, a taxa média do rotativo para pessoas físicas chegou a 451,5% ao ano, segundo o Banco Central. É uma das linhas de crédito mais caras do país.\n\nExiste uma proteção desde janeiro de 2024. A lei do Desenrola estabeleceu que a dívida total não pode passar do dobro do valor original. Se você devia cem reais, o máximo que podem cobrar são duzentos. Mas atenção: essa regra não vale para dívidas anteriores a janeiro de 2024.\n\nE tem uma coisa que pouca gente sabe. Quando você parcela uma compra sem juros, alguém paga essa conta. O lojista paga uma taxa à maquininha, que fica em torno de 2% no crédito à vista, e mais ainda no parcelado. Esse custo, muitas vezes, já está embutido no preço do produto.\n\nA pesquisa também mostra que a gente gasta mais com cartão do que com dinheiro. Alguns estudos apontam de 12% a 18% a mais no mesmo supermercado. Isso acontece porque o cartão separa o momento da compra do momento do pagamento, e a gente sente menos o peso de gastar.\n\nO endividamento das famílias brasileiras é hoje um problema de saúde. O levantamento mais recente da Confederação Nacional do Comércio aponta 82% das famílias endividadas. Entre elas, 85% citam o cartão de crédito. Dívida traz ansiedade, insônia, depressão, e isso a gente vê nos consultórios.\n\nEntão fica o conselho. Use o cartão sabendo que ele é uma linha de crédito. Pague a fatura inteira sempre que puder. Fuja do rotativo. Antes de contratar qualquer cartão, procure saber o CET, o Custo Efetivo Total, que reúne juros, tarifas e impostos. O banco é obrigado a informar esse valor antes da contratação.\n\nE se você não conseguir pagar a fatura, procure o banco antes de entrar no rotativo e negocie o parcelamento. A dívida no cartão cresce muito rápido. Quanto antes você enfrentar o problema, menor o estrago.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   }
+  },
+  {
+   "id": "a3_sem_ficha-a01-A3-CienciaTodoDia-cartao_credito",
+   "arq": "A3",
+   "criador": "CienciaTodoDia",
+   "tema_id": "cartao_credito",
+   "tema": "O funcionamento do cartão de crédito",
+   "condicao": "a3_sem_ficha",
+   "amostra": 1,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 120.5,
+   "chamadas": 11,
+   "tokens_prompt": 30907,
+   "tokens_saida": 16248,
+   "custo_usd": 0.009309,
+   "provedores": {
+    "DeepInfra": 11
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 11
+   },
+   "stage": "done",
+   "rastro": {
+    "supervisao": {
+     "chamadas": 6,
+     "maior_contexto_tokens": 522,
+     "saida_tokens": 8044,
+     "ferramentas": {},
+     "entregou_chars": 138
+    },
+    "criadores": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 399,
+     "saida_tokens": 143,
+     "ferramentas": {
+      "list_available_creators": 1
+     },
+     "entregou_chars": 276
+    },
+    "hooks": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 5619,
+     "saida_tokens": 685,
+     "ferramentas": {},
+     "entregou_chars": 1761
+    },
+    "roteiro": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 10787,
+     "saida_tokens": 7376,
+     "ferramentas": {},
+     "entregou_chars": 1654
+    }
+   },
+   "roteiro": "Você já pagou algo com cartão e sentiu menos culpa do que se tivesse entregado nota por nota — e a ciência tem nome pra isso. Chama dor de pagar. O termo foi descrito pelos pesquisadores Drazen Prelec e George Loewenstein lá em 1998, e a ideia é mais ou menos assim.\n\nToda compra dói um pouquinho. Entregar dinheiro na mão dói na hora. Você vê a nota sair da carteira, vê o troco, vê o dinheiro diminuindo. É um sofrimento instantâneo. Já no cartão, a compra acontece hoje e o pagamento só aparece na fatura, às vezes quase 40 dias depois. O seu cérebro simplesmente não conecta uma coisa com a outra.\n\nE aí o dinheiro do cartão começa a parecer dinheiro de brinquedo. Isso também tem nome: efeito dinheiro de monopólio. Os pesquisadores Raghubir e Srivastava mostraram que as pessoas gastam mais quando o pagamento parece menos real. E não é pouca coisa. Um estudo do MIT que ficou famoso comparou o mesmo supermercado e chegou a uma diferença de 12% a 18% a mais para quem pagava com cartão em vez de dinheiro. Mesma prateleira, mesmo carrinho, mesma pessoa.\n\nSó que tem um detalhe que o cartão esconde muito bem. Essa fatura que chega depois é dinheiro de verdade. E se você paga só o mínimo, o resto entra no rotativo, que tem juros médios acima de 400% ao ano. Aí a dor de pagar chega atrasada, mas chega com força. No Brasil, os cartões movimentaram R$ 4,5 trilhões só em 2025. É muita gente comprando sem sentir nada.\n\nEntão na próxima vez que você encostar o cartão na maquininha, lembra: a culpa pode até não aparecer na hora, mas a fatura sempre aparece. [trecho de fala omitido].",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 1
+   }
+  },
+  {
+   "id": "a3_sem_ficha-a01-A3-VoceSabia-cartao_credito",
+   "arq": "A3",
+   "criador": "VoceSabia",
+   "tema_id": "cartao_credito",
+   "tema": "O funcionamento do cartão de crédito",
+   "condicao": "a3_sem_ficha",
+   "amostra": 1,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 30.9,
+   "chamadas": 8,
+   "tokens_prompt": 17267,
+   "tokens_saida": 3794,
+   "custo_usd": 0.002968,
+   "provedores": {
+    "DeepInfra": 8
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 8
+   },
+   "stage": "done",
+   "rastro": {
+    "supervisao": {
+     "chamadas": 4,
+     "maior_contexto_tokens": 509,
+     "saida_tokens": 754,
+     "ferramentas": {},
+     "entregou_chars": 97
+    },
+    "criadores": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 399,
+     "saida_tokens": 149,
+     "ferramentas": {
+      "list_available_creators": 1
+     },
+     "entregou_chars": 277
+    },
+    "hooks": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 5618,
+     "saida_tokens": 565,
+     "ferramentas": {},
+     "entregou_chars": 1497
+    },
+    "roteiro": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 8950,
+     "saida_tokens": 2326,
+     "ferramentas": {},
+     "entregou_chars": 1246
+    }
+   },
+   "roteiro": "Você sabia que o cartão de crédito foi inventado porque um cara esqueceu a carteira num restaurante?\n\nPois é, galera. Essa história aconteceu lá nos Estados Unidos, quando um americano chamado Frank McNamara estava jantando em um restaurante de Nova York e, na hora de pagar a conta, percebeu que tinha esquecido a carteira. Ele não tinha dinheiro nenhum ali, e passou por aquele momento de vergonha que muita gente já viveu. Só que em vez de só resolver o problema dele e ir embora, ele teve uma ideia.\n\nE no dia 8 de fevereiro de 1950, ele lançou junto com alguns sócios o Diners Club, o primeiro cartão de uso múltiplo do mundo. O funcionamento era simples, galera: o cliente comia no restaurante, assinava a conta, e o pagamento só era cobrado depois. Inclusive o nome vem justamente disso, né? Diners Club, o clube dos jantadores.\n\nE deu tão certo que a ideia se espalhou rápido. Aqui no Brasil, a marca chegou em 1957, e o primeiro cartão com crédito rotativo só foi lançado em 1968, pelo Bradesco. Ou seja, tudo isso começou com uma carteira esquecida.\n\nHoje o cartão virou outra coisa. Só no Brasil, ele movimentou 4,5 trilhões de reais em 2025, com uma média de 132 milhões de operações por dia. E aí, você já tinha ouvido essa história?",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   }
+  },
+  {
+   "id": "a3_sem_ficha-a01-A3-Nerdologia-cartao_credito",
+   "arq": "A3",
+   "criador": "Nerdologia",
+   "tema_id": "cartao_credito",
+   "tema": "O funcionamento do cartão de crédito",
+   "condicao": "a3_sem_ficha",
+   "amostra": 1,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 159.6,
+   "chamadas": 11,
+   "tokens_prompt": 27085,
+   "tokens_saida": 24143,
+   "custo_usd": 0.011568,
+   "provedores": {
+    "DeepInfra": 11
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 11
+   },
+   "stage": "done",
+   "rastro": {
+    "supervisao": {
+     "chamadas": 6,
+     "maior_contexto_tokens": 541,
+     "saida_tokens": 10970,
+     "ferramentas": {},
+     "entregou_chars": 146
+    },
+    "criadores": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 399,
+     "saida_tokens": 148,
+     "ferramentas": {
+      "list_available_creators": 1
+     },
+     "entregou_chars": 319
+    },
+    "hooks": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 5617,
+     "saida_tokens": 1728,
+     "ferramentas": {},
+     "entregou_chars": 2392
+    },
+    "roteiro": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 8840,
+     "saida_tokens": 11297,
+     "ferramentas": {},
+     "entregou_chars": 1964
+    }
+   },
+   "roteiro": "Em 1950, Frank McNamara esqueceu a carteira num restaurante de Nova York e inventou o cartão de crédito — só que ele não criou uma forma de pagar, criou uma forma de não sentir que você está pagando.\n\nO Diners Club foi lançado em 8 de fevereiro de 1950, por McNamara e seus sócios, e se tornou o primeiro cartão de uso múltiplo do mundo. A ideia era simples: o cliente come, assina e paga depois. Na prática, o cartão separa o momento do consumo do momento do pagamento, e essa separação tem nome na economia comportamental: a dor de pagar, descrita por Prelec e Loewenstein em 1998. Estudos indicam que consumidores gastam entre 12% e 18% mais com cartão do que com dinheiro no mesmo supermercado.\n\nO funcionamento é um arranjo de quatro partes. O portador, o emissor, a bandeira e a adquirente. A adquirente captura a transação, a bandeira roteia, o emissor autoriza — tudo em cerca de dois segundos. As compras se acumulam numa fatura mensal, e o pagamento integral e pontual não tem juros. O problema está no resto. Em agosto de 2025, os juros médios do rotativo para pessoas físicas chegaram a 451,5% ao ano, segundo o Banco Central. A Lei 14.690, de 2023, determinou que a dívida total não pode passar do dobro do valor original, mas o teto não retroage a débitos anteriores a janeiro de 2024.\n\nNo Brasil, o cartão ganhou uma camada própria: o parcelado sem juros, herdeiro do cheque pré-datado e do crediário dos anos 1950. Em 2025, respondeu por 42,6% do valor transacionado no crédito, segundo a Abecs. Quem paga essa conta é o lojista, por meio da taxa de desconto da credenciadora, embutida no preço.\n\nOs cartões movimentaram R$ 4,5 trilhões no Brasil em 2025, em 48,1 bilhões de transações. E o crédito rotativo, que começou no país em 1968 com o cartão do Bradesco, virou uma das linhas mais caras do sistema financeiro. A invenção de McNamara resolveu um esquecimento de carteira e criou uma indústria inteira baseada em não sentir o dinheiro saindo.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   }
+  },
+  {
+   "id": "a3_sem_ficha-a01-A3-CienciaTodoDia-emoji",
+   "arq": "A3",
+   "criador": "CienciaTodoDia",
+   "tema_id": "emoji",
+   "tema": "A origem dos emojis",
+   "condicao": "a3_sem_ficha",
+   "amostra": 1,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 57.6,
+   "chamadas": 8,
+   "tokens_prompt": 17359,
+   "tokens_saida": 6951,
+   "custo_usd": 0.004428,
+   "provedores": {
+    "DeepInfra": 8
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 8
+   },
+   "stage": "done",
+   "rastro": {
+    "supervisao": {
+     "chamadas": 4,
+     "maior_contexto_tokens": 502,
+     "saida_tokens": 938,
+     "ferramentas": {},
+     "entregou_chars": 105
+    },
+    "criadores": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 399,
+     "saida_tokens": 163,
+     "ferramentas": {
+      "list_available_creators": 1
+     },
+     "entregou_chars": 319
+    },
+    "hooks": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 4786,
+     "saida_tokens": 976,
+     "ferramentas": {},
+     "entregou_chars": 1309
+    },
+    "roteiro": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 9893,
+     "saida_tokens": 4874,
+     "ferramentas": {},
+     "entregou_chars": 2337
+    }
+   },
+   "roteiro": "Você usa emoji todo dia, mas provavelmente não faz ideia de onde ele veio.\n\nOs emojis nasceram em 1999, no Japão, desenhados pelo designer Shigetaka Kurita. Ele trabalhava na NTT DoCoMo, uma operadora japonesa, e o time dele tinha uma missão bem específica: descobrir como injetar emoção num mundo digital frio.\n\nE o problema era real. As telas eram minúsculas, as mensagens eram limitadas a 250 caracteres e no Japão as pessoas pagavam por caractere. Escrever \"estou muito feliz com essa notícia\" saía caro. Um símbolo só resolvia.\n\nFoi assim que Kurita desenhou 176 ícones numa grade de 12 por 12 pixels. Doze por doze! Cada emoji era menor que a unha do seu dedinho. E a inspiração veio do mangá, dos kanjis e das placas de sinalização das ruas japonesas.\n\nAh, e o nome não tem nada a ver com a palavra emoção em inglês. É coincidência. Emoji vem do japonês: \"e\", de imagem, mais \"moji\", de caractere. Caractere-imagem.\n\nE calma que a história só melhora. Kurita nunca patenteou nada disso e nunca recebeu royalties pela invenção. E ele também não foi o primeiro. Em 1988, um processador de texto da Sharp já trazia mais de 100 símbolos parecidos. E em 1997, a J-Phone, que hoje é a SoftBank, lançou um celular com 90 emojis, incluindo o cocô.\n\nO detalhe é que tudo isso ficou preso no Japão por uns dez anos. Cada operadora tinha o seu conjunto, e um emoji enviado de um celular chegava como quadradinho no outro. Só em 2010 o Unicode padronizou tudo. E em 2011, quando a Apple liberou o teclado de emojis pra todo mundo, o negócio explodiu.\n\nEm 2016, o MoMA, o museu de arte moderna de Nova York, comprou o conjunto original do Kurita pro acervo permanente. Ficou do lado do símbolo @.\n\nHoje a gente manda mais de 10 bilhões de emojis por dia, e já existem quase 4 mil emojis oficiais. E querem uma curiosidade aleatória? O Dia Mundial do Emoji é 17 de julho por um motivo bem bobo: é a data que aparece no emoji de calendário da Apple.\n\nE o 👍 já valeu até como assinatura de contrato no Canadá. Em 2023, um agricultor foi condenado a pagar dezenas de milhares de dólares porque respondeu uma proposta com um joinha.\n\nEntão da próxima vez que você mandar um 😂 no grupo da família, lembra: aquilo ali nasceu num grid de 12 pixels, num celular japonês, e hoje é acervo de museu. E o cara que desenhou nunca ganhou um centavo por isso.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   }
+  },
+  {
+   "id": "a3_sem_ficha-a01-A3-Nerdologia-emoji",
+   "arq": "A3",
+   "criador": "Nerdologia",
+   "tema_id": "emoji",
+   "tema": "A origem dos emojis",
+   "condicao": "a3_sem_ficha",
+   "amostra": 1,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 49.6,
+   "chamadas": 8,
+   "tokens_prompt": 15420,
+   "tokens_saida": 6099,
+   "custo_usd": 0.003799,
+   "provedores": {
+    "DeepInfra": 8
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 8
+   },
+   "stage": "done",
+   "rastro": {
+    "supervisao": {
+     "chamadas": 4,
+     "maior_contexto_tokens": 512,
+     "saida_tokens": 883,
+     "ferramentas": {},
+     "entregou_chars": 153
+    },
+    "criadores": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 399,
+     "saida_tokens": 162,
+     "ferramentas": {
+      "list_available_creators": 1
+     },
+     "entregou_chars": 326
+    },
+    "hooks": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 4784,
+     "saida_tokens": 1335,
+     "ferramentas": {},
+     "entregou_chars": 1802
+    },
+    "roteiro": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 7938,
+     "saida_tokens": 3719,
+     "ferramentas": {},
+     "entregou_chars": 2468
+    }
+   },
+   "roteiro": "Você provavelmente acha que emoji vem de \"emotion\" — e essa é só a primeira coisa que você aprendeu errado sobre eles.\n\nA palavra é japonesa. E significa imagem, e moji significa caractere. Caractere-imagem. A semelhança com a palavra inglesa emotion é apenas coincidência, sem nenhuma relação de origem entre as duas.\n\nO conjunto mais famoso e mais citado como o primeiro foi criado em 1999 pelo designer Shigetaka Kurita, para o i-mode, o serviço de internet móvel da operadora japonesa NTT DoCoMo. São 176 ícones desenhados numa grade de 12 por 12 pixels, inspirados em mangá, em kanji, em placas de sinalização pública e na fonte Zapf Dingbats. O problema que Kurita tentava resolver era duplo: as telas eram minúsculas e o serviço limitava as mensagens a 250 caracteres, o que tornava difícil transmitir tom emocional em texto puro. Nas palavras dele, a pergunta da equipe era como injetar emoção e humor no mundo digital frio e sem emoção.\n\nSó que essa versão escolar da história é uma simplificação. A SoftBank, então J-Phone, lançou em 1997 um celular com 90 emojis embutidos, incluindo o cocô. E em 2024 descobriu-se que um processador de texto da Sharp, de 1988, já trazia mais de 100 símbolos do tipo. Kurita criou o primeiro conjunto de ampla adoção, e isso é diferente de ser o primeiro da história.\n\nPor cerca de uma década, os emojis ficaram restritos ao Japão, com conjuntos incompatíveis entre operadoras. Em outubro de 2010, o Consórcio Unicode padronizou os emojis na versão 6.0, e em 2011 a Apple liberou o teclado para todos os usuários, o que virou o gatilho da popularização mundial. Em 2016, o MoMA incorporou o conjunto original ao acervo permanente, ao lado de outros objetos digitais como o símbolo @. A curadora Paola Antonelli afirmou que o que foi adquirido é uma nova plataforma de comunicação, mas que, ao mesmo tempo, os emojis são ideogramas, uma das formas mais antigas de comunicar.\n\nE a coisa já chegou aos tribunais. Em 2023, a Corte do King's Bench de Saskatchewan, no Canadá, decidiu que um joinha enviado por mensagem valia como aceite de contrato, e o agricultor que o mandou foi condenado a pagar cerca de 61 mil dólares.\n\nHoje são quase 4 mil emojis recomendados, e mais de 10 bilhões são enviados por dia. Kurita nunca patenteou a invenção nem recebeu royalties por ela. O que ele desenhou em 12 por 12 pixels, para caber numa tela minúscula, hoje está no acervo de um museu, em decisões judiciais e no bolso de todo mundo.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   }
+  },
+  {
+   "id": "a3_sem_ficha-a01-A3-ManualDoMundo-cartao_credito",
+   "arq": "A3",
+   "criador": "ManualDoMundo",
+   "tema_id": "cartao_credito",
+   "tema": "O funcionamento do cartão de crédito",
+   "condicao": "a3_sem_ficha",
+   "amostra": 1,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 110.9,
+   "chamadas": 11,
+   "tokens_prompt": 30507,
+   "tokens_saida": 14995,
+   "custo_usd": 0.007996,
+   "provedores": {
+    "DeepInfra": 11
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 11
+   },
+   "stage": "done",
+   "rastro": {
+    "supervisao": {
+     "chamadas": 6,
+     "maior_contexto_tokens": 511,
+     "saida_tokens": 4607,
+     "ferramentas": {},
+     "entregou_chars": 145
+    },
+    "criadores": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 399,
+     "saida_tokens": 154,
+     "ferramentas": {
+      "list_available_creators": 1
+     },
+     "entregou_chars": 262
+    },
+    "hooks": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 5618,
+     "saida_tokens": 1820,
+     "ferramentas": {},
+     "entregou_chars": 1460
+    },
+    "roteiro": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 10610,
+     "saida_tokens": 8414,
+     "ferramentas": {},
+     "entregou_chars": 1418
+    }
+   },
+   "roteiro": "Você sabia que o cartão de crédito não é dinheiro, é uma dívida disfarçada? Olha só: quando você passa o cartão, o banco não está te dando dinheiro. Ele está te emprestando. Cada compra entra numa linha de crédito que o banco já pré-aprovou pra você. Aí tudo vai se acumulando na fatura. Se você paga tudo até o vencimento, beleza: não tem juros. O custo é só o tempo entre a compra e o pagamento. Mas se você paga só o mínimo, o resto vira crédito rotativo. E o rotativo é caro. Em agosto de 2025, o Banco Central registrou juros médios de 451,5% ao ano no rotativo. É uma bola de neve. Desde janeiro de 2024, a Lei 14.690 limita a dívida total a 100% do valor original. Ou seja, se você devia 100 reais, o máximo que pode virar é 200. Só que isso não vale para dívidas antigas. E tem mais: o cartão separa o momento da compra do momento de pagar. A gente não sente a dor de entregar o dinheiro na hora. Pesquisas de comportamento indicam que consumidores gastam de 12% a 18% mais com cartão do que com dinheiro. Por isso que a fatura sempre assusta. Não é à toa que 85% das famílias endividadas citam o cartão de crédito entre suas dívidas. No fim das contas, o cartão é uma ferramenta. Se você usa com controle e paga a fatura inteira, ele pode até ser útil. Agora, se vira rotativo, a dívida disfarçada tira a máscara. E aí não tem mágica: é conta de subtração e adição [trecho de fala omitido].",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 1
+   }
+  },
+  {
+   "id": "a3_sem_ficha-a01-A3-PauloJubilut-cartao_credito",
+   "arq": "A3",
+   "criador": "PauloJubilut",
+   "tema_id": "cartao_credito",
+   "tema": "O funcionamento do cartão de crédito",
+   "condicao": "a3_sem_ficha",
+   "amostra": 1,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 126.2,
+   "chamadas": 11,
+   "tokens_prompt": 34541,
+   "tokens_saida": 16875,
+   "custo_usd": 0.009073,
+   "provedores": {
+    "DeepInfra": 11
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 11
+   },
+   "stage": "done",
+   "rastro": {
+    "supervisao": {
+     "chamadas": 6,
+     "maior_contexto_tokens": 531,
+     "saida_tokens": 9031,
+     "ferramentas": {},
+     "entregou_chars": 141
+    },
+    "criadores": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 399,
+     "saida_tokens": 148,
+     "ferramentas": {
+      "list_available_creators": 1
+     },
+     "entregou_chars": 256
+    },
+    "hooks": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 5619,
+     "saida_tokens": 1429,
+     "ferramentas": {},
+     "entregou_chars": 1912
+    },
+    "roteiro": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 12586,
+     "saida_tokens": 6267,
+     "ferramentas": {},
+     "entregou_chars": 2070
+    }
+   },
+   "roteiro": "Fala, galera! Você acha que paga sua fatura em dia e não paga juros pro banco? Vem comigo que eu vou te mostrar onde o dinheiro tá sumindo.\n\nSó que o primeiro detalhe é esse: juro de cartão não aparece só quando você atrasa. Ele já está embutido em cada compra parcelada que você faz, mesmo com o cartão zerado. E olha que eu não tô falando de taxa escondida em letra miúda.\n\nQuando você compra em 6x sem juros, alguém está pagando esse juro. Quem paga é o lojista, que entrega uma parte do que vendeu pra adquirente e pra bandeira numa taxa chamada MDR. No crédito à vista ela fica em torno de 2%, e no parcelado passa de 4%. O lojista não recebe uma fatura separada, ele simplesmente recebe menos. E esse custo vai embutido no preço da etiqueta. Ou seja, quem paga à vista também paga o parcelamento de quem parcelou.\n\nAgora, o segundo lugar onde o dinheiro some é o rotativo. Se você paga o mínimo da fatura, o resto entra no rotativo, e a média dessa taxa ficou em torno de 440% ao ano. Pra você ter ideia, é uma das linhas de crédito mais caras do país. Desde janeiro de 2024 existe um teto: a dívida não pode passar do dobro do valor original. Só que dobrar o que você devia ainda é perder o que você tinha.\n\nE tem uma terceira coisa, mais silenciosa. O cartão separa o momento da compra do momento do pagamento. Quando o cérebro não sente a dor de pagar, ele gasta mais. Em estudo de supermercado, quem paga com cartão gasta entre 12% e 18% mais do que quem paga em dinheiro. O cartão não te obriga a nada, mas ele afrouxa o freio que o dinheiro na mão segurava.\n\nHoje, 82% das famílias brasileiras estão endividadas, e a maioria cita o cartão entre as dívidas. Só que o cartão, ele não é o vilão sozinho. O que pesa é a arquitetura dele: a linha de crédito pré-aprovada, o juro que só aparece depois, o custo que já vem embutido no preço. Se você não olhar essa engrenagem, ela funciona exatamente como foi desenhada pra funcionar.\n\nEntão, antes de pagar o mínimo, olha a sua fatura e procura a taxa do rotativo. [trecho de fala omitido].",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 1
+   }
+  },
+  {
+   "id": "a3_sem_ficha-a01-A3-AtilaIamarino-emoji",
+   "arq": "A3",
+   "criador": "AtilaIamarino",
+   "tema_id": "emoji",
+   "tema": "A origem dos emojis",
+   "condicao": "a3_sem_ficha",
+   "amostra": 1,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 57.2,
+   "chamadas": 8,
+   "tokens_prompt": 16124,
+   "tokens_saida": 6599,
+   "custo_usd": 0.004108,
+   "provedores": {
+    "DeepInfra": 8
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 8
+   },
+   "stage": "done",
+   "rastro": {
+    "supervisao": {
+     "chamadas": 4,
+     "maior_contexto_tokens": 522,
+     "saida_tokens": 926,
+     "ferramentas": {},
+     "entregou_chars": 125
+    },
+    "criadores": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 399,
+     "saida_tokens": 180,
+     "ferramentas": {
+      "list_available_creators": 1
+     },
+     "entregou_chars": 416
+    },
+    "hooks": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 4786,
+     "saida_tokens": 1617,
+     "ferramentas": {},
+     "entregou_chars": 1831
+    },
+    "roteiro": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 8618,
+     "saida_tokens": 3876,
+     "ferramentas": {},
+     "entregou_chars": 2315
+    }
+   },
+   "roteiro": "Você aprendeu que \"emoji\" vem de \"emotion\" — o nome até parece inglês. Só que é japonês, e não tem nada a ver com emoção.\n\nEmoji vem de \"e\", que é imagem, mais \"moji\", que é caractere. Caractere-imagem. A semelhança com a palavra inglesa emotion é coincidência pura.\n\nE o conjunto mais famoso da história foi desenhado em 1999 por um designer japonês, o Shigetaka Kurita, para o i-mode, o serviço de internet móvel da operadora NTT DoCoMo. Cento e setenta e seis ícones, cada um com doze por doze pixels, numa época em que a tela do celular era minúscula e a mensagem era limitada a duzentos e cinquenta caracteres.\n\nO problema que ele queria resolver era esse: como colocar tom e humor num texto tão curto e numa tela tão pequena. E a inspiração veio da cultura visual japonesa, do mangá, dos kanji, das placas de trânsito. Tinha até uma razão econômica, porque no Japão a mensagem era cobrada por caractere, então trocar uma frase inteira por um símbolo saía mais barato. E o Kurita nunca patenteou nada disso. Nunca ganhou um centavo de royalties.\n\nSó que ele é o mais creditado, não o único. Desde 2024 a gente sabe que um processador de texto japonês de 1988 já trazia mais de cem símbolos parecidos, e que a SoftBank lançou um conjunto menor em 1997, com o cocô entre eles.\n\nMesmo assim, os emojis ficaram quase uma década presos no Japão. Cada operadora tinha o seu conjunto, e eles não conversavam entre si. Isso só muda em outubro de 2010, quando o Consórcio Unicode padroniza os emojis, e aí eles passam a funcionar igual em qualquer aparelho. Foi isso que destravou a popularização mundial.\n\nE o emoji virou coisa de museu. Em 2016, o MoMA, o Museu de Arte Moderna de Nova York, comprou o conjunto original do Kurita para o acervo permanente, do lado do símbolo de arroba e de videogames.\n\nHoje são quase quatro mil emojis recomendados, e as estimativas falam de mais de dez bilhões enviados por dia. Eles já tiveram até consequência jurídica. Em 2023, uma corte no Canadá decidiu que um joinha mandado por mensagem valia como aceite de contrato, e o agricultor que mandou teve que pagar mais de sessenta mil dólares.\n\nEntão da próxima vez que você mandar um emoji, lembra: aquilo nasceu de uma limitação técnica, num país que cobrava por caractere. E a emoção que a gente lê ali foi a gente que colocou.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   }
+  },
+  {
+   "id": "a3_sem_ficha-a01-A3-DrauzioVarella-emoji",
+   "arq": "A3",
+   "criador": "DrauzioVarella",
+   "tema_id": "emoji",
+   "tema": "A origem dos emojis",
+   "condicao": "a3_sem_ficha",
+   "amostra": 1,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 58.0,
+   "chamadas": 8,
+   "tokens_prompt": 18699,
+   "tokens_saida": 6776,
+   "custo_usd": 0.00456,
+   "provedores": {
+    "DeepInfra": 8
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 8
+   },
+   "stage": "done",
+   "rastro": {
+    "supervisao": {
+     "chamadas": 4,
+     "maior_contexto_tokens": 505,
+     "saida_tokens": 736,
+     "ferramentas": {},
+     "entregou_chars": 105
+    },
+    "criadores": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 405,
+     "saida_tokens": 142,
+     "ferramentas": {
+      "list_available_creators": 1
+     },
+     "entregou_chars": 287
+    },
+    "hooks": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 4786,
+     "saida_tokens": 1833,
+     "ferramentas": {},
+     "entregou_chars": 1469
+    },
+    "roteiro": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 11221,
+     "saida_tokens": 4065,
+     "ferramentas": {},
+     "entregou_chars": 2511
+    }
+   },
+   "roteiro": "Você já parou para pensar de onde vêm aqueles desenhinhos que a gente manda no celular?\n\nOs emojis nasceram no Japão, no fim dos anos 1990. A palavra vem do japonês: e quer dizer imagem, e moji, caractere. Caractere-imagem. A semelhança com a palavra inglesa emotion é só coincidência.\n\nEm 1999, o designer Shigetaka Kurita criou 176 ícones para o i-mode, o serviço de internet móvel da operadora NTT DoCoMo. Cada um deles ocupava uma grade de 12 por 12 pixels. Eram poucos pontinhos coloridos, mas resolviam um problema concreto: as telas eram minúsculas e as mensagens eram limitadas a 250 caracteres. Como transmitir emoção num texto tão curto? Foi essa a pergunta que a equipe de Kurita tentou responder.\n\nMas é bom lembrar que o emoji não surgiu assim, pronto, do jeito que a gente conhece hoje. Ele ficou restrito ao Japão por cerca de uma década, e cada operadora tinha o seu conjunto, incompatível com os outros. Em outubro de 2010, o Consórcio Unicode padronizou os caracteres. A partir de 2011, quando a Apple liberou o teclado de emojis para todos os usuários, eles se espalharam pelo mundo.\n\nAntes disso, já existiam os emoticons, aqueles feitos com dois pontos e parêntese. Em 1982, o professor Scott Fahlman propôs o :-) e o :-( num quadro de avisos da Universidade Carnegie Mellon, para evitar mal-entendidos nas mensagens. E conjuntos de símbolos parecidos já apareciam em processadores de texto japoneses nos anos 1980.\n\nDuas curiosidades. Kurita nunca patenteou a invenção e nunca recebeu royalties por ela. E, em 2016, o MoMA, o Museu de Arte Moderna de Nova York, incorporou os 176 emojis originais ao acervo permanente.\n\nHoje são quase 4 mil emojis padronizados, e as estimativas falam em mais de 10 bilhões enviados por dia no mundo inteiro. Eles já tiveram até consequência jurídica. Em 2023, um tribunal no Canadá decidiu que um joinha enviado por mensagem valia como aceite de um contrato, e o agricultor que mandou o emoji foi condenado a pagar mais de 60 mil dólares.\n\nMas atenção a uma coisa. O significado de um emoji depende de quem lê. Pesquisas mostram que a interpretação varia bastante entre grupos diferentes, e o que parece óbvio para você pode não ser para quem recebe. Quem usa leitor de tela, então, muitas vezes não entende nada quando o emoji aparece no lugar da palavra.\n\nOs emojis são uma forma de expressão e ajudam a dar tom ao que a gente escreve. Mas funcionam melhor como complemento. Quando o assunto é sério, escreva. A clareza continua sendo o mais importante.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   }
+  },
+  {
+   "id": "a3_sem_ficha-a01-A3-VoceSabia-emoji",
+   "arq": "A3",
+   "criador": "VoceSabia",
+   "tema_id": "emoji",
+   "tema": "A origem dos emojis",
+   "condicao": "a3_sem_ficha",
+   "amostra": 1,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 58.0,
+   "chamadas": 8,
+   "tokens_prompt": 15626,
+   "tokens_saida": 6765,
+   "custo_usd": 0.004125,
+   "provedores": {
+    "DeepInfra": 8
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 8
+   },
+   "stage": "done",
+   "rastro": {
+    "supervisao": {
+     "chamadas": 4,
+     "maior_contexto_tokens": 513,
+     "saida_tokens": 2343,
+     "ferramentas": {},
+     "entregou_chars": 92
+    },
+    "criadores": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 412,
+     "saida_tokens": 142,
+     "ferramentas": {
+      "list_available_creators": 1
+     },
+     "entregou_chars": 304
+    },
+    "hooks": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 4785,
+     "saida_tokens": 1947,
+     "ferramentas": {},
+     "entregou_chars": 1438
+    },
+    "roteiro": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 8127,
+     "saida_tokens": 2333,
+     "ferramentas": {},
+     "entregou_chars": 1429
+    }
+   },
+   "roteiro": "Você sabia que o emoji não tem nada a ver com “emotion” — ele vem do japonês e significa “caractere-imagem”?\n\nPois é, galera. A palavra emoji vem lá do japonês: “e” quer dizer imagem, e “moji” quer dizer caractere. Ou seja, caractere-imagem. A semelhança com a palavra inglesa emotion é só coincidência mesmo, não tem nenhuma relação entre as duas.\n\nE o primeiro conjunto de emojis que realmente pegou foi criado em 1999 pelo designer japonês Shigetaka Kurita, pra um serviço de internet móvel da operadora NTT DoCoMo, no Japão. Foram 176 ícones desenhados numa grade de 12 por 12 pixels. Minúsculos. E ele se inspirou em mangá, em kanji e até em placas de sinalização.\n\nO motivo era bem simples: as telas eram minúsculas e as mensagens eram limitadas a 250 caracteres. Então como é que você ia passar emoção num texto daquele tamanho?\n\nSó que os emojis ficaram presos no Japão por uns dez anos. Foi só em outubro de 2010 que o Consórcio Unicode padronizou tudo, e aí eles passaram a aparecer do mesmo jeito em qualquer aparelho, de qualquer marca.\n\nEm 2016, o MoMA, o Museu de Arte Moderna de Nova York, pra quem não sabe, comprou o conjunto original pro acervo permanente. E o detalhe curioso dessa história: o Kurita nunca recebeu um centavo de royalties pela invenção.\n\nHoje, segundo estimativas, são enviados mais de 10 bilhões de emojis por dia no mundo inteiro. E tudo isso começou com 176 desenhinhos de 12 por 12 pixels.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   }
+  },
+  {
+   "id": "a3_sem_ficha-a01-A3-PauloJubilut-emoji",
+   "arq": "A3",
+   "criador": "PauloJubilut",
+   "tema_id": "emoji",
+   "tema": "A origem dos emojis",
+   "condicao": "a3_sem_ficha",
+   "amostra": 1,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 129.7,
+   "chamadas": 11,
+   "tokens_prompt": 31948,
+   "tokens_saida": 15660,
+   "custo_usd": 0.008425,
+   "provedores": {
+    "DeepInfra": 11
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 11
+   },
+   "stage": "done",
+   "rastro": {
+    "supervisao": {
+     "chamadas": 6,
+     "maior_contexto_tokens": 514,
+     "saida_tokens": 3787,
+     "ferramentas": {},
+     "entregou_chars": 165
+    },
+    "criadores": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 399,
+     "saida_tokens": 135,
+     "ferramentas": {
+      "list_available_creators": 1
+     },
+     "entregou_chars": 253
+    },
+    "hooks": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 4786,
+     "saida_tokens": 1472,
+     "ferramentas": {},
+     "entregou_chars": 1510
+    },
+    "roteiro": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 11743,
+     "saida_tokens": 10266,
+     "ferramentas": {},
+     "entregou_chars": 2164
+    }
+   },
+   "roteiro": "Você já parou pra pensar quem inventou os emojis? Porque a resposta não é nem de longe o que você imagina.\n\nTodo mundo acha que veio de algum laboratório americano, de alguma gigante da tecnologia. Só que não. Em 1999, um designer japonês chamado Shigetaka Kurita desenhou 176 ícones pra operadora NTT DoCoMo. Cada um deles cabia numa grade de 12 por 12 pixels. Doze por doze. Menor que a unha do seu dedinho.\n\nE o motivo era bem mais prático do que poético. As telas eram minúsculas e o serviço limitava cada mensagem a 250 caracteres. Então o time dele se perguntou como é que se injeta emoção num texto frio desse. A resposta veio do que eles já viam na rua: mangá, kanji, placa de trânsito. E dá pra entender a pressa, porque no Japão a mensagem era cobrada por caractere. Um símbolo no lugar de uma frase inteira saía bem mais barato.\n\nSó que tem um detalhe que quase ninguém conta. Kurita não inventou o emoji. Ele criou o primeiro conjunto que pegou de verdade. Já existia coisa parecida antes, inclusive um processador de texto japonês de 1988 com mais de cem símbolos assim.\n\nE olha que interessante: a palavra emoji não tem nada a ver com emoção. Em japonês, e quer dizer imagem e moji quer dizer caractere. Caractere-imagem. A semelhança com a palavra inglesa é pura coincidência.\n\nAí você me pergunta: e como isso chegou no seu celular? Só em 2010 o Consórcio Unicode padronizou tudo, e no ano seguinte a Apple liberou o teclado pra todo mundo. Foi ali que virou febre.\n\nE o Kurita? Nunca recebeu um centavo de royalties por isso. Em 2016, o MoMA, o museu de arte moderna de Nova York, comprou o conjunto original dele pro acervo permanente. Os desenhos que ele fez pra caber numa telinha de 12 pixels hoje estão ao lado de obra de arte.\n\nHoje a gente manda mais de 10 bilhões de emojis por dia no mundo. E a explicação pra isso talvez seja a mais simples de todas: o cérebro humano é uma máquina de ler rosto. A gente identifica uma expressão facial em milésimos de segundo, e foi isso que manteve nossos ancestrais vivos dentro do grupo. O texto sozinho nunca deu conta de carregar isso. E isso não é só história da tecnologia não, é também biologia.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   }
+  },
+  {
+   "id": "a3_sem_ficha-a01-A3-ManualDoMundo-emoji",
+   "arq": "A3",
+   "criador": "ManualDoMundo",
+   "tema_id": "emoji",
+   "tema": "A origem dos emojis",
+   "condicao": "a3_sem_ficha",
+   "amostra": 1,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 130.1,
+   "chamadas": 11,
+   "tokens_prompt": 28062,
+   "tokens_saida": 15526,
+   "custo_usd": 0.008068,
+   "provedores": {
+    "DeepInfra": 11
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 11
+   },
+   "stage": "done",
+   "rastro": {
+    "supervisao": {
+     "chamadas": 6,
+     "maior_contexto_tokens": 519,
+     "saida_tokens": 7315,
+     "ferramentas": {},
+     "entregou_chars": 179
+    },
+    "criadores": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 399,
+     "saida_tokens": 239,
+     "ferramentas": {
+      "list_available_creators": 1
+     },
+     "entregou_chars": 315
+    },
+    "hooks": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 4785,
+     "saida_tokens": 732,
+     "ferramentas": {},
+     "entregou_chars": 1875
+    },
+    "roteiro": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 9791,
+     "saida_tokens": 7240,
+     "ferramentas": {},
+     "entregou_chars": 1528
+    }
+   },
+   "roteiro": "Você usa emojis todos os dias, mas provavelmente não faz ideia de onde eles vieram — e a história é muito mais estranha do que parece.\n\nOlha só: a palavra emoji vem do japonês. E é imagem, moji é caractere. Ou seja, caractere-imagem. A semelhança com emotion é coincidência.\n\nEm 1999, o designer japonês Shigetaka Kurita criou 176 ícones coloridos para o i-mode, da NTT DoCoMo. Cada um cabia numa grade de 12 por 12 pixels. Eram carinhas, corações, símbolos de clima. A inspiração veio de mangá, kanji e placas de rua. O problema era simples: a tela era minúscula e as mensagens eram limitadas a 250 caracteres. Como colocar emoção num texto tão curto? Kurita desenhou.\n\nSó que o emoji não nasceu global. Ele ficou uns dez anos preso no Japão, com conjuntos diferentes em cada operadora. Uma carinha podia nem aparecer no celular do amigo. A virada veio em outubro de 2010, quando o Unicode 6.0 padronizou os emojis. Aí eles começaram a viajar entre aparelhos e sistemas.\n\nE tem mais. Em 2016, o MoMA, museu de arte moderna de Nova York, comprou o conjunto original de Kurita para o acervo permanente. O mesmo museu que tem o símbolo @ e videogames. A curadora falou que emojis são uma nova plataforma de comunicação, mas também ideogramas, uma das formas mais antigas de comunicar.\n\nHoje são milhares de emojis, e a gente manda bilhões por dia. Então da próxima vez que você mandar um 😂, lembra: aquilo começou como um desenho de 12 por 12 pixels, num celular japonês, para caber em 250 caracteres. E virou uma língua.\n\nFechou?",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   }
+  },
+  {
+   "id": "a3_sem_ficha-a01-A3-CienciaTodoDia-curriculo",
+   "arq": "A3",
+   "criador": "CienciaTodoDia",
+   "tema_id": "curriculo",
+   "tema": "Erros comuns ao montar um currículo",
+   "condicao": "a3_sem_ficha",
+   "amostra": 1,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 136.5,
+   "chamadas": 11,
+   "tokens_prompt": 33812,
+   "tokens_saida": 14746,
+   "custo_usd": 0.008945,
+   "provedores": {
+    "DeepInfra": 11
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 11
+   },
+   "stage": "done",
+   "rastro": {
+    "supervisao": {
+     "chamadas": 6,
+     "maior_contexto_tokens": 520,
+     "saida_tokens": 4931,
+     "ferramentas": {},
+     "entregou_chars": 135
+    },
+    "criadores": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 399,
+     "saida_tokens": 184,
+     "ferramentas": {
+      "list_available_creators": 1
+     },
+     "entregou_chars": 304
+    },
+    "hooks": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 6592,
+     "saida_tokens": 909,
+     "ferramentas": {},
+     "entregou_chars": 2063
+    },
+    "roteiro": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 11756,
+     "saida_tokens": 8722,
+     "ferramentas": {},
+     "entregou_chars": 1402
+    }
+   },
+   "roteiro": "Você tem 7 segundos para não ser eliminado — e a ciência já mediu exatamente onde o olho do recrutador vai primeiro. O estudo é da Ladders, de 2018. Eles usaram eye-tracking pra rastrear o olhar de recrutadores enquanto liam currículos. Resultado: a primeira tela recebe em média 7,4 segundos de atenção. E eu não tô nem brincando. E o olho vai direto pros títulos de cargo. Antes de qualquer outra coisa. Então se o seu cargo não tá claro, você já perdeu. O estudo também mostrou que layouts simples ganham. Seções bem definidas, títulos em negrito, conquistas em bullets. Layout poluído, duas colunas, frase longa... o recrutador pula. E tem mais. Pesquisa da Catho de 2019 mostrou que 34% dos candidatos são eliminados por erros de gramática. Trinta e quatro por cento. Só isso já derruba mais gente do que falta de experiência. E não para aí. A Robert Half perguntou pra recrutadores: 69% já eliminaram candidato por mentira ou inconsistência no currículo. E hoje 76,3% dos recrutadores usam ATS, sistema que filtra por palavra-chave e formatação. Quarenta por cento deles dizem que a formatação é decisiva pra máquina ler certo. Ou seja: o jogo começa antes de você enviar. Currículo genérico, com erro de português e layout bonito demais, é eliminado em 7 segundos. E o pior? A maioria nem sabe que foi eliminado. Marca nos comentários alguém que tá procurando emprego agora e não diga mais nada.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   }
+  },
+  {
+   "id": "a3_sem_ficha-a01-A3-AtilaIamarino-curriculo",
+   "arq": "A3",
+   "criador": "AtilaIamarino",
+   "tema_id": "curriculo",
+   "tema": "Erros comuns ao montar um currículo",
+   "condicao": "a3_sem_ficha",
+   "amostra": 1,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 54.8,
+   "chamadas": 8,
+   "tokens_prompt": 19697,
+   "tokens_saida": 5757,
+   "custo_usd": 0.004011,
+   "provedores": {
+    "DeepInfra": 8
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 8
+   },
+   "stage": "done",
+   "rastro": {
+    "supervisao": {
+     "chamadas": 4,
+     "maior_contexto_tokens": 509,
+     "saida_tokens": 814,
+     "ferramentas": {},
+     "entregou_chars": 127
+    },
+    "criadores": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 399,
+     "saida_tokens": 142,
+     "ferramentas": {
+      "list_available_creators": 1
+     },
+     "entregou_chars": 266
+    },
+    "hooks": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 6592,
+     "saida_tokens": 1158,
+     "ferramentas": {},
+     "entregou_chars": 1471
+    },
+    "roteiro": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 10403,
+     "saida_tokens": 3643,
+     "ferramentas": {},
+     "entregou_chars": 2352
+    }
+   },
+   "roteiro": "Você tem, em média, sete segundos e meio pra convencer alguém que nunca te viu na vida.\n\nEsse número vem de um estudo de eye-tracking feito pela Ladders, em 2018, que mediu pra onde os recrutadores olhavam na primeira tela de um currículo. Sete segundos e meio. Antes disso, um estudo de 2012 falava em seis segundos. E a pesquisa brasileira mostra coisa parecida: numa levantamento da Catho, quase um terço dos recrutadores elimina um currículo em até dez segundos.\n\nOu seja, o recrutador escaneia o currículo. Ele não para pra ler cada linha. O olho vai direto pro título do cargo, pro nome da empresa, pras datas. E é por isso que um layout simples, com seções claras, títulos em negrito e conquistas em tópicos, funciona melhor do que aquele currículo cheio de coluna, caixa de texto e gráfico bonito.\n\nE o que faz alguém ser descartado nesse tempo tão curto? Erros de português aparecem no topo. Numa pesquisa da Catho, 34% dos candidatos são eliminados por erros de gramática, mais do que por falta de experiência. Depois vêm as inconsistências: numa pesquisa da Robert Half, 69% dos recrutadores já eliminaram candidato por mentira ou informação que não batia com o resto do currículo. E currículo genérico, aquele que serve pra qualquer vaga, também costuma sair da pilha rápido.\n\nTem mais uma camada nisso. Boa parte dos currículos passa antes por um sistema automatizado, o ATS, que lê o arquivo pra extrair os dados. Numa pesquisa recente, 76% dos recrutadores disseram usar esse tipo de sistema, pelo menos de vez em quando. E formatações como tabela, coluna dividida, imagem e caixa de texto podem atrapalhar essa leitura. Aí o que chega pro recrutador é um currículo desmontado, com as informações fora de ordem.\n\nAgora, cuidado com o exagero. Muito número que circula sobre currículo vem de plataforma de recrutamento ou de empresa que vende ferramenta pra melhorar currículo, e quase nunca com a metodologia publicada. E não existe um levantamento científico consolidado sobre quais erros realmente eliminam candidato no mercado brasileiro. O que existe é um consenso prático entre quem contrata: escreva de forma clara, mostre o resultado da tarefa em vez de só a tarefa, adapte o currículo pra vaga e não invente o que você não fez.\n\nSete segundos e meio é pouco tempo. Mas é tempo de sobra pra quem escreveu pensando em quem vai ler.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   }
+  },
+  {
+   "id": "a3_sem_ficha-a01-A3-Nerdologia-curriculo",
+   "arq": "A3",
+   "criador": "Nerdologia",
+   "tema_id": "curriculo",
+   "tema": "Erros comuns ao montar um currículo",
+   "condicao": "a3_sem_ficha",
+   "amostra": 1,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 139.5,
+   "chamadas": 11,
+   "tokens_prompt": 30016,
+   "tokens_saida": 17975,
+   "custo_usd": 0.009127,
+   "provedores": {
+    "DeepInfra": 11
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 11
+   },
+   "stage": "done",
+   "rastro": {
+    "supervisao": {
+     "chamadas": 6,
+     "maior_contexto_tokens": 543,
+     "saida_tokens": 3102,
+     "ferramentas": {},
+     "entregou_chars": 146
+    },
+    "criadores": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 399,
+     "saida_tokens": 181,
+     "ferramentas": {
+      "list_available_creators": 1
+     },
+     "entregou_chars": 302
+    },
+    "hooks": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 6590,
+     "saida_tokens": 3931,
+     "ferramentas": {},
+     "entregou_chars": 2788
+    },
+    "roteiro": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 9814,
+     "saida_tokens": 10761,
+     "ferramentas": {},
+     "entregou_chars": 1634
+    }
+   },
+   "roteiro": "Você tem 7,4 segundos. É esse o tempo que um recrutador gasta olhando a primeira tela do seu currículo antes de decidir se continua ou não. E a ciência já sabe exatamente o que faz ele parar de ler.\n\nO número vem de um estudo de eye-tracking da Ladders, de 2018. Na primeira tela, o olhar do recrutador vai principalmente para títulos de cargo. Layout simples, seções claras, títulos em negrito e conquistas em bullets ajudam. Layouts poluídos, múltiplas colunas, frases longas e excesso de palavras-chave atrapalham.\n\nDepois dessa primeira pausa, os erros mais comuns aparecem. Pesquisa da Catho mostrou que 34% dos candidatos são eliminados por erros de gramática. A Robert Half aponta que 69% dos recrutadores já eliminaram candidatos por inconsistências ou mentiras no currículo. E, com sistemas automatizados, a Jobseeker indica que 76,3% dos recrutadores usam ATS ao menos ocasionalmente. Nesses sistemas, palavras-chave relevantes são essenciais para 55,2% deles, e a formatação é decisiva para 40%.\n\nOu seja: não basta ter experiência. O currículo precisa ser lido por uma pessoa apressada e, muitas vezes, por um software. Descrições genéricas, ausência de resultados, dados pessoais desnecessários como foto, RG ou estado civil, e cursos sem relação com a vaga reduzem a chance de avançar.\n\nA recomendação é objetiva. Use uma coluna, fonte clássica, datas padronizadas e arquivo em PDF. Descreva responsabilidades com resultados: quanto, quando, como. Adapte o texto para a vaga. E não invente experiências.\n\nUm currículo simples, claro, adaptado à vaga e verdadeiro continua sendo a melhor forma de atravessar essa triagem.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   }
+  },
+  {
+   "id": "a3_sem_ficha-a01-A3-DrauzioVarella-curriculo",
+   "arq": "A3",
+   "criador": "DrauzioVarella",
+   "tema_id": "curriculo",
+   "tema": "Erros comuns ao montar um currículo",
+   "condicao": "a3_sem_ficha",
+   "amostra": 1,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 143.2,
+   "chamadas": 11,
+   "tokens_prompt": 36504,
+   "tokens_saida": 16586,
+   "custo_usd": 0.009035,
+   "provedores": {
+    "DeepInfra": 11
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 11
+   },
+   "stage": "done",
+   "rastro": {
+    "supervisao": {
+     "chamadas": 6,
+     "maior_contexto_tokens": 527,
+     "saida_tokens": 5559,
+     "ferramentas": {},
+     "entregou_chars": 147
+    },
+    "criadores": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 399,
+     "saida_tokens": 172,
+     "ferramentas": {
+      "list_available_creators": 1
+     },
+     "entregou_chars": 335
+    },
+    "hooks": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 6592,
+     "saida_tokens": 1511,
+     "ferramentas": {},
+     "entregou_chars": 1647
+    },
+    "roteiro": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 13088,
+     "saida_tokens": 9344,
+     "ferramentas": {},
+     "entregou_chars": 1578
+    }
+   },
+   "roteiro": "Você já deve ter ouvido dizer que o recrutador olha seu currículo por sete segundos — isso é verdade, mas não é bem assim, e a diferença importa. O estudo mais citado sobre o assunto, feito com rastreamento ocular, mostrou que a média é de 7,4 segundos na primeira olhada. Mas isso é só a primeira tela. A avaliação completa pode levar de 30 segundos a um minuto. E é nesse tempo que o recrutador decide se você avança ou não.\n\nOlha, os erros mais comuns aparecem justamente aí. Erros de português, por exemplo. Uma pesquisa da Catho mostrou que 34% dos candidatos são eliminados por erros de gramática. Isso pesa mais do que a falta de experiência. Depois vêm os currículos genéricos, sem adaptação para a vaga. 76% dos recrutadores descartariam imediatamente um currículo genérico. É muita coisa.\n\nTem também a triagem automática. Mais de 70% dos recrutadores usam sistemas que fazem uma leitura inicial. Se o seu currículo tem tabelas, colunas ou caixas de texto, o sistema pode não conseguir ler. Palavras-chave relevantes são essenciais para passar por essa etapa.\n\nE tem um erro que é fatal: mentir. Uma pesquisa da Robert Half mostrou que 69% dos recrutadores já eliminaram candidatos por inconsistências ou falsificações. Inventar uma experiência ou exagerar uma habilidade pode custar a sua chance.\n\nEntão, o que fazer? Use um layout simples, com seções claras. Descreva resultados, não apenas tarefas. Adapte o currículo para cada vaga. E revise o português quantas vezes forem necessárias. O tempo do recrutador é curto, mas o seu cuidado pode fazer toda a diferença.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   }
+  },
+  {
+   "id": "a3_sem_ficha-a01-A3-VoceSabia-curriculo",
+   "arq": "A3",
+   "criador": "VoceSabia",
+   "tema_id": "curriculo",
+   "tema": "Erros comuns ao montar um currículo",
+   "condicao": "a3_sem_ficha",
+   "amostra": 1,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 57.9,
+   "chamadas": 8,
+   "tokens_prompt": 19210,
+   "tokens_saida": 6484,
+   "custo_usd": 0.004248,
+   "provedores": {
+    "DeepInfra": 8
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 8
+   },
+   "stage": "done",
+   "rastro": {
+    "supervisao": {
+     "chamadas": 4,
+     "maior_contexto_tokens": 508,
+     "saida_tokens": 952,
+     "ferramentas": {},
+     "entregou_chars": 109
+    },
+    "criadores": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 399,
+     "saida_tokens": 140,
+     "ferramentas": {
+      "list_available_creators": 1
+     },
+     "entregou_chars": 257
+    },
+    "hooks": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 6591,
+     "saida_tokens": 1913,
+     "ferramentas": {},
+     "entregou_chars": 1504
+    },
+    "roteiro": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 9920,
+     "saida_tokens": 3479,
+     "ferramentas": {},
+     "entregou_chars": 1702
+    }
+   },
+   "roteiro": "Você sabia que o recrutador decide se continua lendo seu currículo em menos de 8 segundos?\n\nUm estudo de eye-tracking de 2018 mostrou que os recrutadores passam, em média, 7,4 segundos na primeira tela de um currículo. E uma pesquisa da Catho mostrou que 30% deles eliminam o candidato em até 10 segundos. Então, galera, se o seu currículo não chama atenção logo de cara, ele já era.\n\nE quais são os erros que mais fazem o recrutador te descartar?\n\nO primeiro é erro de gramática. Segundo uma pesquisa da Catho, 34% dos candidatos são eliminados por erros de português. Isso mesmo, mais do que por falta de experiência, que elimina 25%.\n\nO segundo é o currículo genérico. Aquele objetivo que diz \"quero crescer junto com a empresa\" não diz nada pra ninguém. E colocar só \"Analista de Marketing, empresa X, de janeiro de 2022 a dezembro de 2023\" também não mostra o que você fez. O ideal é colocar o que mudou por causa do seu trabalho.\n\nO terceiro é a formatação. Hoje, 76,3% dos recrutadores usam sistemas automáticos de triagem. E 40% deles dizem que a formatação é decisiva pra que o sistema leia o currículo certo. Duas colunas, tabelas, caixas de texto, imagens e PDF feito no Canva costumam embaralhar tudo.\n\nE o quarto erro é o mais grave: mentir ou inventar. Uma pesquisa da Robert Half mostrou que 69% dos recrutadores já eliminaram candidatos por inconsistências ou mentiras no currículo. As áreas mais adulteradas são habilidades técnicas e experiência profissional.\n\nAh, e um detalhe: foto, RG, CPF e estado civil não são necessários. Nenhuma lei exige isso, e essas informações podem até te expor a preconceito.\n\nE aí, você comete algum desses erros no seu currículo? Comenta aqui embaixo.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   }
+  },
+  {
+   "id": "a3_sem_ficha-a01-A3-PauloJubilut-curriculo",
+   "arq": "A3",
+   "criador": "PauloJubilut",
+   "tema_id": "curriculo",
+   "tema": "Erros comuns ao montar um currículo",
+   "condicao": "a3_sem_ficha",
+   "amostra": 1,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 126.0,
+   "chamadas": 11,
+   "tokens_prompt": 37350,
+   "tokens_saida": 14290,
+   "custo_usd": 0.008137,
+   "provedores": {
+    "DeepInfra": 11
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 11
+   },
+   "stage": "done",
+   "rastro": {
+    "supervisao": {
+     "chamadas": 6,
+     "maior_contexto_tokens": 513,
+     "saida_tokens": 3942,
+     "ferramentas": {},
+     "entregou_chars": 147
+    },
+    "criadores": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 399,
+     "saida_tokens": 188,
+     "ferramentas": {
+      "list_available_creators": 1
+     },
+     "entregou_chars": 313
+    },
+    "hooks": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 6592,
+     "saida_tokens": 3535,
+     "ferramentas": {},
+     "entregou_chars": 1246
+    },
+    "roteiro": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 13539,
+     "saida_tokens": 6625,
+     "ferramentas": {},
+     "entregou_chars": 2428
+    }
+   },
+   "roteiro": "Fala, galera! Se seu currículo tem foto, idade ou estado civil, você já começou errado.\n\nUm recrutador passa, em média, sete segundos e meio na primeira tela do seu currículo. Sete segundos. É o tempo dele abrir o arquivo e decidir se continua lendo ou se te joga na pilha dos descartados. E nessa meia dúzia de segundos ele não está tentando descobrir se você é uma boa pessoa. Ele está procurando um motivo pra te tirar dali.\n\nE o primeiro motivo é justamente esse: foto, idade, estado civil, RG, CPF. Nenhuma lei brasileira exige nada disso. E o que não é exigido só serve pra uma coisa: entregar pro recrutador um viés que ele nem sabia que carregava. Uma pesquisa da Catho mostrou que 40% dos gestores têm resistência em contratar quem passou dos 50. Se a idade está escrita ali em cima, em letra grande, você acabou de fazer o trabalho sujo por eles.\n\nSó que o problema não para na primeira tela. Porque hoje mais de 76% dos recrutadores usam algum sistema automatizado pra filtrar. E esse sistema não lê como gente. Ele lê tabela, caixa de texto, duas colunas, gráfico feito no Canva, e devolve tudo embaralhado. Tem currículo que chega do outro lado com a formação colada na experiência. Ou simplesmente vazio.\n\nDepois vem a parte que mais dói. Erro de português. Uma pesquisa mostrou que 34% dos candidatos são eliminados por gramática. Trinta e quatro por cento. Mais do que por falta de experiência. E se você escreveu só \"responsável por\" e não colocou um resultado, o recrutador não tem como saber se você fez ou se você apenas estava lá. \"Organizei o estoque\" não diz nada. \"Organizei o estoque pra equipe da noite achar as coisas sem pedir ajuda\" diz.\n\nE tem uma coisa que quase ninguém fala: o currículo genérico. Aquele que você manda igual pra dez vagas. Cada vaga pede palavras diferentes, e o sistema procura exatamente essas palavras. Mandar o mesmo arquivo pra tudo é como gritar num quarto vazio.\n\nAgora, o mais revoltante é que a maioria desses erros não tem nada a ver com competência. Tem a ver com quem te ensinou a montar currículo. Muita gente aprendeu num curso lá de 2010, quando foto era o normal, e nunca mais revisou isso. Só que o jogo mudou e ninguém avisou.\n\nEntão eu quero saber: o seu currículo tem foto? Você já parou pra ler ele em voz alta e ver se faz sentido? Porque o que separa você da entrevista, muitas vezes, é só isso. E [trecho de fala omitido].",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 1
+   }
+  },
+  {
+   "id": "a3_sem_ficha-a01-A3-ManualDoMundo-curriculo",
+   "arq": "A3",
+   "criador": "ManualDoMundo",
+   "tema_id": "curriculo",
+   "tema": "Erros comuns ao montar um currículo",
+   "condicao": "a3_sem_ficha",
+   "amostra": 1,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 137.1,
+   "chamadas": 11,
+   "tokens_prompt": 33430,
+   "tokens_saida": 16619,
+   "custo_usd": 0.008827,
+   "provedores": {
+    "DeepInfra": 11
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 11
+   },
+   "stage": "done",
+   "rastro": {
+    "supervisao": {
+     "chamadas": 6,
+     "maior_contexto_tokens": 512,
+     "saida_tokens": 6604,
+     "ferramentas": {},
+     "entregou_chars": 167
+    },
+    "criadores": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 399,
+     "saida_tokens": 146,
+     "ferramentas": {
+      "list_available_creators": 1
+     },
+     "entregou_chars": 287
+    },
+    "hooks": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 6591,
+     "saida_tokens": 1463,
+     "ferramentas": {},
+     "entregou_chars": 1232
+    },
+    "roteiro": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 11582,
+     "saida_tokens": 8406,
+     "ferramentas": {},
+     "entregou_chars": 1495
+    }
+   },
+   "roteiro": "Você sabia que um recrutador pode decidir se continua lendo seu currículo em apenas 7 segundos?\n\nÉ isso mesmo. Um estudo de eye-tracking feito pela Ladders, nos Estados Unidos, colocou um sensor nos olhos dos recrutadores pra ver pra onde eles olhavam. Em média, eles passavam 7,4 segundos na primeira tela do currículo.\n\nSete segundos. Dá tempo de ler o quê? O título do seu cargo. É pra lá que o olho vai primeiro.\n\nEntão o jogo é esse: se a primeira coisa que o recrutador vê não conversa com a vaga, ele vira a página. Ou fecha o arquivo.\n\nE tem mais. Uma pesquisa da Catho mostrou que 34% dos candidatos são eliminados por erros de português. Trinta e quatro por cento. Mais do que a falta de experiência, que aparece com 25%.\n\nAgora, o que estraga um currículo antes mesmo de alguém olhar pra ele? A formatação. Currículo em duas colunas, tabela, caixa de texto, gráfico... Os sistemas que fazem a triagem automática, os tais ATS, podem ler tudo embaralhado. Um levantamento com profissionais de RH mostrou que 76,3% dos recrutadores usam esse tipo de sistema.\n\nE olha que coisa curiosa: o ATS lê, guarda, filtra e ranqueia. Quem decide ainda é gente.\n\nTem também a mentira. A Robert Half perguntou pra recrutadores e 69% deles já eliminaram candidato por inconsistência ou informação inventada no currículo.\n\nEntão junta tudo: título claro, português revisado, formato simples, uma página ou duas, e as palavras que aparecem na descrição da vaga.\n\nSete segundos é pouco. Mas dá pra caber.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   }
+  },
+  {
+   "id": "a3_sem_ficha-a01-A3-ManualDoMundo-frango",
+   "arq": "A3",
+   "criador": "ManualDoMundo",
+   "tema_id": "frango",
+   "tema": "Dicas para grelhar frango em casa sem ressecar",
+   "condicao": "a3_sem_ficha",
+   "amostra": 1,
+   "prompt": "p12",
+   "temperatura": 0.7,
+   "raciocinio": "1",
+   "formato": "",
+   "forma_numeros": [
+    "a1",
+    "a2"
+   ],
+   "a1_tipicos": 0,
+   "marcas_alvo": "",
+   "sem_nao_e": true,
+   "escrita_sem_lista": false,
+   "corpus_root": "corpus",
+   "pedido_fim_regra": "corrigida",
+   "sem_tamanho": false,
+   "regra_forma": "metade",
+   "a3_ficha_numeros": true,
+   "a3_regra_proporcoes": false,
+   "segundos": 51.8,
+   "chamadas": 8,
+   "tokens_prompt": 22371,
+   "tokens_saida": 6871,
+   "custo_usd": 0.005827,
+   "provedores": {
+    "DeepInfra": 8
+   },
+   "modelos_servidos": {
+    "deepseek/deepseek-v4.1-flash": 8
+   },
+   "stage": "done",
+   "rastro": {
+    "supervisao": {
+     "chamadas": 4,
+     "maior_contexto_tokens": 516,
+     "saida_tokens": 1285,
+     "ferramentas": {},
+     "entregou_chars": 129
+    },
+    "criadores": {
+     "chamadas": 2,
+     "maior_contexto_tokens": 399,
+     "saida_tokens": 193,
+     "ferramentas": {
+      "list_available_creators": 1
+     },
+     "entregou_chars": 285
+    },
+    "hooks": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 7354,
+     "saida_tokens": 1107,
+     "ferramentas": {},
+     "entregou_chars": 1351
+    },
+    "roteiro": {
+     "chamadas": 1,
+     "maior_contexto_tokens": 12294,
+     "saida_tokens": 4286,
+     "ferramentas": {},
+     "entregou_chars": 2459
+    }
+   },
+   "roteiro": "Você sabia que dá pra grelhar frango sem ele virar sola de sapato? E quem explica é a ciência.\n\nPega um peito de frango. Ele é um músculo muito magro, quase sem gordura no meio. Quando esse músculo encosta no calor, as proteínas dele se contraem, como quem fecha a mão. E fechando a mão, elas espremem a água que estava lá dentro.\n\nÉ por isso que aquele frango que ficou tempo demais na grelha fica duro, seco, fibroso. E olha o tamanho do estrago: cada quilo de peito cru vira mais ou menos 720 gramas depois de grelhado. Quase 28% do frango foi embora.\n\nSó que tem uma coisa que quase ninguém sabe. Aquele 74 graus que a gente aprendeu para frango seguro não é o único caminho. Segurança é temperatura vezes tempo. A 63 graus, o frango precisa ficar uns 8 minutos e meio no calor. A 66 graus, uns 2 minutos e meio. A 71 graus, 15 segundos. E a 74 graus, é instantâneo. Aqui no Brasil, a Anvisa trabalha com a mesma lógica: 74 graus no centro, ou 65 graus por 15 minutos, ou 70 graus por 2 minutos.\n\nEntão por que é tão fácil errar? Porque a margem é estreita. O peito de frango sai do seguro para o ressecado em poucos graus.\n\nE aí entram três truques.\n\nO primeiro é o sal. O sal faz mais do que dar gosto. Quando ele entra na carne, ele desmancha parte das proteínas, e essas proteínas desenroladas formam uma rede que segura a água. Menos contração, menos água perdida. A conta é simples: 7,5 gramas de sal para cada quilo de frango. Salga e deixa na geladeira. Isso é a salga a seco, o dry brine. Se você preferir salmoura, 20 a 30 minutos já resolvem.\n\nO segundo é a superfície seca. Antes de jogar na grelha, seca bem com papel-toalha. Frango molhado cozinha no vapor. Frango seco doura, e é aquele dourado que traz sabor.\n\nO terceiro é não furar. Nada de garfo, hein? Usa uma pinça. Cada furo é uma porta de saída para o pouco suco que ainda tem ali dentro. E não fica virando de minuto em minuto. Vira uma vez, deixa formar a crosta, e vira de novo.\n\nAh, e o descanso. Cinco minutos para o peito desossado, dez para corte com osso. A carne continua cozinhando fora do fogo. A temperatura ainda sobe de 3 a 6 graus enquanto ela descansa.\n\nUma última coisa: isso tudo vale para o peito, que é magro. Coxa e sobrecoxa são outra história. Elas têm mais gordura e mais colágeno, e ficam melhores com 77 a 79 graus, não com menos.\n\nSal, superfície seca e termômetro. Com esses três, o frango sai da grelha suculento. E a sola de sapato fica só no pé mesmo.",
+   "mascara": {
+    "frases_autoapresentacao": 0,
+    "trechos_8_palavras": 0
+   }
+  }
+ ]
+}
