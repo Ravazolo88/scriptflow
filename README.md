@@ -134,3 +134,7 @@ Pedro Ravazolo da Rosa. *Formas de orquestrar a geração de roteiros de vídeos
 ## Licença
 
 Código sob a licença MIT (arquivo `LICENSE`). Roteiros, notas e resultados em `dados/` sob CC BY 4.0 (arquivo `dados/LICENCA_DADOS.md`).
+
+## Metadados dos canais
+
+`dados/metadados_canais.csv` traz, por criador, os inscritos do canal e as medianas de visualizações, curtidas e comentários por vídeo entre os vídeos lidos e reservados, coletados em novembro de 2026. Esses números caracterizam o alcance dos canais e não entraram na escolha dos vídeos nem na avaliação dos roteiros.
